@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28T18:32:29.960Z",
- "members": 499,
+ "generated": "2026-11-29T22:45:09.274Z",
+ "members": 500,
  "k": 3,
  "affiliation": {
-  "listed": 418,
+  "listed": 419,
   "other": 50,
   "none": 31
  },
@@ -211,7 +211,7 @@
     "members": 3
    }
   ],
-  "rest": 207
+  "rest": 208
  },
  "countries": {
   "count": 19,
@@ -238,7 +238,7 @@
    },
    {
     "name": "United Kingdom",
-    "members": 11
+    "members": 12
    },
    {
     "name": "France",
