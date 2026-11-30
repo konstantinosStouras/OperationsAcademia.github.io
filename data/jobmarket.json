@@ -27153,6 +27153,72 @@
   "owner": ""
  },
  {
+  "id": "2027-bellevue-university-20261120",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-11-20",
+  "institution": "Bellevue University",
+  "department": "Business Analytics",
+  "school": "",
+  "unit": "Business Analytics",
+  "type": "Business School",
+  "levels": [
+   "Assistant Professor"
+  ],
+  "applyBy": "Until filled.",
+  "applyByDate": "",
+  "comments": "",
+  "country": "United States",
+  "countries": [
+   "United States"
+  ],
+  "adUrl": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179621780&Title=Assistant%20Professor%2C%20Business%20Analytics",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=Bellevue%20University",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-11-30T21:46:40Z",
+  "owner": ""
+ },
+ {
+  "id": "2027-texas-a-m-university-san-antonio-20261120",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-11-20",
+  "institution": "Texas A&M University-San Antonio",
+  "department": "Supply Chain Management",
+  "school": "",
+  "unit": "Supply Chain Management",
+  "type": "University",
+  "levels": [
+   "Assistant Professor"
+  ],
+  "applyBy": "Until filled.",
+  "applyByDate": "",
+  "comments": "",
+  "country": "United States",
+  "countries": [
+   "United States"
+  ],
+  "adUrl": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179622771&Title=Assistant%20Professor%20of%20Management%20%28Supply%20Chain%20Management%29",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=Texas%20A%26M%20University-San%20Antonio",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-11-30T21:46:26Z",
+  "owner": ""
+ },
+ {
   "id": "2027-wu-vienna-university-of-economics-and-business-20261124",
   "year": 2027,
   "years": [
@@ -27183,6 +27249,141 @@
   "featured": false,
   "source": "jobmarket-sheet",
   "addedAt": "2026-11-30T21:43:43Z",
+  "owner": ""
+ },
+ {
+  "id": "2027-new-mexico-highlands-university-20261126",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-11-26",
+  "institution": "New Mexico Highlands University",
+  "department": "Supply Chain Management",
+  "school": "",
+  "unit": "Supply Chain Management",
+  "type": "University",
+  "levels": [
+   "Assistant Professor",
+   "Other Ranks"
+  ],
+  "applyBy": "Until filled.",
+  "applyByDate": "",
+  "comments": "",
+  "country": "United States",
+  "countries": [
+   "United States"
+  ],
+  "adUrl": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179626773&Title=Assistant%2FAssociate%20Professor%20of%20Supply%20Chain%20Management%20%2851463%29",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=New%20Mexico%20Highlands%20University",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-11-30T21:46:57Z",
+  "owner": ""
+ },
+ {
+  "id": "2027-university-of-lausanne-20261127",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-11-27",
+  "institution": "University of Lausanne",
+  "department": "Operations and Supply Chain Management",
+  "school": "",
+  "unit": "Operations and Supply Chain Management",
+  "type": "University",
+  "levels": [
+   "Assistant Professor"
+  ],
+  "applyBy": "January 31, 2027",
+  "applyByDate": "2027-01-31",
+  "comments": "",
+  "country": "Switzerland",
+  "countries": [
+   "Switzerland"
+  ],
+  "adUrl": "https://academicpositions.com/ad/university-of-lausanne/2026/assistant-professor-tenure-track-in-operations-and-supply-chain-management/255782",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=University%20of%20Lausanne",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-11-30T21:47:19Z",
+  "owner": ""
+ },
+ {
+  "id": "2027-laurentian-university-20261129",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-11-29",
+  "institution": "Laurentian University",
+  "department": "Operations Management",
+  "school": "",
+  "unit": "Operations Management",
+  "type": "University",
+  "levels": [
+   "Assistant Professor",
+   "Other Ranks"
+  ],
+  "applyBy": "January 4, 2027",
+  "applyByDate": "2027-01-04",
+  "comments": "",
+  "country": "Canada",
+  "countries": [
+   "Canada"
+  ],
+  "adUrl": "https://www.travailacademique.ca/index.php/jobs/tenure-track-faculty-position-in-operations-management-laurentian-university",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=Laurentian%20University",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-11-30T21:47:07Z",
+  "owner": ""
+ },
+ {
+  "id": "2027-university-of-manitoba-20261129",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-11-29",
+  "institution": "University of Manitoba",
+  "department": "Supply Chain Management",
+  "school": "",
+  "unit": "Supply Chain Management",
+  "type": "University",
+  "levels": [
+   "Assistant Professor",
+   "Other Ranks"
+  ],
+  "applyBy": "until filled",
+  "applyByDate": "",
+  "comments": "",
+  "country": "Canada",
+  "countries": [
+   "Canada"
+  ],
+  "adUrl": "https://viprecprod.ad.umanitoba.ca/default.aspx?REQ_ID=52020&Language=1",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=University%20of%20Manitoba",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-11-30T21:47:13Z",
   "owner": ""
  }
 ]
