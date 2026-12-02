@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-10T11:43:46.144Z",
+ "generated": "2026-12-02T07:54:05.563Z",
  "universities": [
   {
    "v": "University of Houston",
@@ -38,6 +38,10 @@
    "n": 7
   },
   {
+   "v": "Texas State University",
+   "n": 7
+  },
+  {
    "v": "University of California, Berkeley",
    "n": 7
   },
@@ -47,10 +51,6 @@
   },
   {
    "v": "Ohio State University",
-   "n": 6
-  },
-  {
-   "v": "Texas State University",
    "n": 6
   },
   {
@@ -102,6 +102,10 @@
    "n": 5
   },
   {
+   "v": "Asian Institute of Management",
+   "n": 4
+  },
+  {
    "v": "Belmont University",
    "n": 4
   },
@@ -114,7 +118,15 @@
    "n": 4
   },
   {
+   "v": "Clarkson University",
+   "n": 4
+  },
+  {
    "v": "Fayetteville State University",
+   "n": 4
+  },
+  {
+   "v": "Florida Polytechnic University",
    "n": 4
   },
   {
@@ -143,6 +155,10 @@
   },
   {
    "v": "University of Kentucky",
+   "n": 4
+  },
+  {
+   "v": "University of North Carolina at Chapel Hill",
    "n": 4
   },
   {
@@ -194,10 +210,6 @@
    "n": 3
   },
   {
-   "v": "Clarkson University",
-   "n": 3
-  },
-  {
    "v": "Donghua University",
    "n": 3
   },
@@ -210,10 +222,6 @@
    "n": 3
   },
   {
-   "v": "Florida Polytechnic University",
-   "n": 3
-  },
-  {
    "v": "George Mason University",
    "n": 3
   },
@@ -223,6 +231,10 @@
   },
   {
    "v": "Georgetown University",
+   "n": 3
+  },
+  {
+   "v": "Harvard University",
    "n": 3
   },
   {
@@ -318,6 +330,10 @@
    "n": 3
   },
   {
+   "v": "Stony Brook University",
+   "n": 3
+  },
+  {
    "v": "Texas A&M University",
    "n": 3
   },
@@ -331,6 +347,14 @@
   },
   {
    "v": "University College Dublin",
+   "n": 3
+  },
+  {
+   "v": "University of Alberta",
+   "n": 3
+  },
+  {
+   "v": "University of Arkansas",
    "n": 3
   },
   {
@@ -367,6 +391,10 @@
   },
   {
    "v": "University of Warwick",
+   "n": 3
+  },
+  {
+   "v": "University of Washington",
    "n": 3
   },
   {
@@ -466,6 +494,10 @@
    "n": 2
   },
   {
+   "v": "Colorado School of Mines",
+   "n": 2
+  },
+  {
    "v": "CUHK Shenzhen",
    "n": 2
   },
@@ -527,10 +559,6 @@
   },
   {
    "v": "Hanken School of Economics",
-   "n": 2
-  },
-  {
-   "v": "Harvard University",
    "n": 2
   },
   {
@@ -650,6 +678,10 @@
    "n": 2
   },
   {
+   "v": "Rochester Institute of Technology",
+   "n": 2
+  },
+  {
    "v": "Shanghai University of Finance and Economics",
    "n": 2
   },
@@ -667,10 +699,6 @@
   },
   {
    "v": "Stockholm School of Economics (SSE)",
-   "n": 2
-  },
-  {
-   "v": "Stony Brook University",
    "n": 2
   },
   {
@@ -711,10 +739,6 @@
   },
   {
    "v": "University of Alabama",
-   "n": 2
-  },
-  {
-   "v": "University of Arkansas",
    "n": 2
   },
   {
@@ -762,6 +786,10 @@
    "n": 2
   },
   {
+   "v": "University of Manitoba",
+   "n": 2
+  },
+  {
    "v": "University of Mannheim",
    "n": 2
   },
@@ -782,7 +810,7 @@
    "n": 2
   },
   {
-   "v": "University of North Carolina at Chapel Hill",
+   "v": "University of Nevada, Reno",
    "n": 2
   },
   {
@@ -818,10 +846,6 @@
    "n": 2
   },
   {
-   "v": "University of Washington",
-   "n": 2
-  },
-  {
    "v": "University of Wisconsin - Green Bay",
    "n": 2
   },
@@ -842,6 +866,10 @@
    "n": 2
   },
   {
+   "v": "Vienna University of Economics and Business",
+   "n": 2
+  },
+  {
    "v": "Virginia Commonwealth University",
    "n": 2
   },
@@ -859,6 +887,10 @@
   },
   {
    "v": "Aalborg University",
+   "n": 1
+  },
+  {
+   "v": "Aarhus University",
    "n": 1
   },
   {
@@ -951,6 +983,10 @@
   },
   {
    "v": "Bellarmine University",
+   "n": 1
+  },
+  {
+   "v": "Bellevue University",
    "n": 1
   },
   {
@@ -1054,11 +1090,11 @@
    "n": 1
   },
   {
-   "v": "College of Charleston",
+   "v": "Chinese Academy of Sciences",
    "n": 1
   },
   {
-   "v": "Colorado School of Mines",
+   "v": "College of Charleston",
    "n": 1
   },
   {
@@ -1087,6 +1123,10 @@
   },
   {
    "v": "County College of Morris",
+   "n": 1
+  },
+  {
+   "v": "Cranfield University",
    "n": 1
   },
   {
@@ -1230,6 +1270,10 @@
    "n": 1
   },
   {
+   "v": "Heriot-Watt University",
+   "n": 1
+  },
+  {
    "v": "High Point University",
    "n": 1
   },
@@ -1282,11 +1326,19 @@
    "n": 1
   },
   {
+   "v": "Johns Hopkins University Data Science and AI Institute",
+   "n": 1
+  },
+  {
    "v": "Johnson and Wales University",
    "n": 1
   },
   {
    "v": "Kean University",
+   "n": 1
+  },
+  {
+   "v": "King’s College London",
    "n": 1
   },
   {
@@ -1303,6 +1355,10 @@
   },
   {
    "v": "Lake Erie College",
+   "n": 1
+  },
+  {
+   "v": "Laurentian University",
    "n": 1
   },
   {
@@ -1426,6 +1482,10 @@
    "n": 1
   },
   {
+   "v": "New Mexico Highlands University",
+   "n": 1
+  },
+  {
    "v": "New Uzbekistan University",
    "n": 1
   },
@@ -1514,10 +1574,6 @@
    "n": 1
   },
   {
-   "v": "Rochester Institute of Technology",
-   "n": 1
-  },
-  {
    "v": "Rockhurst University",
    "n": 1
   },
@@ -1531,6 +1587,10 @@
   },
   {
    "v": "Rutgers University (Stats)",
+   "n": 1
+  },
+  {
+   "v": "Rutgers University-New Brunswick",
    "n": 1
   },
   {
@@ -1606,6 +1666,10 @@
    "n": 1
   },
   {
+   "v": "St Joseph’s Institute of Management",
+   "n": 1
+  },
+  {
    "v": "St. Cloud State University",
    "n": 1
   },
@@ -1666,7 +1730,15 @@
    "n": 1
   },
   {
+   "v": "Texas A&M University - Texarkana",
+   "n": 1
+  },
+  {
    "v": "Texas A&M University-Corpus Christi",
+   "n": 1
+  },
+  {
+   "v": "Texas A&M University-San Antonio",
    "n": 1
   },
   {
@@ -1687,6 +1759,10 @@
   },
   {
    "v": "Tongji University",
+   "n": 1
+  },
+  {
+   "v": "Toulouse Business School (TBS Education)",
    "n": 1
   },
   {
@@ -1766,10 +1842,6 @@
    "n": 1
   },
   {
-   "v": "University of Alberta",
-   "n": 1
-  },
-  {
    "v": "University of Arizona",
    "n": 1
   },
@@ -1818,6 +1890,14 @@
    "n": 1
   },
   {
+   "v": "University of Kalba",
+   "n": 1
+  },
+  {
+   "v": "University of Lausanne",
+   "n": 1
+  },
+  {
    "v": "University of Leeds, UK",
    "n": 1
   },
@@ -1842,7 +1922,7 @@
    "n": 1
   },
   {
-   "v": "University of Manitoba",
+   "v": "University of Massachusetts Dartmouth",
    "n": 1
   },
   {
@@ -1875,10 +1955,6 @@
   },
   {
    "v": "University of Nebraska at Omaha",
-   "n": 1
-  },
-  {
-   "v": "University of Nevada, Reno",
    "n": 1
   },
   {
@@ -2014,10 +2090,6 @@
    "n": 1
   },
   {
-   "v": "Vienna University of Economics and Business",
-   "n": 1
-  },
-  {
    "v": "Virgina Darden",
    "n": 1
   },
@@ -2087,6 +2159,10 @@
   },
   {
    "v": "Woxsen University",
+   "n": 1
+  },
+  {
+   "v": "WU Vienna University of Economics and Business",
    "n": 1
   },
   {
@@ -2171,10 +2247,6 @@
   },
   {
    "v": "Cornell University/ Cornell Tech",
-   "n": 0
-  },
-  {
-   "v": "Cranfield University",
    "n": 0
   },
   {
@@ -2593,7 +2665,7 @@
  "schools": [
   {
    "v": "College of Business",
-   "n": 25
+   "n": 26
   },
   {
    "v": "College of Engineering",
@@ -2641,6 +2713,10 @@
   },
   {
    "v": "C. T. Bauer College of Business",
+   "n": 4
+  },
+  {
+   "v": "College of Arts and Sciences",
    "n": 4
   },
   {
@@ -2716,6 +2792,10 @@
    "n": 3
   },
   {
+   "v": "Alberta School of Business",
+   "n": 2
+  },
+  {
    "v": "Anderson School of Management",
    "n": 2
   },
@@ -2745,6 +2825,10 @@
   },
   {
    "v": "Curtis L. Carlson School of Management",
+   "n": 2
+  },
+  {
+   "v": "David D. Reh School of Business",
    "n": 2
   },
   {
@@ -2785,6 +2869,10 @@
   },
   {
    "v": "Haas School of Business",
+   "n": 2
+  },
+  {
+   "v": "Harvard Business School",
    "n": 2
   },
   {
@@ -2869,6 +2957,10 @@
   },
   {
    "v": "Robert B. Willumstad School of Business",
+   "n": 2
+  },
+  {
+   "v": "Sam M. Walton College of Business",
    "n": 2
   },
   {
@@ -2996,10 +3088,6 @@
    "n": 1
   },
   {
-   "v": "College of Arts and Sciences",
-   "n": 1
-  },
-  {
    "v": "College of Business and Computing",
    "n": 1
   },
@@ -3076,11 +3164,11 @@
    "n": 1
   },
   {
-   "v": "David D. Reh School of Business",
+   "v": "David Nazarian College of Business and Economics",
    "n": 1
   },
   {
-   "v": "David Nazarian College of Business and Economics",
+   "v": "Department of Economics and Business",
    "n": 1
   },
   {
@@ -3137,6 +3225,10 @@
   },
   {
    "v": "Faculty of Management",
+   "n": 1
+  },
+  {
+   "v": "Faculty of Natural",
    "n": 1
   },
   {
@@ -3205,10 +3297,6 @@
   },
   {
    "v": "Gus Machado College of Business",
-   "n": 1
-  },
-  {
-   "v": "Harvard Business School",
    "n": 1
   },
   {
@@ -3412,10 +3500,6 @@
    "n": 1
   },
   {
-   "v": "Sam M. Walton College of Business",
-   "n": 1
-  },
-  {
    "v": "Samuel Ginn College of Engineering",
    "n": 1
   },
@@ -3449,6 +3533,10 @@
   },
   {
    "v": "School of Business and Management",
+   "n": 1
+  },
+  {
+   "v": "School of Business Design and Social Sciences",
    "n": 1
   },
   {
@@ -3532,6 +3620,10 @@
    "n": 1
   },
   {
+   "v": "Toulouse Business School",
+   "n": 1
+  },
+  {
    "v": "Triffo School of Business",
    "n": 1
   },
@@ -3582,10 +3674,6 @@
   {
    "v": "Zicklin School of Business",
    "n": 1
-  },
-  {
-   "v": "Alberta School of Business",
-   "n": 0
   },
   {
    "v": "Amsterdam Business School, Amsterdam School of Economics",
@@ -3952,10 +4040,6 @@
    "n": 0
   },
   {
-   "v": "Toulouse Business School",
-   "n": 0
-  },
-  {
    "v": "Tuck School of Business",
    "n": 0
   },
@@ -3991,7 +4075,7 @@
  "units": [
   {
    "v": "Supply Chain Management",
-   "n": 62
+   "n": 65
   },
   {
    "v": "OM",
@@ -4011,11 +4095,11 @@
   },
   {
    "v": "Operations Management",
-   "n": 17
+   "n": 18
   },
   {
    "v": "Business Analytics",
-   "n": 15
+   "n": 16
   },
   {
    "v": "Management Science",
@@ -4030,7 +4114,15 @@
    "n": 13
   },
   {
+   "v": "Operations and Supply Chain Management",
+   "n": 12
+  },
+  {
    "v": "Business Administration",
+   "n": 11
+  },
+  {
+   "v": "Industrial and Systems Engineering",
    "n": 11
   },
   {
@@ -4038,15 +4130,11 @@
    "n": 11
   },
   {
-   "v": "Industrial and Systems Engineering",
-   "n": 10
-  },
-  {
    "v": "Management Information Systems",
-   "n": 10
+   "n": 11
   },
   {
-   "v": "Operations and Supply Chain Management",
+   "v": "Information Systems",
    "n": 10
   },
   {
@@ -4058,10 +4146,6 @@
    "n": 9
   },
   {
-   "v": "Information Systems",
-   "n": 7
-  },
-  {
    "v": "Technology and Operations Management",
    "n": 7
   },
@@ -4071,6 +4155,10 @@
   },
   {
    "v": "Information Systems and Analytics",
+   "n": 6
+  },
+  {
+   "v": "Operations and Information Systems",
    "n": 6
   },
   {
@@ -4087,10 +4175,6 @@
   },
   {
    "v": "OM/IS",
-   "n": 5
-  },
-  {
-   "v": "Operations and Information Systems",
    "n": 5
   },
   {
@@ -4222,6 +4306,10 @@
    "n": 2
   },
   {
+   "v": "BA/OM/OR/Stochastic models/Data-driven/AI",
+   "n": 2
+  },
+  {
    "v": "Business Analytics and Statistics",
    "n": 2
   },
@@ -4247,6 +4335,10 @@
   },
   {
    "v": "Data Science",
+   "n": 2
+  },
+  {
+   "v": "Data Science and AI",
    "n": 2
   },
   {
@@ -4314,6 +4406,14 @@
    "n": 2
   },
   {
+   "v": "Information Technology",
+   "n": 2
+  },
+  {
+   "v": "Information, Operations and Management Sciences",
+   "n": 2
+  },
+  {
    "v": "Institute of Supply Chain Analytics",
    "n": 2
   },
@@ -4327,6 +4427,10 @@
   },
   {
    "v": "IT Management",
+   "n": 2
+  },
+  {
+   "v": "J.B. Hunt Transport Department of Supply Chain Management",
    "n": 2
   },
   {
@@ -4367,6 +4471,18 @@
   },
   {
    "v": "OM/OR",
+   "n": 2
+  },
+  {
+   "v": "Operation Management",
+   "n": 2
+  },
+  {
+   "v": "Operations and Analytics",
+   "n": 2
+  },
+  {
+   "v": "Operations and Decision Analytics",
    "n": 2
   },
   {
@@ -4414,6 +4530,10 @@
    "n": 2
   },
   {
+   "v": "Statistics and Operations Research",
+   "n": 2
+  },
+  {
    "v": "Supply Chain and Logistics Systems",
    "n": 2
   },
@@ -4443,6 +4563,10 @@
   },
   {
    "v": "Accountancy Finance and Information Systems",
+   "n": 1
+  },
+  {
+   "v": "Accounting and Business Analytics",
    "n": 1
   },
   {
@@ -4502,6 +4626,10 @@
    "n": 1
   },
   {
+   "v": "Applied Mathematics",
+   "n": 1
+  },
+  {
    "v": "Applied Statistics and BA",
    "n": 1
   },
@@ -4546,10 +4674,6 @@
    "n": 1
   },
   {
-   "v": "BA/OM/OR/Stochastic models/Data-driven/AI",
-   "n": 1
-  },
-  {
    "v": "BA/OR",
    "n": 1
   },
@@ -4559,6 +4683,10 @@
   },
   {
    "v": "Business Analytics and AI",
+   "n": 1
+  },
+  {
+   "v": "Business Analytics and Decision Sciences",
    "n": 1
   },
   {
@@ -4583,6 +4711,10 @@
   },
   {
    "v": "Business Analytics, Operations Management, Project Management",
+   "n": 1
+  },
+  {
+   "v": "Business Analytics/Production, Operations and Decision Sciences",
    "n": 1
   },
   {
@@ -4674,6 +4806,10 @@
    "n": 1
   },
   {
+   "v": "Business, Economics, and Logistics and Supply Chain Management",
+   "n": 1
+  },
+  {
    "v": "Business, Organizations and Society",
    "n": 1
   },
@@ -4694,6 +4830,10 @@
    "n": 1
   },
   {
+   "v": "Computer Science — Safeguarding AI in Health",
+   "n": 1
+  },
+  {
    "v": "Computer Science, Engineering and Information Technologies",
    "n": 1
   },
@@ -4711,6 +4851,10 @@
   },
   {
    "v": "CS and Information Technology",
+   "n": 1
+  },
+  {
+   "v": "Cybersecurity",
    "n": 1
   },
   {
@@ -4822,6 +4966,10 @@
    "n": 1
   },
   {
+   "v": "Engineering Management",
+   "n": 1
+  },
+  {
    "v": "Engineering Management and Decision Sciences",
    "n": 1
   },
@@ -4859,6 +5007,10 @@
   },
   {
    "v": "H. Milton Stewart School of Industrial and Systems Engineering",
+   "n": 1
+  },
+  {
+   "v": "HBS AI Institute – LISH/Data Science and AI Operations Lab",
    "n": 1
   },
   {
@@ -4970,6 +5122,10 @@
    "n": 1
   },
   {
+   "v": "Information Systems and Cyber",
+   "n": 1
+  },
+  {
    "v": "Information Systems and Informatics",
    "n": 1
   },
@@ -5014,10 +5170,6 @@
    "n": 1
   },
   {
-   "v": "Information Technology",
-   "n": 1
-  },
-  {
    "v": "Information Technology and Supply Chain Management",
    "n": 1
   },
@@ -5031,10 +5183,6 @@
   },
   {
    "v": "Information technology, business analytics, AI",
-   "n": 1
-  },
-  {
-   "v": "Information, Operations and Management Sciences",
    "n": 1
   },
   {
@@ -5146,10 +5294,6 @@
    "n": 1
   },
   {
-   "v": "J.B. Hunt Transport Department of Supply Chain Management",
-   "n": 1
-  },
-  {
    "v": "Large Language Model Research Institute",
    "n": 1
   },
@@ -5226,6 +5370,10 @@
    "n": 1
   },
   {
+   "v": "Management Science/OR",
+   "n": 1
+  },
+  {
    "v": "Management, Marketing and Business Administration",
    "n": 1
   },
@@ -5275,6 +5423,10 @@
   },
   {
    "v": "Materials and Production",
+   "n": 1
+  },
+  {
+   "v": "Mathematical and Engineering Sciences, Mathematics",
    "n": 1
   },
   {
@@ -5386,23 +5538,11 @@
    "n": 1
   },
   {
-   "v": "Operation Management",
-   "n": 1
-  },
-  {
-   "v": "Operations and Analytics",
-   "n": 1
-  },
-  {
    "v": "Operations and Analytics Department",
    "n": 1
   },
   {
    "v": "Operations and Data Science",
-   "n": 1
-  },
-  {
-   "v": "Operations and Decision Analytics",
    "n": 1
   },
   {
@@ -5638,6 +5778,10 @@
    "n": 1
   },
   {
+   "v": "Smart manufacturing processes and systems design; AI/Machine Learning-driven manufacturing process optimization, monitoring, diagnosis, and prognostics; digital twins for manufacturing and engineered systems; advanced st",
+   "n": 1
+  },
+  {
    "v": "Sport Management",
    "n": 1
   },
@@ -5655,10 +5799,6 @@
   },
   {
    "v": "Statistics and Data Science",
-   "n": 1
-  },
-  {
-   "v": "Statistics and Operations Research",
    "n": 1
   },
   {
@@ -5706,6 +5846,10 @@
    "n": 1
   },
   {
+   "v": "Sustainable Design and Manufacturing",
+   "n": 1
+  },
+  {
    "v": "Sustainable SCM",
    "n": 1
   },
@@ -5746,16 +5890,16 @@
    "n": 1
   },
   {
+   "v": "University of Houston (Bauer Human-Centered AI Institute)",
+   "n": 1
+  },
+  {
    "v": "Warwick Manufacturing Group, Applied Artificial Intelligence",
    "n": 1
   },
   {
    "v": "Wm Michael Barnes’ 64 Department of Industrial and Systems Engineering",
    "n": 1
-  },
-  {
-   "v": "Accounting and Business Analytics",
-   "n": 0
   },
   {
    "v": "Accounting and Financial Management Area, Business Analytics",
@@ -6140,6 +6284,17 @@
     ]
    }
   },
+  "Aarhus University": {
+   "schools": [],
+   "units": [
+    "Sustainable Design and Manufacturing"
+   ],
+   "bySchool": {
+    "": [
+     "Sustainable Design and Manufacturing"
+    ]
+   }
+  },
   "Abdullah Al Salem University (AASU)": {
    "schools": [],
    "units": [
@@ -6445,6 +6600,23 @@
     ]
    }
   },
+  "Asian Institute of Management": {
+   "schools": [],
+   "units": [
+    "Cybersecurity",
+    "Data Science and AI",
+    "Information Technology",
+    "Operations and Supply Chain Management"
+   ],
+   "bySchool": {
+    "": [
+     "Cybersecurity",
+     "Data Science and AI",
+     "Information Technology",
+     "Operations and Supply Chain Management"
+    ]
+   }
+  },
   "Auburn University": {
    "schools": [
     "Raymond J. Harbert College of Business",
@@ -6604,6 +6776,17 @@
    "bySchool": {
     "W. Fielding Rubel School of Business": [
      "Business Technology and Artificial Intelligence"
+    ]
+   }
+  },
+  "Bellevue University": {
+   "schools": [],
+   "units": [
+    "Business Analytics"
+   ],
+   "bySchool": {
+    "": [
+     "Business Analytics"
     ]
    }
   },
@@ -7257,6 +7440,17 @@
     ]
    }
   },
+  "Chinese Academy of Sciences": {
+   "schools": [],
+   "units": [
+    "Management Science/OR"
+   ],
+   "bySchool": {
+    "": [
+     "Management Science/OR"
+    ]
+   }
+  },
   "Chinese University of Hong Kong": {
    "schools": [
     "CUHK Business School",
@@ -7413,13 +7607,19 @@
    }
   },
   "Colorado School of Mines": {
-   "schools": [],
+   "schools": [
+    "Department of Economics and Business"
+   ],
    "units": [
+    "BA/OM/OR/Stochastic models/Data-driven/AI",
     "BA/OR"
    ],
    "bySchool": {
     "": [
      "BA/OR"
+    ],
+    "Department of Economics and Business": [
+     "BA/OM/OR/Stochastic models/Data-driven/AI"
     ]
    }
   },
@@ -7606,9 +7806,13 @@
     "Cranfield School of Management"
    ],
    "units": [
+    "Information Systems and Cyber",
     "Logistics, Procurement and Supply Chain Management"
    ],
    "bySchool": {
+    "": [
+     "Information Systems and Cyber"
+    ],
     "Cranfield School of Management": [
      "Logistics, Procurement and Supply Chain Management"
     ]
@@ -8175,11 +8379,13 @@
    "schools": [],
    "units": [
     "BA/DS",
+    "Business, Economics, and Logistics and Supply Chain Management",
     "Data Science and Business Analytics"
    ],
    "bySchool": {
     "": [
      "BA/DS",
+     "Business, Economics, and Logistics and Supply Chain Management",
      "Data Science and Business Analytics"
     ]
    }
@@ -8539,11 +8745,13 @@
     "Harvard Medical School"
    ],
    "units": [
+    "HBS AI Institute – LISH/Data Science and AI Operations Lab",
     "Health Care Policy",
     "Technology and Operations Management"
    ],
    "bySchool": {
     "Harvard Business School": [
+     "HBS AI Institute – LISH/Data Science and AI Operations Lab",
      "Technology and Operations Management"
     ],
     "Harvard Medical School": [
@@ -8600,6 +8808,19 @@
     ],
     "College of Business": [
      "Operations Management"
+    ]
+   }
+  },
+  "Heriot-Watt University": {
+   "schools": [
+    "School of Business Design and Social Sciences"
+   ],
+   "units": [
+    "Operations and Analytics"
+   ],
+   "bySchool": {
+    "School of Business Design and Social Sciences": [
+     "Operations and Analytics"
     ]
    }
   },
@@ -9032,6 +9253,17 @@
     ]
    }
   },
+  "Johns Hopkins University Data Science and AI Institute": {
+   "schools": [],
+   "units": [
+    "Data Science and AI"
+   ],
+   "bySchool": {
+    "": [
+     "Data Science and AI"
+    ]
+   }
+  },
   "Johnson and Wales University": {
    "schools": [
     "College of Hospitality and Business"
@@ -9142,6 +9374,19 @@
     ]
    }
   },
+  "King’s College London": {
+   "schools": [
+    "Faculty of Natural"
+   ],
+   "units": [
+    "Mathematical and Engineering Sciences, Mathematics"
+   ],
+   "bySchool": {
+    "Faculty of Natural": [
+     "Mathematical and Engineering Sciences, Mathematics"
+    ]
+   }
+  },
   "Koç University": {
    "schools": [
     "College of Administrative Sciences and Economics (CASE)",
@@ -9248,6 +9493,17 @@
    "bySchool": {
     "Management School": [
      "Management Science"
+    ]
+   }
+  },
+  "Laurentian University": {
+   "schools": [],
+   "units": [
+    "Operations Management"
+   ],
+   "bySchool": {
+    "": [
+     "Operations Management"
     ]
    }
   },
@@ -9959,6 +10215,17 @@
    "bySchool": {
     "": [
      "SCM/Quantitative Analysis"
+    ]
+   }
+  },
+  "New Mexico Highlands University": {
+   "schools": [],
+   "units": [
+    "Supply Chain Management"
+   ],
+   "bySchool": {
+    "": [
+     "Supply Chain Management"
     ]
    }
   },
@@ -10700,9 +10967,13 @@
     "Saunders College of Business"
    ],
    "units": [
-    "Management"
+    "Management",
+    "Management Information Systems"
    ],
    "bySchool": {
+    "": [
+     "Management Information Systems"
+    ],
     "Saunders College of Business": [
      "Management"
     ]
@@ -10809,6 +11080,17 @@
    "bySchool": {
     "Rutgers Business School": [
      "Supply Chain Management"
+    ]
+   }
+  },
+  "Rutgers University-New Brunswick": {
+   "schools": [],
+   "units": [
+    "Industrial and Systems Engineering"
+   ],
+   "bySchool": {
+    "": [
+     "Industrial and Systems Engineering"
     ]
    }
   },
@@ -11303,6 +11585,17 @@
     ]
    }
   },
+  "St Joseph’s Institute of Management": {
+   "schools": [],
+   "units": [
+    "Business Analytics/Production, Operations and Decision Sciences"
+   ],
+   "bySchool": {
+    "": [
+     "Business Analytics/Production, Operations and Decision Sciences"
+    ]
+   }
+  },
   "St. Cloud State University": {
    "schools": [],
    "units": [
@@ -11673,6 +11966,17 @@
     ]
    }
   },
+  "Texas A&M University - Texarkana": {
+   "schools": [],
+   "units": [
+    "Engineering Management"
+   ],
+   "bySchool": {
+    "": [
+     "Engineering Management"
+    ]
+   }
+  },
   "Texas A&M University-Corpus Christi": {
    "schools": [
     "College of Engineering and Computer Science"
@@ -11683,6 +11987,17 @@
    "bySchool": {
     "College of Engineering and Computer Science": [
      "Industrial Engineering"
+    ]
+   }
+  },
+  "Texas A&M University-San Antonio": {
+   "schools": [],
+   "units": [
+    "Supply Chain Management"
+   ],
+   "bySchool": {
+    "": [
+     "Supply Chain Management"
     ]
    }
   },
@@ -11744,6 +12059,7 @@
     "Analytics",
     "Department of Management",
     "Engineering Technology",
+    "Information Systems",
     "Information Systems and Analytics",
     "IS",
     "IS and Analytics"
@@ -11751,6 +12067,7 @@
    "bySchool": {
     "": [
      "Analytics",
+     "Information Systems",
      "IS",
      "IS and Analytics"
     ],
@@ -11939,6 +12256,19 @@
    "bySchool": {
     "School of Economics and Management": [
      "Operations Management"
+    ]
+   }
+  },
+  "Toulouse Business School (TBS Education)": {
+   "schools": [
+    "Toulouse Business School"
+   ],
+   "units": [
+    "Information, Operations and Management Sciences"
+   ],
+   "bySchool": {
+    "Toulouse Business School": [
+     "Information, Operations and Management Sciences"
     ]
    }
   },
@@ -12313,7 +12643,8 @@
    "units": [
     "Accounting and Business Analytics",
     "Accounting, Operations and Information Systems",
-    "BA"
+    "BA",
+    "Operation Management"
    ],
    "bySchool": {
     "": [
@@ -12321,7 +12652,8 @@
     ],
     "Alberta School of Business": [
      "Accounting and Business Analytics",
-     "Accounting, Operations and Information Systems"
+     "Accounting, Operations and Information Systems",
+     "Operation Management"
     ]
    }
   },
@@ -12844,7 +13176,6 @@
     "Cullen College of Engineering"
    ],
    "units": [
-    "Business Analytics",
     "Decision and IIS",
     "Department of Decision and Information Sciences",
     "Industrial and Systems Engineering",
@@ -12854,7 +13185,8 @@
     "OM/SCM",
     "Operations Management",
     "SCM/OM",
-    "The Bauer Human-Centered Artificial Intelligence Institute"
+    "The Bauer Human-Centered Artificial Intelligence Institute",
+    "University of Houston (Bauer Human-Centered AI Institute)"
    ],
    "bySchool": {
     "": [
@@ -12867,9 +13199,9 @@
      "SCM/OM"
     ],
     "C. T. Bauer College of Business": [
-     "Business Analytics",
      "Department of Decision and Information Sciences",
-     "The Bauer Human-Centered Artificial Intelligence Institute"
+     "The Bauer Human-Centered Artificial Intelligence Institute",
+     "University of Houston (Bauer Human-Centered AI Institute)"
     ],
     "Cullen College of Engineering": [
      "Industrial and Systems Engineering"
@@ -12954,6 +13286,17 @@
     ]
    }
   },
+  "University of Kalba": {
+   "schools": [],
+   "units": [
+    "Business Analytics"
+   ],
+   "bySchool": {
+    "": [
+     "Business Analytics"
+    ]
+   }
+  },
   "University of Kansas": {
    "schools": [
     "School of Business"
@@ -12990,6 +13333,17 @@
     ],
     "Martin School of Public Policy and Administration": [
      "Public and Nonprofit Management"
+    ]
+   }
+  },
+  "University of Lausanne": {
+   "schools": [],
+   "units": [
+    "Operations and Supply Chain Management"
+   ],
+   "bySchool": {
+    "": [
+     "Operations and Supply Chain Management"
     ]
    }
   },
@@ -13191,6 +13545,17 @@
    "bySchool": {
     "": [
      "Management Science and Information Systems"
+    ]
+   }
+  },
+  "University of Massachusetts Dartmouth": {
+   "schools": [],
+   "units": [
+    "Smart manufacturing processes and systems design; AI/Machine Learning-driven manufacturing process optimization, monitoring, diagnosis, and prognostics; digital twins for manufacturing and engineered systems; advanced st"
+   ],
+   "bySchool": {
+    "": [
+     "Smart manufacturing processes and systems design; AI/Machine Learning-driven manufacturing process optimization, monitoring, diagnosis, and prognostics; digital twins for manufacturing and engineered systems; advanced st"
     ]
    }
   },
@@ -13473,10 +13838,14 @@
     "College of Engineering"
    ],
    "units": [
+    "Information Systems",
     "Marketing",
     "Mechanical, Industrial, and Materials Engineering"
    ],
    "bySchool": {
+    "": [
+     "Information Systems"
+    ],
     "College of Business": [
      "Marketing"
     ],
@@ -13541,11 +13910,13 @@
     "Kenan-Flagler Business School"
    ],
    "units": [
+    "Computer Science — Safeguarding AI in Health",
     "Operations",
     "Statistics and Operations Research"
    ],
    "bySchool": {
     "College of Arts and Sciences": [
+     "Computer Science — Safeguarding AI in Health",
      "Statistics and Operations Research"
     ],
     "Kenan-Flagler Business School": [
@@ -14137,6 +14508,7 @@
    ],
    "units": [
     "Healthcare Management",
+    "Information Systems",
     "OM",
     "OM/IS (Healthcare Management)",
     "Operations Management Area"
@@ -14148,6 +14520,7 @@
     ],
     "Naveen Jindal School of Management": [
      "Healthcare Management",
+     "Information Systems",
      "Operations Management Area"
     ]
    }
@@ -14339,13 +14712,18 @@
   },
   "University of Washington": {
    "schools": [
+    "College of Arts and Sciences",
     "Michael G. Foster School of Business"
    ],
    "units": [
+    "Applied Mathematics",
     "Information Systems and Operations Management",
     "Marketing and International Business"
    ],
    "bySchool": {
+    "College of Arts and Sciences": [
+     "Applied Mathematics"
+    ],
     "Michael G. Foster School of Business": [
      "Information Systems and Operations Management",
      "Marketing and International Business"
@@ -14601,10 +14979,12 @@
   "Vienna University of Economics and Business": {
    "schools": [],
    "units": [
+    "Business Analytics and Decision Sciences",
     "Transport and Logistics Management"
    ],
    "bySchool": {
     "": [
+     "Business Analytics and Decision Sciences",
      "Transport and Logistics Management"
     ]
    }
@@ -15038,6 +15418,11 @@
     ]
    }
   },
+  "WU Vienna University of Economics and Business": {
+   "schools": [],
+   "units": [],
+   "bySchool": {}
+  },
   "Xi'an Jiaotong-Liverpool University": {
    "schools": [
     "International Business School Suzhou",
@@ -15132,7 +15517,8 @@
   ],
   "Alberta School of Business": [
    "Accounting and Business Analytics",
-   "Accounting, Operations and Information Systems"
+   "Accounting, Operations and Information Systems",
+   "Operation Management"
   ],
   "Allen W. and Carol M. Schmidthorst College of Business": [
    "Business Analytics, Economics and Information Systems"
@@ -15194,9 +15580,9 @@
    "Supply Chain Management"
   ],
   "C. T. Bauer College of Business": [
-   "Business Analytics",
    "Department of Decision and Information Sciences",
-   "The Bauer Human-Centered Artificial Intelligence Institute"
+   "The Bauer Human-Centered Artificial Intelligence Institute",
+   "University of Houston (Bauer Human-Centered AI Institute)"
   ],
   "Cardiff Business School": [
    "Logistics and Operations Management"
@@ -15232,6 +15618,8 @@
    "Operations Management and Information Systems"
   ],
   "College of Arts and Sciences": [
+   "Applied Mathematics",
+   "Computer Science — Safeguarding AI in Health",
    "Statistics and Operations Research"
   ],
   "College of Business": [
@@ -15430,6 +15818,9 @@
   "Department of Business Administration": [
    "Business Analytics and Operations"
   ],
+  "Department of Economics and Business": [
+   "BA/OM/OR/Stochastic models/Data-driven/AI"
+  ],
   "Desautels Faculty of Management": [
    "Operations Management"
   ],
@@ -15524,6 +15915,9 @@
   "Faculty of Management": [
    "Operations and Supply Chain Management"
   ],
+  "Faculty of Natural": [
+   "Mathematical and Engineering Sciences, Mathematics"
+  ],
   "Faculty of Science": [
    "Mathematics, Analytics and Optimization"
   ],
@@ -15617,6 +16011,7 @@
    "Operations and Information Technology Management"
   ],
   "Harvard Business School": [
+   "HBS AI Institute – LISH/Data Science and AI Operations Lab",
    "Technology and Operations Management"
   ],
   "Harvard Medical School": [
@@ -15897,6 +16292,7 @@
   ],
   "Naveen Jindal School of Management": [
    "Healthcare Management",
+   "Information Systems",
    "Operations Management Area"
   ],
   "Neeley School of Business": [
@@ -16068,6 +16464,9 @@
   ],
   "School of Business and Management": [
    "Business Administration"
+  ],
+  "School of Business Design and Social Sciences": [
+   "Operations and Analytics"
   ],
   "School of Business-Camden": [
    "Operations Management"

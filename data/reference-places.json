@@ -330,6 +330,11 @@
   "department": "Business Technology and Artificial Intelligence"
  },
  {
+  "institution": "Bellevue University",
+  "school": "",
+  "department": "Business Analytics"
+ },
+ {
   "institution": "Belmont University",
   "school": "",
   "department": "Supply Chain Management"
@@ -665,6 +670,11 @@
   "department": "Operations and Information Systems"
  },
  {
+  "institution": "Clarkson University",
+  "school": "David D. Reh School of Business",
+  "department": "Operations and Information Systems"
+ },
+ {
   "institution": "Clemson University",
   "school": "",
   "department": "DS and Analytics/MIS"
@@ -703,6 +713,11 @@
   "institution": "Colorado School of Mines",
   "school": "",
   "department": "BA/OR"
+ },
+ {
+  "institution": "Colorado School of Mines",
+  "school": "Department of Economics and Business",
+  "department": "BA/OM/OR/Stochastic models/Data-driven/AI"
  },
  {
   "institution": "Colorado State University",
@@ -813,6 +828,11 @@
   "institution": "County College of Morris",
   "school": "",
   "department": "AI"
+ },
+ {
+  "institution": "Cranfield University",
+  "school": "",
+  "department": "Information Systems and Cyber"
  },
  {
   "institution": "CSU San Marcos",
@@ -1267,6 +1287,11 @@
  {
   "institution": "Harvard University",
   "school": "Harvard Business School",
+  "department": "HBS AI Institute – LISH/Data Science and AI Operations Lab"
+ },
+ {
+  "institution": "Harvard University",
+  "school": "Harvard Business School",
   "department": "Technology and Operations Management"
  },
  {
@@ -1315,6 +1340,11 @@
   "department": "Operations Management"
  },
  {
+  "institution": "Heriot-Watt University",
+  "school": "School of Business Design and Social Sciences",
+  "department": "Operations and Analytics"
+ },
+ {
   "institution": "High Point University",
   "school": "Earl N. Phillips School of Business",
   "department": "Supply Chain Management"
@@ -1348,6 +1378,11 @@
   "institution": "Hofstra University",
   "school": "Frank G. Zarb School of Business",
   "department": "Information Systems and Business Analytics"
+ },
+ {
+  "institution": "Hong Kong Polytechnic University",
+  "school": "Faculty of Business",
+  "department": "Logistics and Maritime Studies"
  },
  {
   "institution": "Hong Kong University of Science and Technology (Guangzhou)",
@@ -1645,6 +1680,11 @@
   "department": "Operations Management and Business Analytics"
  },
  {
+  "institution": "King’s College London",
+  "school": "Faculty of Natural, Mathematical and Engineering Sciences",
+  "department": "Mathematics"
+ },
+ {
   "institution": "Koc University",
   "school": "",
   "department": "OM/IS"
@@ -1673,6 +1713,11 @@
   "institution": "Lake Erie College",
   "school": "School of Business",
   "department": "Business Administration"
+ },
+ {
+  "institution": "Laurentian University",
+  "school": "",
+  "department": "Operations Management"
  },
  {
   "institution": "LBS",
@@ -2065,6 +2110,11 @@
   "department": "SCM/Quantitative Analysis"
  },
  {
+  "institution": "New Mexico Highlands University",
+  "school": "",
+  "department": "Supply Chain Management"
+ },
+ {
   "institution": "New Uzbekistan University",
   "school": "School of Management",
   "department": "Industrial Management"
@@ -2092,11 +2142,6 @@
  {
   "institution": "New York University Shanghai",
   "school": "",
-  "department": "Operations and Business Analytics"
- },
- {
-  "institution": "New York University Shanghai",
-  "school": "",
   "department": "Operations Management"
  },
  {
@@ -2112,12 +2157,7 @@
  {
   "institution": "New York University",
   "school": "Leonard N. Stern School of Business",
-  "department": "Technology, Operations and Statistics"
- },
- {
-  "institution": "New York University",
-  "school": "Leonard N. Stern School of Business",
-  "department": "Technology, Operations, and Statistics (Statistics Group)"
+  "department": "Technology, Operations, and Statistics"
  },
  {
   "institution": "Newcastle University",
@@ -2148,11 +2188,6 @@
   "institution": "North Carolina Central University",
   "school": "School of Business",
   "department": "Decision Sciences"
- },
- {
-  "institution": "North Carolina State University",
-  "school": "",
-  "department": "Operations and Supply Chain Management"
  },
  {
   "institution": "North Carolina State University",
@@ -2493,6 +2528,11 @@
   "institution": "Rutgers University (Stats)",
   "school": "",
   "department": "Reinforcement Learning"
+ },
+ {
+  "institution": "Rutgers University-New Brunswick",
+  "school": "",
+  "department": "Industrial and Systems Engineering"
  },
  {
   "institution": "Rutgers University",
@@ -2920,6 +2960,11 @@
   "department": "Industrial Engineering"
  },
  {
+  "institution": "Texas A&M University-San Antonio",
+  "school": "",
+  "department": "Supply Chain Management"
+ },
+ {
   "institution": "Texas A&M University–Central Texas",
   "school": "College of Business Administration",
   "department": "Logistics and Supply Chain Management"
@@ -3045,11 +3090,6 @@
   "department": "SCM/OM"
  },
  {
-  "institution": "The Hong Kong Polytechnic University",
-  "school": "Faculty of Business",
-  "department": "Logistics and Maritime Studies"
- },
- {
   "institution": "The Hong Kong University of Science and Technology",
   "school": "",
   "department": "ISOM"
@@ -3081,7 +3121,7 @@
  },
  {
   "institution": "The University of Hong Kong",
-  "school": "Faculty of Business and Economics (HKU Business School)",
+  "school": "Faculty of Business and Economics",
   "department": "Information and Innovation Management"
  },
  {
@@ -3105,6 +3145,11 @@
   "department": "Operations Management"
  },
  {
+  "institution": "Toulouse Business School (TBS Education)",
+  "school": "Toulouse Business School",
+  "department": "Information, Operations and Management Sciences"
+ },
+ {
   "institution": "Trinity University",
   "school": "Neidorff School of Business",
   "department": "Finance and Business Analytics"
@@ -3113,11 +3158,6 @@
   "institution": "Tsinghua University",
   "school": "",
   "department": "OM/IS"
- },
- {
-  "institution": "TU Eindhoven",
-  "school": "",
-  "department": "Industrial Engineering and Innovation Sciences"
  },
  {
   "institution": "Tulane University",
@@ -3173,6 +3213,11 @@
   "institution": "UCL Global Business School for Health",
   "school": "",
   "department": "Sustainable SCM"
+ },
+ {
+  "institution": "UCL Global Business School for Health",
+  "school": "Faculty of Population",
+  "department": "UCL Global Business School for Health"
  },
  {
   "institution": "UCL School of Management",
@@ -3308,6 +3353,21 @@
   "institution": "University of Alberta",
   "school": "",
   "department": "Operations Management and Business Analytics"
+ },
+ {
+  "institution": "University of Alberta",
+  "school": "Alberta School of Business",
+  "department": "Accounting and Business Analytics"
+ },
+ {
+  "institution": "University of Alberta",
+  "school": "Alberta School of Business",
+  "department": "Operation Management"
+ },
+ {
+  "institution": "University of Antwerp",
+  "school": "",
+  "department": "Applied Economics and Management"
  },
  {
   "institution": "University of Arizona",
@@ -3526,7 +3586,7 @@
  },
  {
   "institution": "University of Hong Kong",
-  "school": "HKU Business School",
+  "school": "Faculty of Business and Economics",
   "department": "Business Analytics/Statistics, Operations Management, and Information Systems"
  },
  {
@@ -3678,6 +3738,11 @@
   "institution": "University of Kentucky",
   "school": "Martin School of Public Policy and Administration",
   "department": "Public and Nonprofit Management"
+ },
+ {
+  "institution": "University of Lausanne",
+  "school": "",
+  "department": "Operations and Supply Chain Management"
  },
  {
   "institution": "University of Leeds, UK",
@@ -3917,6 +3982,11 @@
  {
   "institution": "University of North Carolina at Chapel Hill",
   "school": "College of Arts and Sciences",
+  "department": "Computer Science — Safeguarding AI in Health"
+ },
+ {
+  "institution": "University of North Carolina at Chapel Hill",
+  "school": "College of Arts and Sciences",
   "department": "Statistics and Operations Research"
  },
  {
@@ -4093,6 +4163,11 @@
   "institution": "University of South Carolina",
   "school": "Darla Moore School of Business",
   "department": "OSC(Empirical Healthcare Focus)"
+ },
+ {
+  "institution": "University of South Dakota",
+  "school": "School of Business",
+  "department": "USD-School of Business"
  },
  {
   "institution": "University of South Florida",
@@ -4336,6 +4411,11 @@
  },
  {
   "institution": "University of Washington",
+  "school": "College of Arts and Sciences",
+  "department": "Applied Mathematics"
+ },
+ {
+  "institution": "University of Washington",
   "school": "Michael G. Foster School of Business",
   "department": "Information Systems and Operations Management"
  },
@@ -4343,6 +4423,11 @@
   "institution": "University of Washington",
   "school": "Michael G. Foster School of Business",
   "department": "Marketing and International Business"
+ },
+ {
+  "institution": "University of Waterloo",
+  "school": "",
+  "department": "Management Science"
  },
  {
   "institution": "University of Wisconsin - Green Bay",
@@ -4428,6 +4513,11 @@
   "institution": "Valparaiso University",
   "school": "College of Business",
   "department": "Business Analytics"
+ },
+ {
+  "institution": "Vienna University of Economics and Business",
+  "school": "",
+  "department": "Business Analytics and Decision Sciences"
  },
  {
   "institution": "Vienna University of Economics and Business",
@@ -4560,6 +4650,11 @@
   "department": "BA"
  },
  {
+  "institution": "WHU Otto Beisheim School of Management",
+  "school": "",
+  "department": "Digital Systems, AI and Production"
+ },
+ {
   "institution": "William and Mary",
   "school": "",
   "department": "BA"
@@ -4593,6 +4688,11 @@
   "institution": "Woxsen University",
   "school": "School of Business",
   "department": "Business Analytics"
+ },
+ {
+  "institution": "WU Vienna University of Economics and Business",
+  "school": "",
+  "department": ""
  },
  {
   "institution": "Xi'an Jiaotong University",
