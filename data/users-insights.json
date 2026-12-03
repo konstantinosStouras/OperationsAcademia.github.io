@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03T03:41:28.622Z",
- "members": 503,
+ "generated": "2026-12-03T19:56:42.158Z",
+ "members": 504,
  "k": 3,
  "affiliation": {
-  "listed": 422,
+  "listed": 423,
   "other": 50,
   "none": 31
  },
@@ -21,17 +21,17 @@
     "members": 11
    },
    {
+    "name": "University of Michigan",
+    "country": "United States",
+    "members": 9
+   },
+   {
     "name": "Columbia University",
     "country": "United States",
     "members": 8
    },
    {
     "name": "Harvard University",
-    "country": "United States",
-    "members": 8
-   },
-   {
-    "name": "University of Michigan",
     "country": "United States",
     "members": 8
    },
@@ -218,7 +218,7 @@
   "shown": [
    {
     "name": "United States",
-    "members": 255
+    "members": 256
    },
    {
     "name": "Canada",
