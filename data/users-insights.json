@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-02T18:36:19.676Z",
- "members": 502,
+ "generated": "2026-12-03T03:41:28.622Z",
+ "members": 503,
  "k": 3,
  "affiliation": {
-  "listed": 421,
+  "listed": 422,
   "other": 50,
   "none": 31
  },
@@ -56,6 +56,11 @@
     "members": 6
    },
    {
+    "name": "University of California, Berkeley",
+    "country": "United States",
+    "members": 6
+   },
+   {
     "name": "University of Massachusetts Amherst",
     "country": "United States",
     "members": 6
@@ -93,11 +98,6 @@
    {
     "name": "University of Alberta",
     "country": "Canada",
-    "members": 5
-   },
-   {
-    "name": "University of California, Berkeley",
-    "country": "United States",
     "members": 5
    },
    {
@@ -218,7 +218,7 @@
   "shown": [
    {
     "name": "United States",
-    "members": 254
+    "members": 255
    },
    {
     "name": "Canada",
