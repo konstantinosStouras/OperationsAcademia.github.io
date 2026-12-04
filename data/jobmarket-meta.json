@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T22:31:45.577Z",
- "count": 825,
+ "generated": "2026-12-04T22:34:30.859Z",
+ "count": 827,
  "newestPosted": "2026-12-03",
  "oldestPosted": "2025-01-03",
  "years": {
   "2026": 425,
-  "2027": 400
+  "2027": 402
  },
  "countries": {
   "United States": 598,
@@ -21,7 +21,7 @@
   "Spain": 8,
   "Turkey": 7,
   "South Korea": 6,
-  "Australia": 4,
+  "Australia": 5,
   "Denmark": 4,
   "Philippines": 4,
   "Saudi Arabia": 4,
@@ -31,6 +31,7 @@
   "Lebanon": 3,
   "Mexico": 3,
   "Portugal": 3,
+  "Sweden": 3,
   "Switzerland": 3,
   "Cambodia": 2,
   "Chile": 2,
@@ -40,7 +41,6 @@
   "Netherlands": 2,
   "Oman": 2,
   "Qatar": 2,
-  "Sweden": 2,
   "Greece": 1,
   "Iraq": 1,
   "Italy": 1,
@@ -51,9 +51,9 @@
   "Uzbekistan": 1
  },
  "levels": {
-  "Assistant Professor": 330,
-  "Other Ranks": 169,
-  "Non-tenure track (teaching) position": 56,
+  "Assistant Professor": 331,
+  "Other Ranks": 170,
+  "Non-tenure track (teaching) position": 57,
   "Visiting Faculty (various levels)": 12,
   "Post-Doc": 6
  },
