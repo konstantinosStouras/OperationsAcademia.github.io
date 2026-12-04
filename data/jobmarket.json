@@ -26787,5 +26787,38 @@
   "source": "jobmarket-sheet",
   "addedAt": "2026-11-30T21:47:13Z",
   "owner": ""
+ },
+ {
+  "id": "2027-toronto-metropolitan-university-20261203",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-12-03",
+  "institution": "Toronto Metropolitan University",
+  "department": "IE",
+  "school": "",
+  "unit": "IE",
+  "type": "University",
+  "levels": [
+   "Assistant Professor"
+  ],
+  "applyBy": "March 1, 2027",
+  "applyByDate": "2027-03-01",
+  "comments": "",
+  "country": "Canada",
+  "countries": [
+   "Canada"
+  ],
+  "adUrl": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561761",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=Toronto%20Metropolitan%20University",
+  "characteristics": [],
+  "featured": false,
+  "source": "jobmarket-sheet",
+  "addedAt": "2026-12-04T22:31:16Z",
+  "owner": ""
  }
 ]
