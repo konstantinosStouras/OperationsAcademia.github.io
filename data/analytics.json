@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-05T13:33:00.108Z",
+ "generated": "2026-12-05T13:52:13.882Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -6362,22 +6362,22 @@
    102
   ],
   "2026-12-05": [
-   17,
-   25,
-   25
+   18,
+   27,
+   27
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 7267,
+   "views": 7268,
    "avgSec": 632
   },
   {
    "path": "/",
    "title": "",
-   "views": 5044,
+   "views": 5045,
    "avgSec": 282
   },
   {
@@ -6517,26 +6517,26 @@
   "source": "usage",
   "from": "2026-09-07",
   "to": "2026-12-05",
-  "views": 17908
+  "views": 17910
  },
  "pagesWindows": {
   "30": {
    "days": 30,
    "from": "2026-11-06",
    "to": "2026-12-05",
-   "views": 3053,
+   "views": 3055,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 1127,
-     "avgSec": 519
+     "views": 1128,
+     "avgSec": 518
     },
     {
      "path": "/",
      "title": "",
-     "views": 980,
-     "avgSec": 195
+     "views": 981,
+     "avgSec": 194
     },
     {
      "path": "/candidates.html",
@@ -6671,18 +6671,18 @@
    "days": 90,
    "from": "2026-09-07",
    "to": "2026-12-05",
-   "views": 17908,
+   "views": 17910,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 7267,
+     "views": 7268,
      "avgSec": 632
     },
     {
      "path": "/",
      "title": "",
-     "views": 5044,
+     "views": 5045,
      "avgSec": 282
     },
     {
@@ -6824,18 +6824,18 @@
    "days": 365,
    "from": "2025-12-06",
    "to": "2026-12-05",
-   "views": 36565,
+   "views": 36567,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13935,
+     "views": 13936,
      "avgSec": 384
     },
     {
      "path": "/",
      "title": "",
-     "views": 10419,
+     "views": 10420,
      "avgSec": 184
     },
     {
@@ -7553,18 +7553,18 @@
    "days": 0,
    "from": "2023-06-16",
    "to": "2026-12-05",
-   "views": 145441,
+   "views": 145443,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 50549,
+     "views": 50550,
      "avgSec": 106
     },
     {
      "path": "/",
      "title": "",
-     "views": 38660,
+     "views": 38661,
      "avgSec": 50
     },
     {
@@ -9270,7 +9270,7 @@
    "to": "2026-12-05",
    "metric": "visits",
    "zone": "UTC",
-   "total": 17908,
+   "total": 17910,
    "items": [
     {
      "name": "00",
@@ -9326,7 +9326,7 @@
     },
     {
      "name": "13",
-     "value": 727
+     "value": 729
     },
     {
      "name": "14",
@@ -9887,7 +9887,7 @@
   "source": "usage",
   "from": "2026-09-07",
   "to": "2026-12-05",
-  "sessions": 17908,
+  "sessions": 17910,
   "avgSessionSec": 445,
   "viewsPerSession": 1
  },
@@ -10364,7 +10364,7 @@
     "days": 30,
     "from": "2026-11-06",
     "to": "2026-12-05",
-    "seen": 2040,
+    "seen": 2041,
     "resolved": 653,
     "academic": 65,
     "placed": 385,
@@ -10591,7 +10591,7 @@
     "days": 90,
     "from": "2026-09-07",
     "to": "2026-12-05",
-    "seen": 9996,
+    "seen": 9997,
     "resolved": 3092,
     "academic": 183,
     "placed": 1507,
@@ -10946,7 +10946,7 @@
     "days": 365,
     "from": "2026-08-30",
     "to": "2026-12-05",
-    "seen": 10828,
+    "seen": 10829,
     "resolved": 3299,
     "academic": 186,
     "placed": 1530,
@@ -11313,7 +11313,7 @@
     "days": 0,
     "from": "2026-08-30",
     "to": "2026-12-05",
-    "seen": 10828,
+    "seen": 10829,
     "resolved": 3299,
     "academic": 186,
     "placed": 1530,
@@ -11678,15 +11678,15 @@
    }
   },
   "recentDays": 7,
-  "seen": 10828,
+  "seen": 10829,
   "resolved": 3299,
   "academic": 186,
   "placed": 1530
  },
  "totals": {
-  "visitors": 50026,
-  "sessions": 72235,
-  "pageviews": 145499,
+  "visitors": 50027,
+  "sessions": 72237,
+  "pageviews": 145501,
   "days": 1269,
   "universities": 89
  },
