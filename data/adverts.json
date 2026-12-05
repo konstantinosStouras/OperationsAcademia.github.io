@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:26:06Z",
+ "generated": "2026-12-05T16:36:45Z",
  "ads": {
   "academicjobsonline.org/ajo/jobs/32106": {
    "url": "https://academicjobsonline.org/ajo/jobs/32106",
@@ -399,7 +399,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-27T17:40:00Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "apply.ap1.interfolio.com/119202": {
    "url": "https://apply.ap1.interfolio.com/119202",
@@ -1505,6 +1505,22 @@
    "employmentType": "",
    "checkedAt": "2026-12-03T09:27:45Z"
   },
+  "apply.interfolio.com/196755": {
+   "url": "https://apply.interfolio.com/196755",
+   "status": "unreadable",
+   "via": "page",
+   "title": "",
+   "institution": "",
+   "school": "",
+   "department": "",
+   "location": "",
+   "posted": "",
+   "applyByDate": "",
+   "applyByProse": "",
+   "listedUntil": "",
+   "employmentType": "",
+   "checkedAt": "2026-12-05T16:36:45Z"
+  },
   "apply.interfolio.com/197101": {
    "url": "https://apply.interfolio.com/197101",
    "status": "unreadable",
@@ -1763,7 +1779,7 @@
   },
   "bsu.wd12.myworkdayjobs.com/en-US/External/details/Assistant-Professor-of-Info-Systems---Operations-Management_R-03341": {
    "url": "https://bsu.wd12.myworkdayjobs.com/en-US/External/details/Assistant-Professor-of-Info-Systems---Operations-Management_R-03341",
-   "status": "ok",
+   "status": "unreadable",
    "via": "page",
    "title": "Assistant Professor of Info. Systems & Operations Management",
    "institution": "Ball State University",
@@ -1775,7 +1791,7 @@
    "applyByProse": "",
    "listedUntil": "2026-12-04",
    "employmentType": "FULL_TIME",
-   "checkedAt": "2026-11-25T18:12:22Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "bucknell.wd1.myworkdayjobs.com/en-US/External/job/Holmes-Hall/Open-Rank--Professional-Track-Faculty--Business-Analytics_R0000002856?ad_id=4F637C5C-2082-4EE3-8775-0092855A5C07&applicant_id=DC5A4A74-20D9-44AE-A55F-0D45B799CE9C": {
    "url": "https://bucknell.wd1.myworkdayjobs.com/en-US/External/job/Holmes-Hall/Open-Rank--Professional-Track-Faculty--Business-Analytics_R0000002856?applicant_id=DC5A4A74-20D9-44AE-A55F-0D45B799CE9C&ad_id=4F637C5C-2082-4EE3-8775-0092855A5C07",
@@ -2051,7 +2067,7 @@
   },
   "careercenter.informs.org/job/assistant-professor-in-industrial-and-systems-engineering-quantum-optimization-columbia-missouri-5550": {
    "url": "https://careercenter.informs.org/job/assistant-professor-in-industrial-and-systems-engineering-quantum-optimization-columbia-missouri-5550",
-   "status": "ok",
+   "status": "gone",
    "via": "page",
    "title": "Assistant Professor in Industrial and Systems Engineering – Quantum Optimization",
    "institution": "University of Missouri",
@@ -2063,7 +2079,7 @@
    "applyByProse": "Applications will be reviewed starting November 16, 2026 and will continue until the position is filled.",
    "listedUntil": "",
    "employmentType": "FULL_TIME",
-   "checkedAt": "2026-11-28T16:25:02Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "careercenter.informs.org/job/assistant-professor-in-operations-management-evanston-illinois-5481": {
    "url": "https://careercenter.informs.org/job/assistant-professor-in-operations-management-evanston-illinois-5481",
@@ -2639,7 +2655,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-28T16:25:02Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "careers.fresnostate.edu/en-us/job/551845": {
    "url": "https://careers.fresnostate.edu/en-us/job/551845",
@@ -3087,7 +3103,7 @@
    "applyByProse": "Assistant Professor of Information Systems - Department of Systems and Operations Management #27-06",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "careers.pageuppeople.com/968/cw/en-us/job/535250?lApplicationSubSourceID=11250": {
    "url": "https://careers.pageuppeople.com/968/cw/en-us/job/535250?lApplicationSubSourceID=11250",
@@ -3489,6 +3505,22 @@
    "employmentType": "",
    "checkedAt": "2026-10-04T13:29:21Z"
   },
+  "careers.wmu.se/jobs/8792625-associate-or-assistant-professor": {
+   "url": "https://careers.wmu.se/jobs/8792625-associate-or-assistant-professor",
+   "status": "ok",
+   "via": "page",
+   "title": "Associate or Assistant Professor",
+   "institution": "WMU",
+   "school": "",
+   "department": "Faculty",
+   "location": "Malmö HQ",
+   "posted": "",
+   "applyByDate": "2027-01-15",
+   "applyByProse": "Deadline for applications 15 January, 2027 Starting date 01 June, 2027 Please attach t",
+   "listedUntil": "",
+   "employmentType": "CONTRACTOR",
+   "checkedAt": "2026-12-05T16:36:45Z"
+  },
   "careersmanager.pageuppeople.com/873/sm/en-us/job/553747/assistant-professor-of-operations-supply-chain-and-business-analytics": {
    "url": "https://careersmanager.pageuppeople.com/873/sm/en-us/job/553747/assistant-professor-of-operations-supply-chain-and-business-analytics",
    "status": "ok",
@@ -3583,7 +3615,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-28T16:25:02Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "connect.informs.org/discussion/assistantassociate-professor-management-science-operations-management-supply-chain-management-management-information-systems-marketing-logistics-universidad-de-los-andes-chile": {
    "url": "https://connect.informs.org/discussion/assistantassociate-professor-management-science-operations-management-supply-chain-management-management-information-systems-marketing-logistics-universidad-de-los-andes-chile",
@@ -3887,7 +3919,7 @@
    "applyByProse": "",
    "listedUntil": "2027-01-18",
    "employmentType": "FULL_TIME",
-   "checkedAt": "2026-11-28T16:25:02Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "employment.marquette.edu/postings/24037": {
    "url": "https://employment.marquette.edu/postings/24037",
@@ -4079,7 +4111,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "FULL_TIME",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "external-careers.jobs.unsw.edu.au/en/job/534991/lecturer-senior-lecturer-school-of-information-systems-technology-management-unsw-business-school": {
    "url": "https://external-careers.jobs.unsw.edu.au/en/job/534991/lecturer-senior-lecturer-school-of-information-systems-technology-management-unsw-business-school",
@@ -4143,7 +4175,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-27T17:40:00Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "facultycareers.gsu.edu/postings/6565": {
    "url": "https://facultycareers.gsu.edu/postings/6565",
@@ -4400,6 +4432,22 @@
    "listedUntil": "",
    "employmentType": "",
    "checkedAt": "2026-11-28T16:25:02Z"
+  },
+  "hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561761": {
+   "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561761",
+   "status": "unreadable",
+   "via": "page",
+   "title": "Career Opportunities",
+   "institution": "",
+   "school": "",
+   "department": "",
+   "location": "",
+   "posted": "",
+   "applyByDate": "",
+   "applyByProse": "",
+   "listedUntil": "",
+   "employmentType": "",
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "hr.kimep.kz/en-US/Home/Vacancy/718": {
    "url": "https://hr.kimep.kz/en-US/Home/Vacancy/718",
@@ -4767,7 +4815,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-27T17:40:00Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "jobmarket.unibocconi.eu/index.php?type=j": {
    "url": "https://jobmarket.unibocconi.eu/index.php?type=j",
@@ -4819,7 +4867,7 @@
   },
   "jobs.apply.vt.edu/jobs/assistant-professor-operations-research-blacksburg-virginia-united-states": {
    "url": "https://jobs.apply.vt.edu/jobs/assistant-professor-operations-research-blacksburg-virginia-united-states",
-   "status": "ok",
+   "status": "gone",
    "via": "page",
    "title": "Assistant Professor - Operations Research",
    "institution": "Virginia Tech",
@@ -4831,7 +4879,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "FULL_TIME",
-   "checkedAt": "2026-11-27T17:40:00Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "jobs.auburn.edu/auburn-careers-home/jobs/10326?lang=en-us": {
    "url": "https://jobs.auburn.edu/auburn-careers-home/jobs/10326?lang=en-us",
@@ -5823,7 +5871,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "jobs.oakland.edu/postings/36334": {
    "url": "https://jobs.oakland.edu/postings/36334",
@@ -7039,7 +7087,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "recrutement.skema.edu/?id=1612&page=advertisement_display": {
    "url": "https://recrutement.skema.edu/?page=advertisement_display&id=1612",
@@ -7055,7 +7103,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "recrutement.skema.edu/?id=1613&page=advertisement_display": {
    "url": "https://recrutement.skema.edu/?page=advertisement_display&id=1613",
@@ -7071,7 +7119,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "recrutement.skema.edu/?id=1620&page=advertisement_display": {
    "url": "https://recrutement.skema.edu/?page=advertisement_display&id=1620",
@@ -7567,7 +7615,7 @@
    "applyByProse": "",
    "listedUntil": "2027-03-14",
    "employmentType": "Full time",
-   "checkedAt": "2026-11-23T19:30:11Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "ucl.ac.uk/work-at-ucl/search-ucl-jobs/details?jobId=37142&jobTitle=Lecturer in Technology and Operations Management": {
    "url": "https://www.ucl.ac.uk/work-at-ucl/search-ucl-jobs/details?jobId=37142&jobTitle=Lecturer+in+Technology+and+Operations+Management",
@@ -7680,6 +7728,22 @@
    "listedUntil": "",
    "employmentType": "",
    "checkedAt": "2026-11-01T14:32:07Z"
+  },
+  "unimelb.wd105.myworkdayjobs.com/en-US/uom_external_career/job/Parkville/Lecturer-Senior-Lecturer-in-Management--Education-and-Research-_JR-019896-1": {
+   "url": "https://unimelb.wd105.myworkdayjobs.com/en-US/uom_external_career/job/Parkville/Lecturer-Senior-Lecturer-in-Management--Education-and-Research-_JR-019896-1?",
+   "status": "ok",
+   "via": "page",
+   "title": "Lecturer/Senior Lecturer in Management (Education and Research)",
+   "institution": "UOM University of Melbourne",
+   "school": "Business and Economics",
+   "department": "Management and Marketing",
+   "location": "Parkville",
+   "posted": "2026-12-04",
+   "applyByDate": "",
+   "applyByProse": "Tuesday 5 January 2027 at 11:55pm, Australian Eastern Daylight Time (AEDT)",
+   "listedUntil": "2027-01-06",
+   "employmentType": "Full time",
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "unm.csod.com/ux/ats/careersite/18/home/requisition/34631?c=unm": {
    "url": "https://unm.csod.com/ux/ats/careersite/18/home/requisition/34631?c=unm",
@@ -7903,7 +7967,7 @@
    "applyByProse": "",
    "listedUntil": "",
    "employmentType": "",
-   "checkedAt": "2026-11-24T19:06:45Z"
+   "checkedAt": "2026-12-05T16:36:45Z"
   },
   "vcu.csod.com/ux/ats/careersite/1/home/requisition/7112?amp;sq=req7112&c=vcu&sq=req7112": {
    "url": "https://vcu.csod.com/ux/ats/careersite/1/home/requisition/7112?c=vcu&sq=req7112&amp;sq=req7112",
