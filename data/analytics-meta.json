@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T21:37:41.654Z",
+ "generated": "2026-12-06T02:44:09.681Z",
  "sources": [
   {
    "source": "usage",
-   "days": 111,
+   "days": 112,
    "from": "",
    "to": ""
   },
@@ -14,9 +14,9 @@
    "to": ""
   }
  ],
- "days": 1269,
+ "days": 1270,
  "from": "2023-06-16",
- "to": "2026-12-05",
- "visitors": 50039,
- "pageviews": 145517
+ "to": "2026-12-06",
+ "visitors": 50048,
+ "pageviews": 145533
 }
