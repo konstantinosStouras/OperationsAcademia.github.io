@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-04T22:35:04.664Z",
- "count": 828,
+ "generated": "2026-12-07T21:47:20.630Z",
+ "count": 845,
  "newestPosted": "2026-12-03",
  "oldestPosted": "2025-01-03",
  "years": {
   "2026": 425,
-  "2027": 403
+  "2027": 420
  },
  "countries": {
-  "United States": 598,
-  "China": 30,
+  "United States": 608,
+  "China": 31,
   "United Kingdom": 28,
-  "Canada": 21,
+  "Canada": 25,
   "Hong Kong": 13,
   "France": 12,
   "United Arab Emirates": 12,
-  "Singapore": 10,
+  "Singapore": 11,
   "Germany": 9,
   "India": 8,
   "Spain": 8,
@@ -23,11 +23,11 @@
   "South Korea": 6,
   "Australia": 5,
   "Denmark": 4,
+  "Finland": 4,
   "Philippines": 4,
   "Saudi Arabia": 4,
   "Austria": 3,
   "Belgium": 3,
-  "Finland": 3,
   "Lebanon": 3,
   "Mexico": 3,
   "Portugal": 3,
@@ -53,9 +53,9 @@
  "levels": {
   "Assistant Professor": 331,
   "Other Ranks": 171,
-  "Non-tenure track (teaching) position": 57,
-  "Visiting Faculty (various levels)": 12,
-  "Post-Doc": 6
+  "Non-tenure track (teaching) position": 59,
+  "Post-Doc": 21,
+  "Visiting Faculty (various levels)": 12
  },
  "sheets": [
   "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8"
