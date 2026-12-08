@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-05T18:45:15.935Z",
- "members": 506,
+ "generated": "2026-12-08T05:28:42.732Z",
+ "members": 507,
  "k": 3,
  "affiliation": {
-  "listed": 424,
+  "listed": 425,
   "other": 51,
   "none": 31
  },
@@ -31,14 +31,14 @@
     "members": 8
    },
    {
-    "name": "Harvard University",
+    "name": "Georgia Institute of Technology",
     "country": "United States",
     "members": 8
    },
    {
-    "name": "Georgia Institute of Technology",
+    "name": "Harvard University",
     "country": "United States",
-    "members": 7
+    "members": 8
    },
    {
     "name": "Massachusetts Institute of Technology",
@@ -218,7 +218,7 @@
   "shown": [
    {
     "name": "United States",
-    "members": 257
+    "members": 258
    },
    {
     "name": "Canada",
