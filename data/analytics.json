@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09T18:08:41.061Z",
+ "generated": "2026-12-09T19:23:15.851Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -6382,22 +6382,22 @@
    132
   ],
   "2026-12-09": [
-   35,
-   64,
-   64
+   37,
+   70,
+   70
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 7070,
+   "views": 7073,
    "avgSec": 627
   },
   {
    "path": "/",
    "title": "",
-   "views": 4857,
+   "views": 4858,
    "avgSec": 263
   },
   {
@@ -6409,8 +6409,8 @@
   {
    "path": "/post-a-job.html",
    "title": "",
-   "views": 748,
-   "avgSec": 180
+   "views": 749,
+   "avgSec": 179
   },
   {
    "path": "/universities.html",
@@ -6445,8 +6445,8 @@
   {
    "path": "/profile-analytics.html",
    "title": "",
-   "views": 204,
-   "avgSec": 393
+   "views": 205,
+   "avgSec": 391
   },
   {
    "path": "/previous-markets.html",
@@ -6537,25 +6537,25 @@
   "source": "usage",
   "from": "2026-09-11",
   "to": "2026-12-09",
-  "views": 17452
+  "views": 17458
  },
  "pagesWindows": {
   "30": {
    "days": 30,
    "from": "2026-11-10",
    "to": "2026-12-09",
-   "views": 2840,
+   "views": 2846,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 1032,
-     "avgSec": 544
+     "views": 1035,
+     "avgSec": 545
     },
     {
      "path": "/",
      "title": "",
-     "views": 959,
+     "views": 960,
      "avgSec": 209
     },
     {
@@ -6591,7 +6591,7 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 44,
+     "views": 45,
      "avgSec": 64
     },
     {
@@ -6603,8 +6603,8 @@
     {
      "path": "/post-a-job.html",
      "title": "",
-     "views": 19,
-     "avgSec": 339
+     "views": 20,
+     "avgSec": 322
     },
     {
      "path": "/previous-markets.html",
@@ -6691,18 +6691,18 @@
    "days": 90,
    "from": "2026-09-11",
    "to": "2026-12-09",
-   "views": 17452,
+   "views": 17458,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 7070,
+     "views": 7073,
      "avgSec": 627
     },
     {
      "path": "/",
      "title": "",
-     "views": 4857,
+     "views": 4858,
      "avgSec": 263
     },
     {
@@ -6714,8 +6714,8 @@
     {
      "path": "/post-a-job.html",
      "title": "",
-     "views": 748,
-     "avgSec": 180
+     "views": 749,
+     "avgSec": 179
     },
     {
      "path": "/universities.html",
@@ -6750,8 +6750,8 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 204,
-     "avgSec": 393
+     "views": 205,
+     "avgSec": 391
     },
     {
      "path": "/previous-markets.html",
@@ -6844,18 +6844,18 @@
    "days": 365,
    "from": "2025-12-10",
    "to": "2026-12-09",
-   "views": 36600,
+   "views": 36606,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13941,
+     "views": 13944,
      "avgSec": 391
     },
     {
      "path": "/",
      "title": "",
-     "views": 10459,
+     "views": 10460,
      "avgSec": 186
     },
     {
@@ -6879,7 +6879,7 @@
     {
      "path": "/post-a-job.html",
      "title": "",
-     "views": 917,
+     "views": 918,
      "avgSec": 215
     },
     {
@@ -6927,8 +6927,8 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 204,
-     "avgSec": 393
+     "views": 205,
+     "avgSec": 391
     },
     {
      "path": "/analytics.html",
@@ -7573,18 +7573,18 @@
    "days": 0,
    "from": "2023-06-16",
    "to": "2026-12-09",
-   "views": 145821,
+   "views": 145827,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 50703,
+     "views": 50706,
      "avgSec": 108
     },
     {
      "path": "/",
      "title": "",
-     "views": 38791,
+     "views": 38792,
      "avgSec": 50
     },
     {
@@ -7650,7 +7650,7 @@
     {
      "path": "/post-a-job.html",
      "title": "",
-     "views": 917,
+     "views": 918,
      "avgSec": 215
     },
     {
@@ -7722,8 +7722,8 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 204,
-     "avgSec": 393
+     "views": 205,
+     "avgSec": 391
     },
     {
      "path": "/Helen Wang Placement.html",
@@ -9290,7 +9290,7 @@
    "to": "2026-12-09",
    "metric": "visits",
    "zone": "UTC",
-   "total": 17452,
+   "total": 17458,
    "items": [
     {
      "name": "00",
@@ -9366,11 +9366,11 @@
     },
     {
      "name": "18",
-     "value": 785
+     "value": 789
     },
     {
      "name": "19",
-     "value": 947
+     "value": 949
     },
     {
      "name": "20",
@@ -9907,7 +9907,7 @@
   "source": "usage",
   "from": "2026-09-11",
   "to": "2026-12-09",
-  "sessions": 17452,
+  "sessions": 17458,
   "avgSessionSec": 438,
   "viewsPerSession": 1
  },
@@ -10372,7 +10372,7 @@
     "days": 30,
     "from": "2026-11-10",
     "to": "2026-12-09",
-    "seen": 1978,
+    "seen": 1981,
     "resolved": 616,
     "academic": 57,
     "placed": 351,
@@ -10591,7 +10591,7 @@
     "days": 90,
     "from": "2026-09-11",
     "to": "2026-12-09",
-    "seen": 9831,
+    "seen": 9834,
     "resolved": 3017,
     "academic": 182,
     "placed": 1516,
@@ -10946,7 +10946,7 @@
     "days": 365,
     "from": "2026-08-30",
     "to": "2026-12-09",
-    "seen": 11114,
+    "seen": 11117,
     "resolved": 3371,
     "academic": 192,
     "placed": 1566,
@@ -11313,7 +11313,7 @@
     "days": 0,
     "from": "2026-08-30",
     "to": "2026-12-09",
-    "seen": 11114,
+    "seen": 11117,
     "resolved": 3371,
     "academic": 192,
     "placed": 1566,
@@ -11678,15 +11678,15 @@
    }
   },
   "recentDays": 7,
-  "seen": 11114,
+  "seen": 11117,
   "resolved": 3371,
   "academic": 192,
   "placed": 1566
  },
  "totals": {
-  "visitors": 50227,
-  "sessions": 72615,
-  "pageviews": 145879,
+  "visitors": 50229,
+  "sessions": 72621,
+  "pageviews": 145885,
   "days": 1273,
   "universities": 89
  },
