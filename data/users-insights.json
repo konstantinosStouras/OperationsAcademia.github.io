@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-09T02:31:25.049Z",
- "members": 509,
+ "generated": "2026-12-10T19:29:57.284Z",
+ "members": 512,
  "k": 3,
  "affiliation": {
-  "listed": 426,
+  "listed": 430,
   "other": 52,
-  "none": 31
+  "none": 30
  },
  "universities": {
-  "count": 179,
+  "count": 181,
   "shown": [
    {
     "name": "National University of Singapore",
@@ -18,7 +18,7 @@
    {
     "name": "Cornell University",
     "country": "United States",
-    "members": 11
+    "members": 12
    },
    {
     "name": "University of Michigan",
@@ -51,6 +51,11 @@
     "members": 7
    },
    {
+    "name": "The Hong Kong Polytechnic University",
+    "country": "Hong Kong",
+    "members": 6
+   },
+   {
     "name": "Northwestern University",
     "country": "United States",
     "members": 6
@@ -78,11 +83,6 @@
    {
     "name": "Duke University",
     "country": "United States",
-    "members": 5
-   },
-   {
-    "name": "The Hong Kong Polytechnic University",
-    "country": "Hong Kong",
     "members": 5
    },
    {
@@ -211,14 +211,14 @@
     "members": 3
    }
   ],
-  "rest": 212
+  "rest": 214
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 259
+    "members": 261
    },
    {
     "name": "Canada",
@@ -226,7 +226,7 @@
    },
    {
     "name": "Hong Kong",
-    "members": 22
+    "members": 24
    },
    {
     "name": "Singapore",
@@ -262,6 +262,6 @@
    }
   ],
   "rest": 10,
-  "unknown": 111
+  "unknown": 110
  }
 }
