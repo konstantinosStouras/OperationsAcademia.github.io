@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-10T21:27:21.403Z",
- "members": 513,
+ "generated": "2026-12-11T11:07:03.245Z",
+ "members": 514,
  "k": 3,
  "affiliation": {
-  "listed": 431,
+  "listed": 432,
   "other": 52,
   "none": 30
  },
@@ -41,6 +41,11 @@
     "members": 8
    },
    {
+    "name": "The Hong Kong Polytechnic University",
+    "country": "Hong Kong",
+    "members": 7
+   },
+   {
     "name": "Massachusetts Institute of Technology",
     "country": "United States",
     "members": 7
@@ -49,11 +54,6 @@
     "name": "McGill University",
     "country": "Canada",
     "members": 7
-   },
-   {
-    "name": "The Hong Kong Polytechnic University",
-    "country": "Hong Kong",
-    "members": 6
    },
    {
     "name": "Northwestern University",
@@ -226,7 +226,7 @@
    },
    {
     "name": "Hong Kong",
-    "members": 24
+    "members": 25
    },
    {
     "name": "Singapore",
