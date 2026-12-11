@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10T19:57:07.817Z",
+ "generated": "2026-12-11T01:59:09.433Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -9,7 +9,7 @@
  "sources": [
   {
    "source": "usage",
-   "days": 116,
+   "days": 117,
    "from": "",
    "to": ""
   },
@@ -6387,29 +6387,34 @@
    84
   ],
   "2026-12-10": [
-   36,
-   78,
-   78
+   44,
+   101,
+   101
+  ],
+  "2026-12-11": [
+   4,
+   6,
+   6
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 7029,
+   "views": 6996,
    "avgSec": 628
   },
   {
    "path": "/",
    "title": "",
-   "views": 4828,
-   "avgSec": 259
+   "views": 4805,
+   "avgSec": 260
   },
   {
    "path": "/candidates.html",
    "title": "",
-   "views": 1935,
-   "avgSec": 488
+   "views": 1946,
+   "avgSec": 486
   },
   {
    "path": "/post-a-job.html",
@@ -6420,32 +6425,32 @@
   {
    "path": "/universities.html",
    "title": "",
-   "views": 664,
-   "avgSec": 480
+   "views": 660,
+   "avgSec": 482
   },
   {
    "path": "/verify-email.html",
    "title": "",
-   "views": 449,
-   "avgSec": 117
+   "views": 441,
+   "avgSec": 118
   },
   {
    "path": "/post-a-candidate.html",
    "title": "",
-   "views": 361,
-   "avgSec": 325
+   "views": 359,
+   "avgSec": 317
   },
   {
    "path": "/account.html",
    "title": "",
-   "views": 352,
-   "avgSec": 232
+   "views": 351,
+   "avgSec": 233
   },
   {
    "path": "/recent-faculty.html",
    "title": "",
-   "views": 231,
-   "avgSec": 190
+   "views": 227,
+   "avgSec": 192
   },
   {
    "path": "/profile-analytics.html",
@@ -6456,8 +6461,8 @@
   {
    "path": "/previous-markets.html",
    "title": "",
-   "views": 167,
-   "avgSec": 232
+   "views": 166,
+   "avgSec": 233
   },
   {
    "path": "/analytics.html",
@@ -6474,8 +6479,8 @@
   {
    "path": "/survey.html",
    "title": "",
-   "views": 49,
-   "avgSec": 21
+   "views": 46,
+   "avgSec": 20
   },
   {
    "path": "/my-postings.html",
@@ -6498,8 +6503,8 @@
   {
    "path": "/messages.html",
    "title": "",
-   "views": 26,
-   "avgSec": 152
+   "views": 25,
+   "avgSec": 158
   },
   {
    "path": "/survey-faqs.html",
@@ -6522,8 +6527,8 @@
   {
    "path": "/privacy-policy.html",
    "title": "",
-   "views": 7,
-   "avgSec": 282
+   "views": 6,
+   "avgSec": 329
   },
   {
    "path": "/informed_consent_statement.html",
@@ -6540,70 +6545,70 @@
  ],
  "pagesWindow": {
   "source": "usage",
-  "from": "2026-09-12",
-  "to": "2026-12-10",
-  "views": 17389
+  "from": "2026-09-13",
+  "to": "2026-12-11",
+  "views": 17319
  },
  "pagesWindows": {
   "30": {
    "days": 30,
-   "from": "2026-11-11",
-   "to": "2026-12-10",
-   "views": 2789,
+   "from": "2026-11-12",
+   "to": "2026-12-11",
+   "views": 2712,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 1012,
-     "avgSec": 549
+     "views": 986,
+     "avgSec": 552
     },
     {
      "path": "/",
      "title": "",
-     "views": 948,
-     "avgSec": 205
+     "views": 917,
+     "avgSec": 202
     },
     {
      "path": "/candidates.html",
      "title": "",
      "views": 400,
-     "avgSec": 374
+     "avgSec": 371
     },
     {
      "path": "/recent-faculty.html",
      "title": "",
-     "views": 80,
-     "avgSec": 30
+     "views": 77,
+     "avgSec": 31
     },
     {
      "path": "/universities.html",
      "title": "",
-     "views": 79,
-     "avgSec": 273
+     "views": 75,
+     "avgSec": 252
     },
     {
      "path": "/account.html",
      "title": "",
-     "views": 53,
-     "avgSec": 67
+     "views": 48,
+     "avgSec": 73
     },
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 46,
-     "avgSec": 68
+     "views": 45,
+     "avgSec": 69
     },
     {
      "path": "/verify-email.html",
      "title": "",
-     "views": 44,
-     "avgSec": 89
+     "views": 42,
+     "avgSec": 93
     },
     {
      "path": "/post-a-candidate.html",
      "title": "",
-     "views": 28,
-     "avgSec": 167
+     "views": 26,
+     "avgSec": 180
     },
     {
      "path": "/post-a-job.html",
@@ -6614,20 +6619,20 @@
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 16,
-     "avgSec": 9
-    },
-    {
-     "path": "/alerts.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 669
+     "views": 14,
+     "avgSec": 10
     },
     {
      "path": "/analytics.html",
      "title": "",
      "views": 12,
      "avgSec": 22
+    },
+    {
+     "path": "/alerts.html",
+     "title": "",
+     "views": 11,
+     "avgSec": 697
     },
     {
      "path": "/whats-new.html",
@@ -6694,27 +6699,27 @@
   },
   "90": {
    "days": 90,
-   "from": "2026-09-12",
-   "to": "2026-12-10",
-   "views": 17389,
+   "from": "2026-09-13",
+   "to": "2026-12-11",
+   "views": 17319,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 7029,
+     "views": 6996,
      "avgSec": 628
     },
     {
      "path": "/",
      "title": "",
-     "views": 4828,
-     "avgSec": 259
+     "views": 4805,
+     "avgSec": 260
     },
     {
      "path": "/candidates.html",
      "title": "",
-     "views": 1935,
-     "avgSec": 488
+     "views": 1946,
+     "avgSec": 486
     },
     {
      "path": "/post-a-job.html",
@@ -6725,32 +6730,32 @@
     {
      "path": "/universities.html",
      "title": "",
-     "views": 664,
-     "avgSec": 480
+     "views": 660,
+     "avgSec": 482
     },
     {
      "path": "/verify-email.html",
      "title": "",
-     "views": 449,
-     "avgSec": 117
+     "views": 441,
+     "avgSec": 118
     },
     {
      "path": "/post-a-candidate.html",
      "title": "",
-     "views": 361,
-     "avgSec": 325
+     "views": 359,
+     "avgSec": 317
     },
     {
      "path": "/account.html",
      "title": "",
-     "views": 352,
-     "avgSec": 232
+     "views": 351,
+     "avgSec": 233
     },
     {
      "path": "/recent-faculty.html",
      "title": "",
-     "views": 231,
-     "avgSec": 190
+     "views": 227,
+     "avgSec": 192
     },
     {
      "path": "/profile-analytics.html",
@@ -6761,8 +6766,8 @@
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 167,
-     "avgSec": 232
+     "views": 166,
+     "avgSec": 233
     },
     {
      "path": "/analytics.html",
@@ -6779,8 +6784,8 @@
     {
      "path": "/survey.html",
      "title": "",
-     "views": 49,
-     "avgSec": 21
+     "views": 46,
+     "avgSec": 20
     },
     {
      "path": "/my-postings.html",
@@ -6803,8 +6808,8 @@
     {
      "path": "/messages.html",
      "title": "",
-     "views": 26,
-     "avgSec": 152
+     "views": 25,
+     "avgSec": 158
     },
     {
      "path": "/survey-faqs.html",
@@ -6827,8 +6832,8 @@
     {
      "path": "/privacy-policy.html",
      "title": "",
-     "views": 7,
-     "avgSec": 282
+     "views": 6,
+     "avgSec": 329
     },
     {
      "path": "/informed_consent_statement.html",
@@ -6847,38 +6852,38 @@
   },
   "365": {
    "days": 365,
-   "from": "2025-12-11",
-   "to": "2026-12-10",
-   "views": 36621,
+   "from": "2025-12-12",
+   "to": "2026-12-11",
+   "views": 36566,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13946,
-     "avgSec": 393
+     "views": 13915,
+     "avgSec": 394
     },
     {
      "path": "/",
      "title": "",
-     "views": 10464,
+     "views": 10448,
      "avgSec": 187
     },
     {
      "path": "/candidates.html",
      "title": "",
      "views": 3928,
-     "avgSec": 240
+     "avgSec": 241
     },
     {
      "path": "/placements.html",
      "title": "",
-     "views": 1403,
+     "views": 1397,
      "avgSec": 0
     },
     {
      "path": "/universities.html",
      "title": "",
-     "views": 1080,
+     "views": 1079,
      "avgSec": 347
     },
     {
@@ -6902,8 +6907,8 @@
     {
      "path": "/recent-faculty.html",
      "title": "",
-     "views": 445,
-     "avgSec": 158
+     "views": 446,
+     "avgSec": 157
     },
     {
      "path": "/post-a-candidate.html",
@@ -6920,7 +6925,7 @@
     {
      "path": "/resources-for-candidates.html",
      "title": "",
-     "views": 344,
+     "views": 343,
      "avgSec": 0
     },
     {
@@ -6944,7 +6949,7 @@
     {
      "path": "/logoHeader.html",
      "title": "",
-     "views": 140,
+     "views": 139,
      "avgSec": 13
     },
     {
@@ -7577,25 +7582,25 @@
   "all": {
    "days": 0,
    "from": "2023-06-16",
-   "to": "2026-12-10",
-   "views": 145919,
+   "to": "2026-12-11",
+   "views": 145948,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 50742,
+     "views": 50754,
      "avgSec": 108
     },
     {
      "path": "/",
      "title": "",
-     "views": 38817,
+     "views": 38822,
      "avgSec": 50
     },
     {
      "path": "/candidates.html",
      "title": "",
-     "views": 22112,
+     "views": 22123,
      "avgSec": 43
     },
     {
@@ -7625,8 +7630,8 @@
     {
      "path": "/recent-faculty.html",
      "title": "",
-     "views": 1578,
-     "avgSec": 45
+     "views": 1579,
+     "avgSec": 44
     },
     {
      "path": "/logoHeader.html",
@@ -9291,31 +9296,31 @@
  "breakdowns": {
   "hours": {
    "source": "usage",
-   "from": "2026-09-12",
-   "to": "2026-12-10",
+   "from": "2026-09-13",
+   "to": "2026-12-11",
    "metric": "visits",
    "zone": "UTC",
-   "total": 17389,
+   "total": 17319,
    "items": [
     {
      "name": "00",
-     "value": 691
-    },
-    {
-     "name": "01",
      "value": 686
     },
     {
+     "name": "01",
+     "value": 683
+    },
+    {
      "name": "02",
-     "value": 754
+     "value": 747
     },
     {
      "name": "03",
-     "value": 618
+     "value": 606
     },
     {
      "name": "04",
-     "value": 594
+     "value": 591
     },
     {
      "name": "05",
@@ -9331,7 +9336,7 @@
     },
     {
      "name": "08",
-     "value": 484
+     "value": 479
     },
     {
      "name": "09",
@@ -9339,7 +9344,7 @@
     },
     {
      "name": "10",
-     "value": 453
+     "value": 452
     },
     {
      "name": "11",
@@ -9351,35 +9356,35 @@
     },
     {
      "name": "13",
-     "value": 682
+     "value": 681
     },
     {
      "name": "14",
-     "value": 748
+     "value": 737
     },
     {
      "name": "15",
-     "value": 876
+     "value": 874
     },
     {
      "name": "16",
-     "value": 848
+     "value": 847
     },
     {
      "name": "17",
-     "value": 831
+     "value": 825
     },
     {
      "name": "18",
-     "value": 785
+     "value": 779
     },
     {
      "name": "19",
-     "value": 937
+     "value": 934
     },
     {
      "name": "20",
-     "value": 1011
+     "value": 1001
     },
     {
      "name": "21",
@@ -9387,45 +9392,45 @@
     },
     {
      "name": "22",
-     "value": 760
+     "value": 765
     },
     {
      "name": "23",
-     "value": 680
+     "value": 681
     }
    ]
   },
   "countries": {
    "source": "ga4",
-   "from": "2026-09-12",
-   "to": "2026-12-10",
+   "from": "2026-09-13",
+   "to": "2026-12-11",
    "metric": "visits",
    "zone": "",
-   "total": 7288,
+   "total": 7249,
    "items": [
     {
      "name": "United States",
-     "value": 4375
+     "value": 4350
     },
     {
      "name": "Canada",
-     "value": 423
+     "value": 422
     },
     {
      "name": "Singapore",
-     "value": 358
+     "value": 357
     },
     {
      "name": "Hong Kong",
-     "value": 319
+     "value": 318
     },
     {
      "name": "Greece",
-     "value": 274
+     "value": 272
     },
     {
      "name": "South Korea",
-     "value": 223
+     "value": 222
     },
     {
      "name": "United Kingdom",
@@ -9437,7 +9442,7 @@
     },
     {
      "name": "China",
-     "value": 138
+     "value": 136
     },
     {
      "name": "France",
@@ -9453,7 +9458,7 @@
     },
     {
      "name": "Spain",
-     "value": 65
+     "value": 64
     },
     {
      "name": "Germany",
@@ -9465,7 +9470,7 @@
     },
     {
      "name": "Not recorded",
-     "value": 53
+     "value": 52
     },
     {
      "name": "Netherlands",
@@ -9477,14 +9482,14 @@
     },
     {
      "name": "Taiwan",
-     "value": 26
-    },
-    {
-     "name": "Türkiye",
-     "value": 24
+     "value": 25
     },
     {
      "name": "Portugal",
+     "value": 23
+    },
+    {
+     "name": "Türkiye",
      "value": 23
     },
     {
@@ -9505,7 +9510,7 @@
     },
     {
      "name": "Indonesia",
-     "value": 9
+     "value": 8
     },
     {
      "name": "Vietnam",
@@ -9524,10 +9529,6 @@
      "value": 6
     },
     {
-     "name": "Switzerland",
-     "value": 6
-    },
-    {
      "name": "Argentina",
      "value": 5
     },
@@ -9537,6 +9538,10 @@
     },
     {
      "name": "Kazakhstan",
+     "value": 5
+    },
+    {
+     "name": "Switzerland",
      "value": 5
     },
     {
@@ -9691,19 +9696,19 @@
   },
   "devices": {
    "source": "ga4",
-   "from": "2026-09-12",
-   "to": "2026-12-10",
+   "from": "2026-09-13",
+   "to": "2026-12-11",
    "metric": "visits",
    "zone": "",
-   "total": 7250,
+   "total": 7222,
    "items": [
     {
      "name": "desktop",
-     "value": 6096
+     "value": 6070
     },
     {
      "name": "mobile",
-     "value": 1146
+     "value": 1144
     },
     {
      "name": "tablet",
@@ -9713,23 +9718,23 @@
   },
   "channels": {
    "source": "ga4",
-   "from": "2026-09-12",
-   "to": "2026-12-10",
+   "from": "2026-09-13",
+   "to": "2026-12-11",
    "metric": "visits",
    "zone": "",
-   "total": 7237,
+   "total": 7207,
    "items": [
     {
      "name": "Direct",
-     "value": 4595
+     "value": 4577
     },
     {
      "name": "Organic Search",
-     "value": 1971
+     "value": 1961
     },
     {
      "name": "Referral",
-     "value": 409
+     "value": 407
     },
     {
      "name": "AI Assistant",
@@ -9747,19 +9752,19 @@
   },
   "referrers": {
    "source": "ga4",
-   "from": "2026-09-12",
-   "to": "2026-12-10",
+   "from": "2026-09-13",
+   "to": "2026-12-11",
    "metric": "visits",
    "zone": "",
-   "total": 7003,
+   "total": 6975,
    "items": [
     {
      "name": "Typed or bookmarked",
-     "value": 4595
+     "value": 4577
     },
     {
      "name": "google",
-     "value": 1916
+     "value": 1908
     },
     {
      "name": "francesxwang.substack.com",
@@ -9775,7 +9780,7 @@
     },
     {
      "name": "bing",
-     "value": 46
+     "value": 44
     },
     {
      "name": "linkedin.com",
@@ -9910,24 +9915,24 @@
  },
  "engagement": {
   "source": "usage",
-  "from": "2026-09-12",
-  "to": "2026-12-10",
-  "sessions": 17389,
+  "from": "2026-09-13",
+  "to": "2026-12-11",
+  "sessions": 17319,
   "avgSessionSec": 437,
   "viewsPerSession": 1
  },
  "universities": {
   "frozen": false,
   "from": "2026-08-30",
-  "to": "2026-12-10",
+  "to": "2026-12-11",
   "all": [
    {
     "name": "Indiana University Bloomington",
-    "visits": 467
+    "visits": 470
    },
    {
     "name": "Columbia University",
-    "visits": 166
+    "visits": 167
    },
    {
     "name": "University of Michigan at Ann Arbor",
@@ -9979,7 +9984,7 @@
    },
    {
     "name": "Massachusetts Institute of Technology (MIT)",
-    "visits": 23
+    "visits": 24
    },
    {
     "name": "University of North Carolina at Chapel Hill",
@@ -10281,38 +10286,18 @@
   "recent": [
    {
     "name": "Indiana University Bloomington",
-    "visits": 24
+    "visits": 27
    },
    {
     "name": "Columbia University",
-    "visits": 10
+    "visits": 7
    },
    {
     "name": "Hong Kong Polytechnic University",
     "visits": 5
    },
    {
-    "name": "Bilkent University",
-    "visits": 4
-   },
-   {
-    "name": "Singapore Management University (SMU)",
-    "visits": 4
-   },
-   {
-    "name": "University of California, Berkeley",
-    "visits": 4
-   },
-   {
-    "name": "Georgia Institute of Technology",
-    "visits": 3
-   },
-   {
     "name": "University of British Columbia",
-    "visits": 3
-   },
-   {
-    "name": "University of Washington",
     "visits": 3
    },
    {
@@ -10328,7 +10313,15 @@
     "visits": 1
    },
    {
+    "name": "Georgia Institute of Technology",
+    "visits": 1
+   },
+   {
     "name": "Korea University",
+    "visits": 1
+   },
+   {
+    "name": "Massachusetts Institute of Technology (MIT)",
     "visits": 1
    },
    {
@@ -10356,10 +10349,6 @@
     "visits": 1
    },
    {
-    "name": "University of South Carolina",
-    "visits": 1
-   },
-   {
     "name": "University of Southern California (USC)",
     "visits": 1
    }
@@ -10367,24 +10356,24 @@
   "windows": {
    "30": {
     "days": 30,
-    "from": "2026-11-11",
-    "to": "2026-12-10",
-    "seen": 1960,
-    "resolved": 608,
-    "academic": 60,
-    "placed": 338,
+    "from": "2026-11-12",
+    "to": "2026-12-11",
+    "seen": 1901,
+    "resolved": 603,
+    "academic": 53,
+    "placed": 325,
     "all": [
      {
       "name": "Indiana University Bloomington",
-      "visits": 124
+      "visits": 119
      },
      {
       "name": "Columbia University",
-      "visits": 28
+      "visits": 29
      },
      {
       "name": "University of Michigan at Ann Arbor",
-      "visits": 16
+      "visits": 15
      },
      {
       "name": "Texas A&M University",
@@ -10400,7 +10389,7 @@
      },
      {
       "name": "Singapore Management University (SMU)",
-      "visits": 10
+      "visits": 9
      },
      {
       "name": "University of California, Berkeley",
@@ -10419,10 +10408,6 @@
       "visits": 6
      },
      {
-      "name": "University of Iowa",
-      "visits": 6
-     },
-     {
       "name": "University of Washington",
       "visits": 6
      },
@@ -10431,7 +10416,7 @@
       "visits": 5
      },
      {
-      "name": "National University of Singapore (NUS)",
+      "name": "University of Iowa",
       "visits": 5
      },
      {
@@ -10439,15 +10424,15 @@
       "visits": 5
      },
      {
-      "name": "George Washington University",
-      "visits": 4
-     },
-     {
       "name": "Georgia Institute of Technology",
       "visits": 4
      },
      {
       "name": "Harvard University",
+      "visits": 4
+     },
+     {
+      "name": "National University of Singapore (NUS)",
       "visits": 4
      },
      {
@@ -10477,10 +10462,6 @@
      {
       "name": "University of Notre Dame",
       "visits": 3
-     },
-     {
-      "name": "Cornell University",
-      "visits": 2
      },
      {
       "name": "NOVA School of Business and Economics",
@@ -10515,11 +10496,11 @@
       "visits": 2
      },
      {
-      "name": "University of South Carolina",
-      "visits": 2
+      "name": "Cornell University",
+      "visits": 1
      },
      {
-      "name": "ETH Zurich",
+      "name": "George Washington University",
       "visits": 1
      },
      {
@@ -10532,6 +10513,10 @@
      },
      {
       "name": "Korea University",
+      "visits": 1
+     },
+     {
+      "name": "Massachusetts Institute of Technology (MIT)",
       "visits": 1
      },
      {
@@ -10567,6 +10552,10 @@
       "visits": 1
      },
      {
+      "name": "University of South Carolina",
+      "visits": 1
+     },
+     {
       "name": "University of Southern California (USC)",
       "visits": 1
      },
@@ -10582,20 +10571,20 @@
    },
    "90": {
     "days": 90,
-    "from": "2026-09-12",
-    "to": "2026-12-10",
-    "seen": 9801,
-    "resolved": 3000,
-    "academic": 183,
-    "placed": 1519,
+    "from": "2026-09-13",
+    "to": "2026-12-11",
+    "seen": 9757,
+    "resolved": 2984,
+    "academic": 182,
+    "placed": 1521,
     "all": [
      {
       "name": "Indiana University Bloomington",
-      "visits": 467
+      "visits": 470
      },
      {
       "name": "Columbia University",
-      "visits": 161
+      "visits": 162
      },
      {
       "name": "University of Michigan at Ann Arbor",
@@ -10607,7 +10596,7 @@
      },
      {
       "name": "Simon Fraser University",
-      "visits": 42
+      "visits": 41
      },
      {
       "name": "Harvard University",
@@ -10643,7 +10632,7 @@
      },
      {
       "name": "Massachusetts Institute of Technology (MIT)",
-      "visits": 23
+      "visits": 24
      },
      {
       "name": "Georgia Institute of Technology",
@@ -10666,10 +10655,6 @@
       "visits": 19
      },
      {
-      "name": "Yale University",
-      "visits": 19
-     },
-     {
       "name": "Rice University",
       "visits": 18
      },
@@ -10678,12 +10663,12 @@
       "visits": 18
      },
      {
-      "name": "Texas A&M University",
-      "visits": 17
+      "name": "Yale University",
+      "visits": 18
      },
      {
-      "name": "The University of Texas at Austin",
-      "visits": 12
+      "name": "Texas A&M University",
+      "visits": 17
      },
      {
       "name": "University of Maryland, College Park",
@@ -10695,6 +10680,10 @@
      },
      {
       "name": "The Ohio State University",
+      "visits": 11
+     },
+     {
+      "name": "The University of Texas at Austin",
       "visits": 11
      },
      {
@@ -10938,19 +10927,19 @@
    "365": {
     "days": 365,
     "from": "2026-08-30",
-    "to": "2026-12-10",
-    "seen": 11177,
-    "resolved": 3390,
+    "to": "2026-12-11",
+    "seen": 11196,
+    "resolved": 3396,
     "academic": 196,
-    "placed": 1580,
+    "placed": 1585,
     "all": [
      {
       "name": "Indiana University Bloomington",
-      "visits": 467
+      "visits": 470
      },
      {
       "name": "Columbia University",
-      "visits": 166
+      "visits": 167
      },
      {
       "name": "University of Michigan at Ann Arbor",
@@ -11002,7 +10991,7 @@
      },
      {
       "name": "Massachusetts Institute of Technology (MIT)",
-      "visits": 23
+      "visits": 24
      },
      {
       "name": "University of North Carolina at Chapel Hill",
@@ -11305,19 +11294,19 @@
    "all": {
     "days": 0,
     "from": "2026-08-30",
-    "to": "2026-12-10",
-    "seen": 11177,
-    "resolved": 3390,
+    "to": "2026-12-11",
+    "seen": 11196,
+    "resolved": 3396,
     "academic": 196,
-    "placed": 1580,
+    "placed": 1585,
     "all": [
      {
       "name": "Indiana University Bloomington",
-      "visits": 467
+      "visits": 470
      },
      {
       "name": "Columbia University",
-      "visits": 166
+      "visits": 167
      },
      {
       "name": "University of Michigan at Ann Arbor",
@@ -11369,7 +11358,7 @@
      },
      {
       "name": "Massachusetts Institute of Technology (MIT)",
-      "visits": 23
+      "visits": 24
      },
      {
       "name": "University of North Carolina at Chapel Hill",
@@ -11671,51 +11660,51 @@
    }
   },
   "recentDays": 7,
-  "seen": 11177,
-  "resolved": 3390,
+  "seen": 11196,
+  "resolved": 3396,
   "academic": 196,
-  "placed": 1580
+  "placed": 1585
  },
  "totals": {
-  "visitors": 50272,
-  "sessions": 72713,
-  "pageviews": 145977,
-  "days": 1274,
+  "visitors": 50284,
+  "sessions": 72742,
+  "pageviews": 146006,
+  "days": 1275,
   "universities": 89
  },
  "breakdownWindows": {
   "30": {
    "hours": {
     "source": "ga4",
-    "from": "2026-11-11",
-    "to": "2026-12-10",
+    "from": "2026-11-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "property",
-    "total": 1495,
+    "total": 1459,
     "items": [
      {
       "name": "00",
-      "value": 66
-     },
-     {
-      "name": "01",
-      "value": 66
-     },
-     {
-      "name": "02",
-      "value": 47
-     },
-     {
-      "name": "03",
-      "value": 72
-     },
-     {
-      "name": "04",
       "value": 71
      },
      {
+      "name": "01",
+      "value": 65
+     },
+     {
+      "name": "02",
+      "value": 46
+     },
+     {
+      "name": "03",
+      "value": 71
+     },
+     {
+      "name": "04",
+      "value": 68
+     },
+     {
       "name": "05",
-      "value": 75
+      "value": 73
      },
      {
       "name": "06",
@@ -11727,39 +11716,39 @@
      },
      {
       "name": "08",
-      "value": 45
+      "value": 43
      },
      {
       "name": "09",
-      "value": 56
+      "value": 53
      },
      {
       "name": "10",
-      "value": 52
+      "value": 51
      },
      {
       "name": "11",
-      "value": 52
-     },
-     {
-      "name": "12",
-      "value": 45
-     },
-     {
-      "name": "13",
-      "value": 50
-     },
-     {
-      "name": "14",
-      "value": 54
-     },
-     {
-      "name": "15",
       "value": 49
      },
      {
+      "name": "12",
+      "value": 44
+     },
+     {
+      "name": "13",
+      "value": 47
+     },
+     {
+      "name": "14",
+      "value": 49
+     },
+     {
+      "name": "15",
+      "value": 47
+     },
+     {
       "name": "16",
-      "value": 56
+      "value": 54
      },
      {
       "name": "17",
@@ -11767,15 +11756,15 @@
      },
      {
       "name": "18",
-      "value": 53
+      "value": 50
      },
      {
       "name": "19",
-      "value": 77
+      "value": 76
      },
      {
       "name": "20",
-      "value": 95
+      "value": 92
      },
      {
       "name": "21",
@@ -11783,57 +11772,53 @@
      },
      {
       "name": "22",
-      "value": 78
+      "value": 76
      },
      {
       "name": "23",
-      "value": 74
+      "value": 72
      }
     ]
    },
    "countries": {
     "source": "ga4",
-    "from": "2026-11-11",
-    "to": "2026-12-10",
+    "from": "2026-11-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 1433,
+    "total": 1398,
     "items": [
      {
       "name": "United States",
-      "value": 768
+      "value": 752
      },
      {
       "name": "Canada",
-      "value": 87
+      "value": 90
      },
      {
       "name": "South Korea",
-      "value": 84
+      "value": 80
      },
      {
       "name": "Singapore",
-      "value": 81
+      "value": 71
      },
      {
       "name": "Hong Kong",
-      "value": 56
+      "value": 55
      },
      {
       "name": "Australia",
-      "value": 45
+      "value": 46
      },
      {
       "name": "United Kingdom",
-      "value": 38
+      "value": 35
      },
      {
       "name": "China",
       "value": 34
-     },
-     {
-      "name": "France",
-      "value": 26
      },
      {
       "name": "Brazil",
@@ -11844,8 +11829,12 @@
       "value": 24
      },
      {
+      "name": "France",
+      "value": 23
+     },
+     {
       "name": "Greece",
-      "value": 14
+      "value": 13
      },
      {
       "name": "India",
@@ -11924,10 +11913,6 @@
       "value": 3
      },
      {
-      "name": "Taiwan",
-      "value": 3
-     },
-     {
       "name": "Ukraine",
       "value": 3
      },
@@ -11961,6 +11946,10 @@
      },
      {
       "name": "Switzerland",
+      "value": 2
+     },
+     {
+      "name": "Taiwan",
       "value": 2
      },
      {
@@ -12043,41 +12032,41 @@
    },
    "devices": {
     "source": "ga4",
-    "from": "2026-11-11",
-    "to": "2026-12-10",
+    "from": "2026-11-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 1428,
+    "total": 1394,
     "items": [
      {
       "name": "desktop",
-      "value": 1180
+      "value": 1153
      },
      {
       "name": "mobile",
-      "value": 248
+      "value": 241
      }
     ]
    },
    "channels": {
     "source": "ga4",
-    "from": "2026-11-11",
-    "to": "2026-12-10",
+    "from": "2026-11-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 1426,
+    "total": 1393,
     "items": [
      {
       "name": "Direct",
-      "value": 978
+      "value": 960
      },
      {
       "name": "Organic Search",
-      "value": 358
+      "value": 347
      },
      {
       "name": "Referral",
-      "value": 56
+      "value": 54
      },
      {
       "name": "Organic Social",
@@ -12089,29 +12078,29 @@
      },
      {
       "name": "Unassigned",
-      "value": 6
+      "value": 4
      }
     ]
    },
    "referrers": {
     "source": "ga4",
-    "from": "2026-11-11",
-    "to": "2026-12-10",
+    "from": "2026-11-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 1415,
+    "total": 1382,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 978
+      "value": 960
      },
      {
       "name": "google",
-      "value": 346
+      "value": 335
      },
      {
       "name": "francesxwang.substack.com",
-      "value": 28
+      "value": 26
      },
      {
       "name": "linkedin.com",
@@ -12122,12 +12111,12 @@
       "value": 11
      },
      {
-      "name": "Not recorded",
-      "value": 6
-     },
-     {
       "name": "chatgpt.com",
       "value": 5
+     },
+     {
+      "name": "Not recorded",
+      "value": 4
      },
      {
       "name": "mail.google.com",
@@ -12187,43 +12176,43 @@
   "90": {
    "hours": {
     "source": "ga4",
-    "from": "2026-09-12",
-    "to": "2026-12-10",
+    "from": "2026-09-13",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "property",
-    "total": 7654,
+    "total": 7623,
     "items": [
      {
       "name": "00",
-      "value": 403
+      "value": 407
      },
      {
       "name": "01",
-      "value": 348
+      "value": 342
      },
      {
       "name": "02",
-      "value": 256
+      "value": 254
      },
      {
       "name": "03",
-      "value": 336
+      "value": 332
      },
      {
       "name": "04",
-      "value": 326
+      "value": 323
      },
      {
       "name": "05",
-      "value": 331
+      "value": 329
      },
      {
       "name": "06",
-      "value": 274
+      "value": 270
      },
      {
       "name": "07",
-      "value": 273
+      "value": 271
      },
      {
       "name": "08",
@@ -12231,31 +12220,31 @@
      },
      {
       "name": "09",
-      "value": 228
+      "value": 227
      },
      {
       "name": "10",
-      "value": 241
+      "value": 240
      },
      {
       "name": "11",
-      "value": 233
+      "value": 229
      },
      {
       "name": "12",
-      "value": 186
+      "value": 185
      },
      {
       "name": "13",
-      "value": 203
+      "value": 202
      },
      {
       "name": "14",
-      "value": 243
+      "value": 242
      },
      {
       "name": "15",
-      "value": 289
+      "value": 288
      },
      {
       "name": "16",
@@ -12263,15 +12252,15 @@
      },
      {
       "name": "17",
-      "value": 433
+      "value": 431
      },
      {
       "name": "18",
-      "value": 389
+      "value": 390
      },
      {
       "name": "19",
-      "value": 414
+      "value": 418
      },
      {
       "name": "20",
@@ -12279,7 +12268,7 @@
      },
      {
       "name": "21",
-      "value": 394
+      "value": 391
      },
      {
       "name": "22",
@@ -12287,41 +12276,41 @@
      },
      {
       "name": "23",
-      "value": 444
+      "value": 442
      }
     ]
    },
    "countries": {
     "source": "ga4",
-    "from": "2026-09-12",
-    "to": "2026-12-10",
+    "from": "2026-09-13",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 7288,
+    "total": 7249,
     "items": [
      {
       "name": "United States",
-      "value": 4375
+      "value": 4350
      },
      {
       "name": "Canada",
-      "value": 423
+      "value": 422
      },
      {
       "name": "Singapore",
-      "value": 358
+      "value": 357
      },
      {
       "name": "Hong Kong",
-      "value": 319
+      "value": 318
      },
      {
       "name": "Greece",
-      "value": 274
+      "value": 272
      },
      {
       "name": "South Korea",
-      "value": 223
+      "value": 222
      },
      {
       "name": "United Kingdom",
@@ -12333,7 +12322,7 @@
      },
      {
       "name": "China",
-      "value": 138
+      "value": 136
      },
      {
       "name": "France",
@@ -12349,7 +12338,7 @@
      },
      {
       "name": "Spain",
-      "value": 65
+      "value": 64
      },
      {
       "name": "Germany",
@@ -12361,7 +12350,7 @@
      },
      {
       "name": "Not recorded",
-      "value": 53
+      "value": 52
      },
      {
       "name": "Netherlands",
@@ -12373,14 +12362,14 @@
      },
      {
       "name": "Taiwan",
-      "value": 26
-     },
-     {
-      "name": "Türkiye",
-      "value": 24
+      "value": 25
      },
      {
       "name": "Portugal",
+      "value": 23
+     },
+     {
+      "name": "Türkiye",
       "value": 23
      },
      {
@@ -12401,7 +12390,7 @@
      },
      {
       "name": "Indonesia",
-      "value": 9
+      "value": 8
      },
      {
       "name": "Vietnam",
@@ -12420,10 +12409,6 @@
       "value": 6
      },
      {
-      "name": "Switzerland",
-      "value": 6
-     },
-     {
       "name": "Argentina",
       "value": 5
      },
@@ -12433,6 +12418,10 @@
      },
      {
       "name": "Kazakhstan",
+      "value": 5
+     },
+     {
+      "name": "Switzerland",
       "value": 5
      },
      {
@@ -12587,19 +12576,19 @@
    },
    "devices": {
     "source": "ga4",
-    "from": "2026-09-12",
-    "to": "2026-12-10",
+    "from": "2026-09-13",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 7250,
+    "total": 7222,
     "items": [
      {
       "name": "desktop",
-      "value": 6096
+      "value": 6070
      },
      {
       "name": "mobile",
-      "value": 1146
+      "value": 1144
      },
      {
       "name": "tablet",
@@ -12609,23 +12598,23 @@
    },
    "channels": {
     "source": "ga4",
-    "from": "2026-09-12",
-    "to": "2026-12-10",
+    "from": "2026-09-13",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 7237,
+    "total": 7207,
     "items": [
      {
       "name": "Direct",
-      "value": 4595
+      "value": 4577
      },
      {
       "name": "Organic Search",
-      "value": 1971
+      "value": 1961
      },
      {
       "name": "Referral",
-      "value": 409
+      "value": 407
      },
      {
       "name": "AI Assistant",
@@ -12643,19 +12632,19 @@
    },
    "referrers": {
     "source": "ga4",
-    "from": "2026-09-12",
-    "to": "2026-12-10",
+    "from": "2026-09-13",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 7003,
+    "total": 6975,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 4595
+      "value": 4577
      },
      {
       "name": "google",
-      "value": 1916
+      "value": 1908
      },
      {
       "name": "francesxwang.substack.com",
@@ -12671,7 +12660,7 @@
      },
      {
       "name": "bing",
-      "value": 46
+      "value": 44
      },
      {
       "name": "linkedin.com",
@@ -12807,15 +12796,15 @@
   "365": {
    "hours": {
     "source": "ga4",
-    "from": "2025-12-11",
-    "to": "2026-12-10",
+    "from": "2025-12-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "property",
-    "total": 15355,
+    "total": 15340,
     "items": [
      {
       "name": "00",
-      "value": 784
+      "value": 791
      },
      {
       "name": "01",
@@ -12823,7 +12812,7 @@
      },
      {
       "name": "02",
-      "value": 569
+      "value": 566
      },
      {
       "name": "03",
@@ -12831,15 +12820,15 @@
      },
      {
       "name": "04",
-      "value": 604
+      "value": 601
      },
      {
       "name": "05",
-      "value": 672
+      "value": 669
      },
      {
       "name": "06",
-      "value": 583
+      "value": 581
      },
      {
       "name": "07",
@@ -12851,7 +12840,7 @@
      },
      {
       "name": "09",
-      "value": 449
+      "value": 446
      },
      {
       "name": "10",
@@ -12859,11 +12848,11 @@
      },
      {
       "name": "11",
-      "value": 439
+      "value": 438
      },
      {
       "name": "12",
-      "value": 428
+      "value": 427
      },
      {
       "name": "13",
@@ -12871,7 +12860,7 @@
      },
      {
       "name": "14",
-      "value": 454
+      "value": 453
      },
      {
       "name": "15",
@@ -12879,7 +12868,7 @@
      },
      {
       "name": "16",
-      "value": 782
+      "value": 781
      },
      {
       "name": "17",
@@ -12887,41 +12876,41 @@
      },
      {
       "name": "18",
-      "value": 849
+      "value": 846
      },
      {
       "name": "19",
-      "value": 804
+      "value": 806
      },
      {
       "name": "20",
-      "value": 780
+      "value": 779
      },
      {
       "name": "21",
-      "value": 839
+      "value": 837
      },
      {
       "name": "22",
-      "value": 847
+      "value": 848
      },
      {
       "name": "23",
-      "value": 837
+      "value": 836
      }
     ]
    },
    "countries": {
     "source": "ga4",
-    "from": "2025-12-11",
-    "to": "2026-12-10",
+    "from": "2025-12-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 14709,
+    "total": 14700,
     "items": [
      {
       "name": "United States",
-      "value": 8711
+      "value": 8713
      },
      {
       "name": "Canada",
@@ -12929,11 +12918,11 @@
      },
      {
       "name": "Singapore",
-      "value": 652
+      "value": 649
      },
      {
       "name": "Hong Kong",
-      "value": 582
+      "value": 581
      },
      {
       "name": "China",
@@ -12945,11 +12934,11 @@
      },
      {
       "name": "United Kingdom",
-      "value": 349
+      "value": 350
      },
      {
       "name": "South Korea",
-      "value": 292
+      "value": 291
      },
      {
       "name": "France",
@@ -12957,7 +12946,7 @@
      },
      {
       "name": "Spain",
-      "value": 253
+      "value": 250
      },
      {
       "name": "India",
@@ -12973,11 +12962,11 @@
      },
      {
       "name": "Australia",
-      "value": 183
+      "value": 184
      },
      {
       "name": "Türkiye",
-      "value": 126
+      "value": 121
      },
      {
       "name": "Ireland",
@@ -13279,19 +13268,19 @@
    },
    "devices": {
     "source": "ga4",
-    "from": "2025-12-11",
-    "to": "2026-12-10",
+    "from": "2025-12-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 14794,
+    "total": 14772,
     "items": [
      {
       "name": "desktop",
-      "value": 12196
+      "value": 12178
      },
      {
       "name": "mobile",
-      "value": 2583
+      "value": 2579
      },
      {
       "name": "tablet",
@@ -13301,23 +13290,23 @@
    },
    "channels": {
     "source": "ga4",
-    "from": "2025-12-11",
-    "to": "2026-12-10",
+    "from": "2025-12-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 14647,
+    "total": 14632,
     "items": [
      {
       "name": "Direct",
-      "value": 9639
+      "value": 9627
      },
      {
       "name": "Organic Search",
-      "value": 3876
+      "value": 3874
      },
      {
       "name": "Referral",
-      "value": 716
+      "value": 715
      },
      {
       "name": "AI Assistant",
@@ -13335,19 +13324,19 @@
    },
    "referrers": {
     "source": "ga4",
-    "from": "2025-12-11",
-    "to": "2026-12-10",
+    "from": "2025-12-12",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 14289,
+    "total": 14273,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 9639
+      "value": 9627
      },
      {
       "name": "google",
-      "value": 3747
+      "value": 3744
      },
      {
       "name": "gemini.google.com",
@@ -13383,7 +13372,7 @@
      },
      {
       "name": "weixin110.qq.com",
-      "value": 27
+      "value": 26
      },
      {
       "name": "docs.google.com",
@@ -13568,18 +13557,18 @@
    "hours": {
     "source": "ga4",
     "from": "2023-06-16",
-    "to": "2026-12-10",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "property",
-    "total": 60598,
+    "total": 60621,
     "items": [
      {
       "name": "00",
-      "value": 2835
+      "value": 2841
      },
      {
       "name": "01",
-      "value": 2548
+      "value": 2549
      },
      {
       "name": "02",
@@ -13643,7 +13632,7 @@
      },
      {
       "name": "17",
-      "value": 3339
+      "value": 3341
      },
      {
       "name": "18",
@@ -13651,7 +13640,7 @@
      },
      {
       "name": "19",
-      "value": 3063
+      "value": 3069
      },
      {
       "name": "20",
@@ -13659,33 +13648,33 @@
      },
      {
       "name": "21",
-      "value": 3425
+      "value": 3428
      },
      {
       "name": "22",
-      "value": 3535
+      "value": 3537
      },
      {
       "name": "23",
-      "value": 3086
+      "value": 3089
      }
     ]
    },
    "countries": {
     "source": "ga4",
     "from": "2023-06-16",
-    "to": "2026-12-10",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 59399,
+    "total": 59427,
     "items": [
      {
       "name": "United States",
-      "value": 36855
+      "value": 36876
      },
      {
       "name": "Canada",
-      "value": 5209
+      "value": 5214
      },
      {
       "name": "Singapore",
@@ -13701,7 +13690,7 @@
      },
      {
       "name": "United Kingdom",
-      "value": 1543
+      "value": 1544
      },
      {
       "name": "France",
@@ -13737,7 +13726,7 @@
      },
      {
       "name": "Australia",
-      "value": 355
+      "value": 356
      },
      {
       "name": "Japan",
@@ -14168,18 +14157,18 @@
    "devices": {
     "source": "ga4",
     "from": "2023-06-16",
-    "to": "2026-12-10",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 59172,
+    "total": 59206,
     "items": [
      {
       "name": "desktop",
-      "value": 47570
+      "value": 47593
      },
      {
       "name": "mobile",
-      "value": 11461
+      "value": 11472
      },
      {
       "name": "tablet",
@@ -14190,10 +14179,10 @@
    "channels": {
     "source": "ga4",
     "from": "2023-06-16",
-    "to": "2026-12-10",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 59037,
+    "total": 59050,
     "items": [
      {
       "name": "Direct",
@@ -14201,7 +14190,7 @@
      },
      {
       "name": "Organic Search",
-      "value": 18057
+      "value": 18070
      },
      {
       "name": "Referral",
@@ -14224,10 +14213,10 @@
    "referrers": {
     "source": "ga4",
     "from": "2023-06-16",
-    "to": "2026-12-10",
+    "to": "2026-12-11",
     "metric": "visits",
     "zone": "",
-    "total": 58556,
+    "total": 58568,
     "items": [
      {
       "name": "Typed or bookmarked",
@@ -14235,7 +14224,7 @@
      },
      {
       "name": "google",
-      "value": 17341
+      "value": 17353
      },
      {
       "name": "connect.informs.org",
@@ -14596,40 +14585,40 @@
  "engagementWindows": {
   "30": {
    "source": "ga4",
-   "from": "2026-11-11",
-   "to": "2026-12-10",
-   "sessions": 1428,
+   "from": "2026-11-12",
+   "to": "2026-12-11",
+   "sessions": 1394,
    "avgSessionSec": 190,
-   "viewsPerSession": 1.71
+   "viewsPerSession": 1.72
   },
   "90": {
    "source": "ga4",
-   "from": "2026-09-12",
-   "to": "2026-12-10",
-   "sessions": 7266,
+   "from": "2026-09-13",
+   "to": "2026-12-11",
+   "sessions": 7231,
    "avgSessionSec": 231,
    "viewsPerSession": 2.18
   },
   "365": {
    "source": "ga4",
-   "from": "2025-12-11",
-   "to": "2026-12-10",
-   "sessions": 14628,
+   "from": "2025-12-12",
+   "to": "2026-12-11",
+   "sessions": 14599,
    "avgSessionSec": 159,
    "viewsPerSession": 2.25
   },
   "all": {
    "source": "ga4",
    "from": "2023-06-16",
-   "to": "2026-12-10",
-   "sessions": 59086,
+   "to": "2026-12-11",
+   "sessions": 59122,
    "avgSessionSec": 104,
    "viewsPerSession": 2.41
   }
  },
  "range": {
   "from": "2023-06-16",
-  "to": "2026-12-10"
+  "to": "2026-12-11"
  },
  "recentDays": 7
 }
