@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-11T11:07:03.245Z",
- "members": 514,
+ "generated": "2026-12-12T20:07:46.584Z",
+ "members": 515,
  "k": 3,
  "affiliation": {
-  "listed": 432,
+  "listed": 433,
   "other": 52,
   "none": 30
  },
  "universities": {
-  "count": 181,
+  "count": 182,
   "shown": [
    {
     "name": "National University of Singapore",
@@ -211,14 +211,14 @@
     "members": 3
    }
   ],
-  "rest": 215
+  "rest": 216
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 262
+    "members": 263
    },
    {
     "name": "Canada",
