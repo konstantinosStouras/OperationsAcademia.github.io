@@ -191,6 +191,13 @@ async function main() {
 
   console.log('rules-budget: the largest document each form can send');
   const docs = maximal(FV);
+  for (const provider of ['google.com', 'oidc.orcid']) {
+    const claims = { firebase: { sign_in_provider: provider } };
+    if (provider === 'google.com') Object.assign(claims, { email: EMAIL, email_verified: true });
+    const member = env.authenticatedContext(UID, claims).firestore();
+    const err = await create(member, 'jobSubmissions', docs.jobSubmissions);
+    ok(!err, provider + ' can submit a job without a separate OA approval', err);
+  }
   for (const [coll, doc] of Object.entries(docs)) {
     const err = await create(as(true), coll, doc);
     ok(!err,

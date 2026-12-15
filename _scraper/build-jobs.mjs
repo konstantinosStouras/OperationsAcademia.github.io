@@ -869,22 +869,6 @@ async function main() {
     filed = (await transferUploads(db, live, { now })) || new Map();
   }
 
-  // One-time repair: this legacy document was saved with the old redaction
-  // marker. The original CUHK advert for this exact reference supplies the address.
-  if (!DRY && db) {
-    for (const d of live) {
-      const v = d.data();
-      if (v.ref !== 'OA-JOB-260827-T4BW' || v.status !== 'published' ||
-          v.adUrl !== 'https://drive.google.com/file/d/1JKskw2fwqYVCGSFMS_LwsdzMcRTZyKlk/view?usp=drivesdk' ||
-          !String(v.comments).includes('Technology by the referees via e-mail ([e-mail removed]).')) continue;
-      const comments = v.comments.replace('Technology by the referees via e-mail ([e-mail removed]).',
-        'Technology by the referees via e-mail (dote@cuhk.edu.hk).');
-      await d.ref.update({ comments }, { lastUpdateTime: d.updateTime });
-      filed.set(d.id, { ...filed.get(d.id), comments });
-      log('Restored the original public CUHK application instructions.');
-    }
-  }
-
   const fresh = [];
   const rejected = [];
   const goneFromSheetDocs = [];
