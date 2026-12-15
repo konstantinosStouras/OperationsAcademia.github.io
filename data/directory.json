@@ -5094,17 +5094,6 @@
   "mapLocationKind": "unresolved"
  },
  {
-  "id": "columbia-university____ieor-ai",
-  "institution": "Columbia University",
-  "department": "IEOR/AI",
-  "type": "University",
-  "sources": [
-   "seed"
-  ],
-  "mapLocationIds": [],
-  "mapLocationKind": "unresolved"
- },
- {
   "id": "columbia-university__columbia-business-school__decision-risk-and-operations",
   "institution": "Columbia University",
   "school": "Columbia Business School",
