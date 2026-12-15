@@ -6832,17 +6832,27 @@
   "lastPosted": "2026-10-19",
   "lat": 51.447954,
   "lng": 5.4853079,
+  "sourceRowIds": [
+   "tu-eindhoven____industrial-engineering-and-innovation-sciences"
+  ],
   "mapLocationIds": [
-   "eindhoven-industrial-engineering-atlas"
+   "eindhoven-industrial-engineering-atlas",
+   "location-verified-694"
   ],
   "mapLocationKind": "exact",
   "mapInstitutionNames": [
-   "Eindhoven University of Technology (TU/e)"
+   "Eindhoven University of Technology (TU/e)",
+   "Eindhoven University of Technology"
   ],
   "mapSearchTerms": [
    "School of Industrial Engineering",
    "Industrial Engineering and Innovation Sciences"
-  ]
+  ],
+  "mapDepartmentLinks": {
+   "location-verified-694": {
+    "facultyUrl": "https://research.tue.nl/nl/organisations/industrial-engineering-and-innovation-sciences/persons/"
+   }
+  }
  },
  {
   "id": "emlv-ecole-de-commerce-et-de-management__leonard-de-vinci-business-school-paris-la-defense__management-information-systems-artificial-intelligence-and-s",

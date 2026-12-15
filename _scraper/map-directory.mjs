@@ -5,6 +5,13 @@ const schools=require('../assets/oa-schools.js');
 
 // Derived routing is rebuilt with every posting export; the evidence stays immutable.
 export function attachMapLocations(rows,verified,schoolAliases=[]){
+  // The new TU/e posting supplied the school name. The school-less historical
+  // link and both verified Atlas records still refer to the same department.
+  const legacy='tu-eindhoven____industrial-engineering-and-innovation-sciences';
+  const current=rows.find(row=>row.id==='eindhoven-university-of-technology-tu-e__school-of-industrial-engineering__industrial-engineering-and-innovation-sciences');
+  if(current&&!rows.some(row=>row.id===legacy||(row.sourceRowIds||[]).includes(legacy))){
+    current.sourceRowIds=[...(current.sourceRowIds||[]),legacy].sort();
+  }
   const resolver=routing.createResolver({verified,directory:rows,schoolAliases});
   const byId=new Map(verified.map(v=>[v.id,v]));
   const evidenceCountries=routing.evidenceCountries(verified,rows);
