@@ -6673,10 +6673,19 @@ async function testMemberInsights() {
                         ['PhD candidate, Cornell University', 'Cornell University']]) {
     ok(same(a, b), `members: "${a}" names "${b}", one university on one row (got "${uni(a)}" and "${uni(b)}")`);
   }
-  for (const t of ['Amazon', 'Johnson & Johnson', 'Cornell Johnson', 'Toronto Metropolitan University', 'Purdue',
+  // Test unknown names against a fixed directory. A first posting adds its
+  // university to the live directory and must never invalidate this fixture.
+  const directory = ['University of Toronto', 'Cornell University', 'Purdue University',
+    'University of Georgia', 'University of Pennsylvania'].map(institution => ({ institution }));
+  const limited = M.affiliationIndex({ directory });
+  const toronto = 'Toronto Metropolitan University';
+  for (const t of ['Amazon', 'Johnson & Johnson', 'Cornell Johnson', toronto, 'Purdue',
                    'Georgia', 'PhD candidate', 'Rotman', '']) {
-    eq(uni(t), '', `members: "${t}" names no listed university by name, and nothing is guessed into one`);
+    eq(M.resolveAffiliation(t, limited), '', `members: "${t}" is not guessed from a partial match`);
   }
+  const expanded = M.affiliationIndex({ directory: [...directory, { institution: toronto }] });
+  eq(M.resolveAffiliation(toronto, expanded), SCH.institutionKey(toronto),
+    'members: a newly listed university resolves to itself, independently of the University of Toronto');
   ok(!same('CUHK Shenzhen', 'CUHK') && !same('NYU Shanghai', 'NYU'),
     'members: a campus that is another university is never folded into its namesake');
   ok(!same('Copenhagen Business School', 'IT University of Copenhagen')
