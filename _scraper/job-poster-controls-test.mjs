@@ -82,7 +82,11 @@ try {
   assert.equal(await own.locator('.oa-my-status').textContent(),'Pending publication');
   assert.equal(await own.getByRole('button',{name:'Edit',exact:true}).count(),1);
   assert.equal(await own.getByRole('button',{name:'Take down',exact:true}).count(),1);
-  published=[{id:'public-job',ref:'test-ref'}];
+  published=[{id:'other',ref:'test-ref',owner:'0000000000000000'}];
+  await own.reload(); await own.waitForSelector('.oa-my-status');
+  assert.equal(await own.locator('.oa-my-status').textContent(),'Pending publication');
+  const { ownerTag } = await import('./jobs-model.mjs');
+  published=[{id:'public-job',ref:'test-ref',owner:ownerTag('one')}];
   await own.reload(); await own.waitForSelector('.oa-my-status');
   assert.equal(await own.locator('.oa-my-status').textContent(),'Live');
   for (const [jobs,cands] of [[0,0],[1,0],[0,1],[1,1]]) {

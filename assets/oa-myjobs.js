@@ -52,7 +52,7 @@
 
   var STATUS = {
     queued:    { label: 'Pending',    cls: 'is-pending',
-                 note: 'Goes live at the next update, normally within the hour.' },
+                 note: 'Publication starts automatically. Check back in a few minutes.' },
     published: { label: 'Live',       cls: 'is-live', note: '' },
     withdrawn: { label: 'Taken down', cls: 'is-down',
                  note: 'You took this posting down. Edit it and save within 30 days to put it back up; after 30 days the posting is permanently removed from OA.' },
@@ -78,13 +78,24 @@
     return b;
   }
 
-  function card(id, v, publishedRows) {
+  // A reference alone is not unique across posters. Match the same public
+  // owner tag as the publisher and never send the account ID to the site.
+  async function ownerTag(uid) {
+    if (!window.crypto || !window.crypto.subtle) return '';
+    var digest = await window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(uid));
+    return Array.from(new Uint8Array(digest, 0, 8), function (b) {
+      return b.toString(16).padStart(2, '0');
+    }).join('');
+  }
+
+  function card(id, v, publishedRows, owner) {
     var st = STATUS[v.status] || STATUS.queued;
-    if (v.status === 'published') {
+    if (v.status === 'published' || (v.status === 'queued' && v.ref && !v.updatedAt)) {
       var available = publishedRows && publishedRows.some(function (r) {
-        return v.ref ? r.ref === v.ref : r.id === (v.publishedId || id);
+        return v.ref ? r.ref === v.ref && (!r.owner || r.owner === owner) : r.id === (v.publishedId || id);
       });
-      if (!available) st = publishedRows
+      if (available) st = STATUS.published;
+      else st = publishedRows
         ? { label: 'Pending publication', cls: 'is-pending', note: 'Your posting is saved and awaiting the website update. You can still edit it or take it down.' }
         : { label: 'Saved', cls: 'is-pending', note: 'Your posting is saved. We could not check its public availability; please reload to check again.' };
     }
@@ -186,7 +197,7 @@
     var submissions = OAFB.ready().then(function (fb) {
       return fb.firestore().collection(col()).where('uid', '==', user.uid).get();
     });
-    Promise.all([submissions, publication]).then(function (results) {
+    Promise.all([submissions, publication, ownerTag(user.uid).catch(function () { return ''; })]).then(function (results) {
       if (loadedFor !== user.uid) return;
       var snap = results[0];
       var docs = [];
@@ -195,7 +206,7 @@
 
       var list = $('oa-my-list');
       list.textContent = '';
-      docs.forEach(function (d) { list.appendChild(card(d.id, d.v, results[1])); });
+      docs.forEach(function (d) { list.appendChild(card(d.id, d.v, results[1], results[2])); });
 
       show($('oa-my-loading'), false);
       show(list, docs.length > 0);

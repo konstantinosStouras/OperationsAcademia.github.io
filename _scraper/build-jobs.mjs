@@ -32,6 +32,7 @@ import { fileSubmissionUpload } from './drive-retention.mjs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import { retireJobs } from './job-retention.mjs';
+import { stageOrFinish } from './job-publication.mjs';
 
 import {
   rowFromSubmission, mergeRows, buildMeta, serialise, publicRow, displayOrder, assignIds, healPlace,
@@ -1487,13 +1488,8 @@ async function main() {
     return;
   }
 
-  /* Only now stamp Firestore. A failure here is recoverable: the row is
-     already in the file, and re-publishing it next run replaces it in place.
-
-     CHUNKED, because Firestore caps a batched write at 500 documents: one
-     batch would collect a whole backlog and then throw on commit — AFTER the
-     file was written — leaving every submission queued and re-collected
-     forever. */
+  // A local file is not proof of publication. In CI, leave the status
+  // changes for the successful commit step, including an unchanged rerun.
   const writes = [];
   for (const f of fresh.filter((x) => x.queued)) {
     /* The id the row was PUBLISHED under. `uniqueIds` renames a same-day
@@ -1504,11 +1500,8 @@ async function main() {
       ? (r.ref === f.row.ref && (r.owner || '') === (f.row.owner || ''))
       : ((r.id === f.row.id || r.id.indexOf(f.row.id + '-') === 0) &&
          r.posted === f.row.posted && r.department === f.row.department));
-    writes.push([f.id, {
-      status: 'published',
-      publishedAt: new Date(),
-      publishedId: (published && published.id) || f.row.id,
-    }]);
+    if (!published) continue;
+    writes.push([f.id, { status: 'published', publishedId: published.id }]);
   }
 
   /* A WITHDRAWAL IS RETIRED ONLY ONCE IT HAS ACTUALLY TAKEN EFFECT. `removed`
@@ -1526,18 +1519,13 @@ async function main() {
       stillThere.push(d.data().ref || d.id);
       continue;
     }
-    writes.push([d.id, { status: 'removed', removedAt: new Date() }]);
+    writes.push([d.id, { status: 'removed' }]);
   }
   if (stillThere.length) {
     warn(`${stillThere.length} withdrawal(s) did not reach their posting and are left to ` +
          `retry rather than marked done: ${stillThere.slice(0, 5).join(', ')}`);
   }
-  for (let i = 0; i < writes.length; i += 400) {
-    const batch = db.batch();
-    for (const [id, patch] of writes.slice(i, i + 400)) batch.update(col.doc(id), patch);
-    await batch.commit();
-  }
-  if (writes.length) log(`stamped ${writes.length} submission(s) in Firestore`);
+  await stageOrFinish(db, writes, [...queued, ...pulled], process.env.OA_CHANGE_REPORT);
   const retired = db ? await retireJobs(db, { now, publishedRows: existing }) : { deleted: 0, wouldDelete: 0, stamped: 0 };
   if (retired.deleted || retired.wouldDelete || retired.stamped) {
     log(`30-day job retention: ${retired.deleted} deleted, ${retired.wouldDelete} would delete, ${retired.stamped} legacy clocks started`);

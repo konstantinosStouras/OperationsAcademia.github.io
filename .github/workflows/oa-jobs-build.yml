@@ -100,7 +100,9 @@ jobs:
         run: node _scraper/publication-status-test.cjs
 
       - name: Unpublished changes never send edit notifications
-        run: node _scraper/notify-job-changes.mjs --selftest
+        run: |
+          node _scraper/notify-job-changes.mjs --selftest
+          node _scraper/job-publication-test.mjs
 
       # THE WHOLE BUILD, IN ONE STEP, because the Commit step below has to be
       # able to run it AGAIN. data/ is generated, so a rejected push has
@@ -243,3 +245,10 @@ jobs:
           the newest tip, so this is contention, not a broken dataset — the next \
           scheduled run republishes."
           exit 1
+
+      - name: Confirm job statuses after the validated commit
+        if: success() && github.ref_name == 'master' && !inputs.dry_run
+        env:
+          OA_CHANGE_REPORT: ${{ runner.temp }}/oa-job-changes.json
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node _scraper/job-publication.mjs --published
