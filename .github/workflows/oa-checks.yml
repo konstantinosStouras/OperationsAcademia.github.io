@@ -107,8 +107,7 @@ jobs:
       - name: No secret ever reaches a served file
         run: |
           set -e
-          # Candidate contact emails are explicitly opt-in. Check that exact
-          # field while still rejecting addresses everywhere else in data/.
+          # Permit opted-in candidate contacts and public job comments only.
           node _scraper/disclosure-check.mjs
           # A pasted Firebase WEB config is fine — those are public by design and
           # appear in the page source of every Firebase site. A service-account

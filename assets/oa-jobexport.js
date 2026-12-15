@@ -24,10 +24,8 @@
 
      1. they never reach the browser at all. PUBLIC_FIELDS in
         _scraper/jobs-model.mjs is what the build copies out of a submission,
-        and none of them is in it; `stripRowEmails` additionally removes an
-        address someone typed into the PROSE. data/jobs.json — the file this
-        page loads and this workbook is built from — simply does not carry
-        them, which is why the site's data can be a public file at all;
+        and none of them is in it. The public Comments column may include
+        an address the poster wrote there for applicants.
      2. this file reads a whitelist, not a row. Every column below names the
         field it reads in `from`, and a field with no column is not exported
         however the served file grows;
@@ -282,7 +280,7 @@
     'area coordinator or department chair and their e-mail, and any private note ' +
     'to the maintainer — are never published and are not in this file. They are ' +
     'held so that we can reach the poster if a link breaks or a posting needs ' +
-    'correcting.';
+    'correcting. Comments are public, including any email addresses written there.';
 
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 

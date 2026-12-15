@@ -1139,11 +1139,7 @@ async function main() {
      a carried orphan — and healReviewDate is pure, idempotent and fill-empty,
      so a run in which every posting already says what it knows changes
      nothing. */
-  /* …and stripped of e-mail addresses, whichever writer produced the row —
-     the served-file guard refuses to commit one, so a single address in a
-     fresh submission's comments used to stop the WHOLE site publishing
-     (2026-08-24, from 03:14). The ingests strip too; this is the merged-set
-     backstop, the healCountry pattern. */
+  // Backstop for every source. Comments are the public, poster-authored field.
   const healedRows = visible.map((r) => stripRowEmails(healReviewDate(healCountry(r, byCountry))));
   /* BY VALUE, not by identity. `healCountry` returns the row itself when it
      changes nothing, but `stripRowEmails` spreads unconditionally — so every

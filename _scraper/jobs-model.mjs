@@ -145,41 +145,26 @@ export function url(v) {
    stop the publish. */
 const EMAIL_RX = /[A-Za-z0-9._%+-]*@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+/g;
 
-/**
- * Free text with any e-mail address removed.
- *
- * NOTHING UNDER data/ MAY CARRY AN E-MAIL — CI greps for it, and the
- * selftest's own copy of that guard refuses to let the build commit a
- * dataset holding one. That is right (a served file is a disclosure and a
- * harvest target), and it had a failure mode this repository documents
- * twice over: a guard firing on a LEGITIMATE row stops the whole site
- * publishing. On 2026-08-24 one posting arrived from Firestore with a
- * contact address in its text and every build from 03:14 committed
- * nothing. The address is the one thing the site will not serve, so it is
- * removed AT INGEST — the advertisement link carries the contact anyway —
- * and the marker says something was there rather than silently shortening
- * the sentence. Pure and idempotent, so every build re-applies it.
- */
+/** Personal addresses stay out of non-public prose and source caches. */
 export function stripEmails(v) {
   return String(v ?? '').replace(EMAIL_RX, '[e-mail removed]');
 }
 
-/**
- * A whole row, its free text stripped of e-mail addresses.
- *
- * Every own string field except the URLs: an address EMBEDDED in a stored
- * https link is vanishingly rare and rewriting one would break the link —
- * if it ever happens the guard still fires and a person decides, which is
- * the right order for a one-off. Applied at every ingest (rowFromSubmission,
- * the review queue's applyEdits) and to the whole merged set in build-jobs
- * and the sheet sync, the healCountry pattern, so a row from ANY writer is
- * clean on every rebuild.
- */
+/** The posting form explicitly publishes comments. Preserve Markdown line
+ * breaks, lists and contact instructions. The card escapes untrusted markup. */
+export function jobComments(value) {
+  return String(value ?? '').replace(/\r\n?/g, '\n')
+    .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '')
+    .trim().slice(0, MAXLEN.comments);
+}
+
+/** URLs must stay intact. Only the public comment may contain contact prose.
+ * Private fields are separately excluded by publicRow's allowlist. */
 export function stripRowEmails(row) {
   if (!row || typeof row !== 'object') return row;
   const out = { ...row };
   for (const [k, v] of Object.entries(out)) {
-    if (typeof v !== 'string' || /Url$/.test(k)) continue;
+    if (k === 'comments' || typeof v !== 'string' || /Url$/.test(k)) continue;
     if (v.includes('@')) out[k] = stripEmails(v);
   }
   return out;
@@ -1146,7 +1131,7 @@ export function rowFromSubmission(doc, { now = new Date(), fixes = [] } = {}) {
        existed (every mirror and migrated posting), reads it out of the
        apply-by prose itself. */
     reviewDate: day(doc.reviewDate),
-    comments: text(doc.comments, MAXLEN.comments),
+    comments: jobComments(doc.comments),
     country,
     countries,
     adUrl: url(doc.adUrl),

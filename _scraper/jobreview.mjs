@@ -31,7 +31,7 @@
 import { createRequire } from 'node:module';
 
 import {
-  text, url, longDate, LEVELS, TYPES, canonCountry, canonColumns,
+  text, jobComments, url, longDate, LEVELS, TYPES, canonCountry, canonColumns,
   ownUniversitiesLink, universitiesLink, stripRowEmails, OPEN_ENDED_RX, withCountries,
   withMarketYears, POMS_SOURCE,
 } from './jobs-model.mjs';
@@ -222,6 +222,7 @@ export function cleanEdit(key, value) {
     return Array.from(new Set(kept));
   }
 
+  if (field.key === 'comments') return jobComments(value);
   let v = text(value, field.max);
   if (field.url) v = url(v);
   if (field.key === 'country') v = canonCountry(v);
@@ -273,11 +274,6 @@ export function applyEdits(row, edits) {
   if (out.reviewDate && out.applyByDate && out.reviewDate >= out.applyByDate) {
     out.reviewDate = '';
   }
-  /* NOTHING UNDER data/ MAY CARRY AN E-MAIL, and an approved queue document
-     is a writer of data/: an address typed into the comments while reviewing
-     — or carried in from the workbook's notes — stopped every build from
-     committing on 2026-08-24 (the served-file guard, doing its job on the
-     wrong target). Stripped here, at the ingest, like rowFromSubmission. */
   /* THE COUNTRY AND ITS LIST MOVE TOGETHER — `country` is the FIRST of
      `countries`, and a card that edits one and leaves the other publishes a
      posting whose Location filter disagrees with what the maintainer typed.

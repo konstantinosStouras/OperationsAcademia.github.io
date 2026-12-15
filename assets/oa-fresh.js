@@ -149,8 +149,7 @@
       published row will not carry, which is exactly what this module's third
       promise — echo only what the build would publish — forbids. */
   var OPEN_ENDED = /until\s*filled|open\s*until|rolling(?!\s+basis)/i;
-  /** jobs-model EMAIL_RX. Nothing under data/ may carry an address, and the
-      echo must not show one the build is about to remove. */
+  /** Match the publisher for fields other than public comments. */
   var EMAIL_RX = /[A-Za-z0-9._%+-]*@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+/g;
 
   /** jobs-model url(), the browser twin — host-shaped http(s) or nothing.
@@ -168,7 +167,7 @@
   /**
    * jobreview.mjs approvedRow(), the browser twin — the row an APPROVED queue
    * document publishes: the maintainer's edits applied, the deadline line and
-   * the three names settled against each other, e-mails out, and the posting
+   * the three names settled against each other, and the posting
    * DATED FROM ITS APPROVAL.
    *
    * PARITY-PINNED in selftest.mjs against the real `approvedRow` over a case
@@ -462,19 +461,11 @@
    * carrying a fresh FILE upload echoes no advert link, because the build
    * replaces it with the Drive link and until then the posting has none.
    */
-  /* stripRowEmails, for a map this file is about to echo: every own string
-     field except the URLs. BOTH echo producers call it — `approvedRow` always
-     did, `echoFields` did not, and the omission was not merely cosmetic. The
-     build strips an address out of `comments` and the apply-by note at ingest,
-     so an echoed raw value can NEVER equal the served one — which makes the
-     `landed` stand-down unreachable and leaves the card painting the address
-     back OVER the value the build published. That is the same reasoning the
-     country fix already carries a few lines up, applied to the fields that
-     sweep missed. */
+  // Match stripRowEmails on both the approval and job editor previews.
   function stripEchoEmails(map) {
     for (var k in map) {
       if (!Object.prototype.hasOwnProperty.call(map, k)) continue;
-      if (typeof map[k] !== 'string' || /Url$/.test(k)) continue;
+      if (k === 'comments' || typeof map[k] !== 'string' || /Url$/.test(k)) continue;
       if (map[k].indexOf('@') >= 0) map[k] = map[k].replace(EMAIL_RX, '[e-mail removed]');
     }
     return map;

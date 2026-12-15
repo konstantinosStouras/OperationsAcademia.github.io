@@ -449,9 +449,13 @@ async function testServedFile() {
   }
   eq(bad, 0, 'every row has a unique id');
 
+  // Only top-level comment text is public contact prose. Everything else,
+  // including nested values and contact fields, still passes the full check.
   const blob = JSON.stringify(rows);
-  ok(!/@[a-z0-9-]+\.[a-z]{2,}/i.test(blob),
-    'the served file contains no e-mail address');
+  const { hasPrivateAddress } = await import('./disclosure-check.mjs');
+  ok(!hasPrivateAddress('jobs.json', blob), 'no private email in job records');
+  ok(rows.every(r => r.comments == null || typeof r.comments === 'string'),
+    'job comments must be text');
   ok(!/javascript:|data:text/i.test(blob), 'the served file contains no script URL');
 
   /* ...AND SO DOES EVERY OTHER FILE UNDER data/, which is the rule CI already
@@ -467,21 +471,7 @@ async function testServedFile() {
   const dataDir = path.join(HERE, '..', 'data');
   for (const f of readdirSync(dataDir).filter((n) => n.endsWith('.json')).sort()) {
     const raw = readFileSync(path.join(dataDir, f), 'utf8');
-    /* CANDIDATES ARE THE ONE EXEMPTION, AND IT IS ONE FIELD BY NAME.
-       post-a-candidate offers "Show my e-mail address on my public profile,
-       so hiring committees can contact me directly"; the build honours it and
-       `email` is in CANDIDATE_PUBLIC_FIELDS. So the blanket sweep and that
-       opt-in contradict each other outright, and the contradiction is ARMED:
-       the file is `[]` only because the reveal gate holds it, and the first
-       build after 14:00 UTC on the reveal day writes those rows. A red
-       re-check skips the Commit step, so NOTHING would commit — not jobs, not
-       placements, not the directory — which is the "publishing has stopped"
-       outage this file records four times.
-
-       The guard is narrowed rather than the feature, and narrowed as far as
-       it can be: every OTHER field of every row is still swept, so an address
-       that reached a position, a research area or a talk title (which
-       `stripCandidateEmails` now removes at ingest) still fails the build. */
+    if (f === 'jobs.json') continue; // checked field by field above
     if (f === 'candidates.json') {
       const rows = JSON.parse(raw);
       ok(Array.isArray(rows), 'data/candidates.json is a list');
@@ -11060,7 +11050,7 @@ async function testFreshEcho() {
     ['a review date before it is kept', { id: 'p-6', year: 2026, posted: '2026-01-02',
       institution: 'Duke University', school: '', unit: 'OM',
       applyByDate: '2026-05-01', reviewDate: '2026-04-01' }, {}],
-    ['an e-mail never reaches the echo either', { id: 'p-7', year: 2026,
+    ['public comments retain contact addresses in the echo', { id: 'p-7', year: 2026,
       posted: '2026-01-02', institution: 'Yale University', school: '', unit: 'Operations',
       comments: 'Write to dean@yale.edu about it', adUrl: 'https://x.example/a@b' }, {}],
     ['dated from the approval', { id: 'p-8', year: 2026, posted: '2026-01-02',
@@ -11287,11 +11277,7 @@ async function testFreshEcho() {
 /* ------------------ the two guards that stopped publishing on 2026-08-24 */
 
 async function testGuardRepairs() {
-  /* A: NO E-MAIL REACHES A SERVED FILE — settled at INGEST, not by outage.
-     The served-file guard is right to refuse a dataset holding one, and one
-     contact address in a fresh submission's text stopped every build from
-     03:14 that morning. The address is removed where the row is made, so a
-     legitimate posting can never stop the site again. */
+  // A: comments are public. Keep redacting other prose.
   eq(stripEmails('write to jane.doe@uni.edu today'), 'write to [e-mail removed] today',
     'an e-mail address in free text is removed, with a marker in its place');
   eq(stripEmails('reach me @gmail.com'), 'reach me [e-mail removed]',
@@ -11306,20 +11292,22 @@ async function testGuardRepairs() {
     adUrl: 'https://x.edu/path?owner=a@b.co',
     levels: ['Assistant Professor'],
   });
-  ok(!struck.comments.includes('@'), 'a row\'s free text is stripped');
+  eq(struck.comments, 'Contact: chair@uni.edu with questions.', 'contact instructions survive');
   eq(struck.adUrl, 'https://x.edu/path?owner=a@b.co',
     'while a stored URL is never rewritten — breaking a link is worse, and ' +
     'the guard still stands over that one-off');
   eq(struck.levels, ['Assistant Professor'], 'and nothing else about the row moves');
 
-  const sub = rowFromSubmission({
-    ...GOOD, comments: 'We interview at INFORMS — write to chair@example.edu.',
-  });
-  ok(!/@[a-z0-9-]+\.[a-z]{2,}/i.test(JSON.stringify(publicRow(sub))),
-    'a submission whose comments carry an address publishes without it');
-  const edited = applyEdits(RV_ROW, { comments: 'ask soandso@uni.edu first' });
-  ok(!/@[a-z0-9-]+\.[a-z]{2,}/i.test(String(edited.comments)),
-    'and so does a queue posting whose review edit typed one in');
+  const comments = 'Send **nominations** to chair@example.edu.\n\n- First item\n- Second item';
+  const sub = publicRow(rowFromSubmission({
+    ...GOOD, comments, email: 'private@example.edu', authEmail: 'account@example.edu',
+    chairEmail: 'secret@example.edu', note: 'call private@example.edu',
+  }));
+  eq(sub.comments, comments, 'the public comment retains email, paragraphs and lists');
+  ok(!/private@|account@|secret@/.test(JSON.stringify(sub)), 'private fields stay private');
+  eq(stripRowEmails({ comments, applyBy: 'write to someone@uni.edu' }),
+    { comments, applyBy: 'write to [e-mail removed]' }, 'only comments are exempt');
+  eq(applyEdits(RV_ROW, { comments }).comments, comments, 'reviewer edits publish intact');
 
   /* B: A VERIFY PASS PATCHES DEADLINES, IT NEVER CLOBBERS THE BUILT ROW.
      data/jobs.json is build-jobs' output, healed over the merged set;
@@ -15016,14 +15004,16 @@ async function testJobExport() {
      files['xl/worksheets/_rels/sheet1.xml.rels'].includes('TargetMode="External"'),
     'export: the advertisement links are clickable');
 
-  /* NOTHING THAT LOOKS LIKE AN ADDRESS, anywhere in the package. The build
-     already strips one out of a posting's prose (stripRowEmails) and the
-     contact block never reaches the served file at all — this is the check
-     that says so about the thing the reader actually receives. */
+  // Only the Comments column may carry the public contact instructions.
   const EMAILISH = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
-  const leaks = Object.keys(files).filter((n) => /worksheets\/sheet/.test(n) &&
-    EMAILISH.test(files[n]));
-  eq(leaks, [], 'export: no e-mail address anywhere in the workbook');
+  const commentCol = X.colLetter(headers.indexOf('Comments'));
+  ok(headers.includes('Comments'), 'export: public comments have a dedicated column');
+  const leaks = Object.entries(data).filter(([cell, value]) =>
+    EMAILISH.test(value.v) && cell.replace(/\d+$/, '') !== commentCol);
+  eq(leaks.length, 0, 'export: no email outside the public Comments column');
+  ok(!Object.keys(files).some(n => /worksheets\//.test(n) &&
+    n !== 'xl/worksheets/sheet1.xml' && EMAILISH.test(files[n])),
+    'export: no private emails on other sheets or links');
 
   const about = sheetCells(files['xl/worksheets/sheet3.xml']);
   const aboutText = Object.keys(about).map((k) => about[k].v).join(' | ');
@@ -26116,7 +26106,7 @@ async function testPomsCrawler() {
   ok(/^Advertised as: Assistant or Associate Professor/.test(row.comments), 'the comments open with the advertised title');
   ok(/invites applications/.test(row.comments) && /Read by the POMS crawler from the advertisement on 2026-09-23/.test(row.comments),
     'carry the description and say who read it and when');
-  ok(!/@ou\.edu/.test(row.comments) && /e-mail removed/.test(row.comments), 'and carry no e-mail address');
+  ok(/@ou\.edu/.test(row.comments), 'the advertised contact is retained in public comments');
   ok(row.comments.length <= 1200, 'within the comments bound');
   ok(Object.keys(row).every((k) => PUBLIC_FIELDS.includes(k)), 'nothing but published fields on the row');
   ok(row.years.includes(row.year) && Array.isArray(row.countries) && row.countries[0] === row.country,
