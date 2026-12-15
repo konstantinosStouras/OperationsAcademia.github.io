@@ -24564,17 +24564,6 @@
   "country": "Ireland"
  },
  {
-  "id": "university-college-dublin____management-information-systems-business-analytics-focus",
-  "institution": "University College Dublin",
-  "department": "Management Information Systems (Business Analytics focus)",
-  "type": "Business School",
-  "sources": [
-   "seed"
-  ],
-  "mapLocationIds": [],
-  "mapLocationKind": "unresolved"
- },
- {
   "id": "university-college-dublin____mis",
   "institution": "University College Dublin",
   "department": "MIS",
@@ -24586,16 +24575,26 @@
   ],
   "n": 1,
   "lastPosted": "2025-06-13",
+  "sourceRowIds": [
+   "university-college-dublin____management-information-systems-business-analytics-focus"
+  ],
+  "sourceRowAliases": [
+   {
+    "school": "",
+    "department": "Management Information Systems (Business Analytics focus)"
+   }
+  ],
   "mapLocationIds": [
    "dublin-management-information-systems-quinn-official-directory"
   ],
   "mapLocationKind": "exact",
-  "mapInstitutionNames": [
-   "University College Dublin"
-  ],
   "mapSearchTerms": [
    "Michael Smurfit Graduate Business School",
-   "Management Information Systems"
+   "Management Information Systems",
+   "Management Information Systems (Business Analytics focus)"
+  ],
+  "mapInstitutionNames": [
+   "University College Dublin"
   ],
   "mapDepartmentLinks": {
    "dublin-management-information-systems-quinn-official-directory": {

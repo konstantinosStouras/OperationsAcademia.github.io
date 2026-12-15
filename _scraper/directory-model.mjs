@@ -299,6 +299,16 @@ export function buildDirectory({ archive = [], seed = [], jobs = [], past = [], 
     rows.delete(id);
   }
 
+  // UCD's seed adds a research focus to the MIS name. Retain the phrase
+  // for search without creating a fourth, unverified campus marker.
+  const mis = rows.get('university-college-dublin____mis');
+  const focus = rows.get('university-college-dublin____management-information-systems-business-analytics-focus');
+  if (mis && focus && !focus.n && [...focus.sources].every(source => source === 'seed')) {
+    mis.sourceRowIds = [...new Set([...(mis.sourceRowIds || []), focus.id])].sort();
+    keepMergedAliases(mis, focus);
+    rows.delete(focus.id);
+  }
+
   /* AN ACRONYM DEPARTMENT FOLDS INTO ITS EXPANSION — "IEOR" into "Industrial
      Engineering and Operations Research", "IOE" into "Industrial and
      Operations Engineering" — under the SAME initials rule the site's search
