@@ -5870,7 +5870,11 @@ for (const [from, hash] of [
     const leaked = await out.evaluate((h) => {
       const out2 = [];
       for (const card of document.querySelectorAll(`${h} .oa-card`)) {
-        const html = card.outerHTML;
+        // The public comment may quote any part of the ad. No other gated
+        // details may be in the card, even as hidden markup.
+        const copy = card.cloneNode(true);
+        copy.querySelector('.oa-public-comment')?.remove();
+        const html = copy.outerHTML;
         const shown = card.querySelector('.oa-card-head').textContent;
         const row = (window.__GATE_ROWS || {})[card.id.replace(/^job-/, '')];
         if (!row) continue;
@@ -5884,7 +5888,7 @@ for (const [from, hash] of [
       return out2;
     }, host);
     eq(leaked.slice(0, 4), [],
-      `${pageName}: and no value any of those postings holds is anywhere in its card`);
+      `${pageName}: and no gated fields are in the card outside the public comment`);
 
     /* THE CARD DOES NOT EXPAND — the owner's own sentence. Press it and what
        arrives is the sign-in box, not a body. */
@@ -16586,7 +16590,7 @@ for (const w of [320, 360, 390, 430]) {
     years: [2027],
     comments: 'We will be **interviewing at INFORMS**.\n\n' +
       '- a packet by *1 November*\n- three letters\n\n' +
-      'Details: https://prose.example.edu/opening\n\n' +
+      'Details: https://prose.example.edu/opening or contact search@example.edu\n\n' +
       '<script>window.__pwned = 1</' + 'script> [x](javascript:alert(1)) <img src=x onerror=window.__pwned=1>',
   }];
 
@@ -16676,8 +16680,7 @@ for (const w of [320, 360, 390, 430]) {
   eq(errors, [], 'jobs comments: no uncaught script errors');
   await ctx.close();
 
-  /* -- SIGNED OUT, a locked card still previews the label alone: the strip is
-        built from the row LABELS, so nothing the poster wrote reaches it -- */
+  // Signed-out visitors can expand the public comment independently.
   const { ctx: ctx2, page: g, errors: e2 } = await signedOutPage('about:blank', { wait: false });
   await g.route('**/data/jobs.json*', (r) => r.fulfill({
     status: 200, contentType: 'application/json', body: JSON.stringify(ROWS) }));
@@ -16689,11 +16692,15 @@ for (const w of [320, 360, 390, 430]) {
       strip: (li.querySelector('.oa-card-lock-blur') || {}).textContent || '',
       body: li.innerHTML };
   });
-  eq(locked.locked, true, 'jobs (signed out): a locked card still previews the label alone');
+  eq(locked.locked, true, 'jobs (signed out): other details still require sign-in');
   ok(locked.strip.includes('Comments on Job Posting'),
     'jobs (signed out): …the label among them, as before');
-  ok(!/interviewing at INFORMS|prose\.example\.edu|three letters/.test(locked.body),
-    'jobs (signed out): and not one word of what the poster wrote');
+  await g.click('#job-prose-1 .oa-public-comment summary');
+  const publicText = await g.innerText('#job-prose-1 .oa-public-comment .oa-prose');
+  ok(publicText.includes('search@example.edu') && publicText.includes('three letters'),
+    'jobs (signed out): visitors see the full contact instructions');
+  eq(await g.locator('#job-prose-1 .oa-public-comment :is(script,img), #job-prose-1 .oa-kv').count(),
+    0, 'public comments expose no active HTML or gated details');
   eq(e2, [], 'jobs locked comments: no uncaught script errors');
   await ctx2.close();
 }

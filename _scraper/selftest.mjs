@@ -456,7 +456,11 @@ async function testServedFile() {
   ok(!hasPrivateAddress('jobs.json', blob), 'no private email in job records');
   ok(rows.every(r => r.comments == null || typeof r.comments === 'string'),
     'job comments must be text');
-  ok(!/javascript:|data:text/i.test(blob), 'the served file contains no script URL');
+  // Public comments are inert text rendered by OAForumMarkup. Hostile link
+  // syntax is covered by the signed-in and signed-out browser tests.
+  const outsideComments = rows.map(({ comments, ...fields }) => fields);
+  ok(!/javascript:|data:text/i.test(JSON.stringify(outsideComments)),
+    'the served file contains no script URL outside literal comment text');
 
   /* ...AND SO DOES EVERY OTHER FILE UNDER data/, which is the rule CI already
      greps the whole directory for. It was asserted here over jobs.json alone,
@@ -19226,7 +19230,7 @@ async function testJobComments() {
   const pt = await read('_scraper', 'page-test.mjs');
   for (const needle of ['the toolbar stands over the Comments box', 'comments are drawn as prose',
     'markup somebody typed is drawn as text', 'the Comments toolbar is 42px on a phone',
-    'the cell reads at', 'a locked card still previews the label alone']) {
+    'the cell reads at', 'visitors see the full contact instructions']) {
     ok(pt.includes(needle), `job comments: the browser suite measures "${needle}"`);
   }
 }

@@ -541,6 +541,7 @@
             card: {
               title:    function (r) { return r.institution.replace(/^The\s+/, ''); },
               subtitle: function (r) { return r.department; },
+              publicComments: OAJobNav.commentsRow,
               rows: function (r) {
                 return [
                   { label: 'Job market year', value: marketYearsText(r) },

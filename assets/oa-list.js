@@ -1260,6 +1260,19 @@
           class: 'oa-card oa-card-gated' + (gate.blur ? ' oa-card-locked' : ''),
           id: 'job-' + r.id,
         }, [head, strip]);
+        // The job form explicitly labels comments as public. Only that field
+        // is readable here. Keep the rest of the details behind the gate.
+        var comment = gate.blur && c.publicComments && c.publicComments(r);
+        if (comment) {
+          var disclosure = el('details', {
+            class: 'oa-public-comment',
+            open: new URLSearchParams(location.search).get('job') === r.id,
+          }, [
+            el('summary', { text: comment.label }),
+            el('div', comment.html ? { html: comment.html } : { text: comment.value }),
+          ]);
+          lockedLi.insertBefore(disclosure, strip);
+        }
         if (typeof cfg.onCard === 'function') {
           try { cfg.onCard(lockedLi, r); } catch (e2) { if (window.console) console.error(e2); }
         }

@@ -619,6 +619,7 @@
         card: {
           title:    function (r) { return r.institution.replace(/^The\s+/, ''); },
           subtitle: function (r) { return r.department; },
+          publicComments: OAJobNav.commentsRow,
           badges:   function (r) {
             var out = [];
             /* the sponsor's mark leads the row, as their posting leads the

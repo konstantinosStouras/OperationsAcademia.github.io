@@ -604,6 +604,10 @@
   color: var(--ink, #000);
 }
 
+.oa-public-comment { padding: 0 clamp(16px, 3vw, 22px) 14px; overflow-wrap: anywhere; }
+.oa-public-comment summary { cursor: pointer; font-size: 14px; font-weight: 600; }
+.oa-public-comment[open] summary { margin-bottom: 10px; }
+.oa-public-comment .oa-prose { font-size: 15px; line-height: 1.55; }
 .oa-card-body { padding: 0 32px 6px 22px; }
 .oa-card-body[hidden] { display: none; }
 
