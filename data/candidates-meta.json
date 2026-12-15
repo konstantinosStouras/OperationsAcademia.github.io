@@ -1,23 +1,23 @@
 {
- "generated": "2026-11-27T05:12:11.656Z",
- "count": 48,
+ "generated": "2026-12-15T16:00:16.908Z",
+ "count": 49,
  "years": {
-  "2027": 48
+  "2027": 49
  },
  "positions": {
-  "PhD Candidate": 29,
+  "PhD Candidate": 30,
   "Post-Doctoral Researcher": 13,
   "Assistant Professor": 4,
   "Research Scientist": 2
  },
  "researchAreas": {
   "Machine Learning and Data Science": 23,
-  "Operations Research / Optimization": 19,
+  "Operations Research / Optimization": 20,
   "Empirical Operations": 14,
+  "Supply Chain Management": 14,
   "Technology, Platforms and Marketplaces": 14,
-  "Supply Chain Management": 13,
   "Service Operations": 12,
-  "Sustainable Operations": 11,
+  "Sustainable Operations": 12,
   "Healthcare Operations": 10,
   "Behavioral Operations": 9,
   "Revenue Management and Pricing": 8,
@@ -86,8 +86,8 @@
   "Tuesday": 5,
   "Wednesday": 1
  },
- "withCv": 44,
- "newestPosted": "2026-11-27",
+ "withCv": 45,
+ "newestPosted": "2026-12-15",
  "revealAt": "2026-10-11",
  "revealAtInstant": "2026-10-11T14:00:00.000Z",
  "heldCount": 0,
@@ -98,7 +98,7 @@
   },
   {
    "label": "Optimization",
-   "count": 19
+   "count": 20
   },
   {
    "label": "Healthcare operations",
