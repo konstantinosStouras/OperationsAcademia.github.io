@@ -47,6 +47,19 @@
   }
   function prepareData(data){
     var prepared=Object.assign({},data,{verifiedLookup:verifiedIndex(data.verified||[]),evidenceById:new Map((data.verified||[]).map(function(v){return [v.id,v];}))});
+    // A department with a new directory ID can have two independent
+    // verifications of the same building. Keep both sources on one marker.
+    prepared.coLocatedEvidence=new Map();
+    (data.directory||[]).forEach(function(r){
+      if(!r.sourceRowIds||r.mapLocationKind!=='exact'||(r.mapLocationIds||[]).length<2)return;
+      var refs=r.mapLocationIds.map(function(id){return prepared.evidenceById.get(id);}).filter(Boolean);
+      refs.forEach(function(a){
+        var aliases=refs.filter(function(b){return b.id!==a.id&&a.building&&a.building===b.building&&
+          a.department&&a.department===b.department&&coord(a)===coord(b)&&
+          (b.rowIds||[]).some(function(id){return r.sourceRowIds.indexOf(id)!==-1;});});
+        if(aliases.length)prepared.coLocatedEvidence.set(a.id,aliases.map(function(b){return b.id;}));
+      });
+    });
     if(Routing){
       prepared.evidenceCountries=Routing.evidenceCountries(data.verified||[],data.directory||[]);
       var resolver;
@@ -143,7 +156,9 @@
         var scoped=Object.assign({},card,{id:card.id+'::'+id+'::'+xy,universityId:card.id,officialInstitution:p.locationVerified?p.institution:null,
           schools:[{name:g.name,rows:rows}],countries:p.locationVerified&&p.country?[p.country]:card.countries,n:rows.reduce(function(n,r){return n+(r.n||0);},0)});
         out.push(Object.assign({},p,{school:g.name,card:scoped,approximate:approximate||p.locationPrecision==='campus',
-          sourceEvidenceIds:unique(rows.flatMap(function(r){return (r.mapSources||[]).map(function(a){return a.evidenceId;});})),sourceCardIds:[scoped.id],sourceUniversityIds:[card.id],
+          sourceEvidenceIds:unique(rows.flatMap(function(r){return (r.mapSources||[]).flatMap(function(a){
+            return [a.evidenceId].concat(data.coLocatedEvidence&&data.coLocatedEvidence.get(a.evidenceId)||[]);
+          });})),sourceCardIds:[scoped.id],sourceUniversityIds:[card.id],
           country:p.country||(card.countries||[])[0]||'',label:g.name||rows.map(function(r){return r.department;}).filter(Boolean).join(' · ')||card.institution}));
       });
     });

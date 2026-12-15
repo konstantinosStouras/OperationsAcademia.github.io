@@ -21,6 +21,14 @@ assert.equal(whitewater.mapLocationKind,'exact');
 assert.equal(hyland.building,'Timothy J. Hyland Hall');
 assert.equal(hyland.department,'Department of Information Technology and Supply Chain Management');
 assert.ok(!verified.some(v=>v.id==='location-706-university-level-administration'),'retired administration pin is not served');
+// A verified location and its old directory alias must share one marker
+// without dropping either source or counting the posting twice.
+const tue=rows.find(r=>r.id==='eindhoven-university-of-technology-tu-e__school-of-industrial-engineering__industrial-engineering-and-innovation-sciences');
+const atlasData=model.prepareData({verified,directory:rows,rowInstitutions:{},historic:new Map(),locations:new Map()});
+const atlas=model.pointsFor({id:'atlas',institution:tue.institution,schools:[{name:tue.school,rows:[tue]}]},atlasData);
+assert.equal(atlas.length,1);
+assert.deepEqual(atlas[0].sourceEvidenceIds.slice().sort(),['eindhoven-industrial-engineering-atlas','location-verified-694']);
+assert.equal(atlas[0].card.n,tue.n);
 const seen=new Map(), ids=new Set();
 assert.equal(model.displayName('WU Vienna'),'Vienna University of Economics and Business');
 assert.ok(model.rowMatchScore({school:'Health',department:''},'Health','')>
