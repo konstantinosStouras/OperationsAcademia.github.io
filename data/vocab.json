@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:54:05.563Z",
+ "generated": "2026-12-15T08:12:16.999Z",
  "universities": [
   {
    "v": "University of Houston",
@@ -42,6 +42,10 @@
    "n": 7
   },
   {
+   "v": "The Hong Kong Polytechnic University",
+   "n": 7
+  },
+  {
    "v": "University of California, Berkeley",
    "n": 7
   },
@@ -50,11 +54,11 @@
    "n": 7
   },
   {
-   "v": "Ohio State University",
+   "v": "Columbia University",
    "n": 6
   },
   {
-   "v": "The Hong Kong Polytechnic University",
+   "v": "Ohio State University",
    "n": 6
   },
   {
@@ -72,10 +76,6 @@
   {
    "v": "University of Virginia",
    "n": 6
-  },
-  {
-   "v": "Columbia University",
-   "n": 5
   },
   {
    "v": "IESE Business School",
@@ -154,6 +154,10 @@
    "n": 4
   },
   {
+   "v": "UCL Global Business School for Health",
+   "n": 4
+  },
+  {
    "v": "University of Kentucky",
    "n": 4
   },
@@ -182,7 +186,15 @@
    "n": 4
   },
   {
+   "v": "University of Warwick",
+   "n": 4
+  },
+  {
    "v": "Virginia Tech",
+   "n": 4
+  },
+  {
+   "v": "Washington University in St. Louis",
    "n": 4
   },
   {
@@ -334,15 +346,15 @@
    "n": 3
   },
   {
+   "v": "Tennessee Tech University",
+   "n": 3
+  },
+  {
    "v": "Texas A&M University",
    "n": 3
   },
   {
    "v": "Texas Southern University",
-   "n": 3
-  },
-  {
-   "v": "UCL Global Business School for Health",
    "n": 3
   },
   {
@@ -387,10 +399,6 @@
   },
   {
    "v": "University of Toronto",
-   "n": 3
-  },
-  {
-   "v": "University of Warwick",
    "n": 3
   },
   {
@@ -714,10 +722,6 @@
    "n": 2
   },
   {
-   "v": "Tennessee Tech University",
-   "n": 2
-  },
-  {
    "v": "Texas Christian University",
    "n": 2
   },
@@ -798,6 +802,10 @@
    "n": 2
   },
   {
+   "v": "University of Melbourne",
+   "n": 2
+  },
+  {
    "v": "University of Michigan - Flint",
    "n": 2
   },
@@ -811,6 +819,10 @@
   },
   {
    "v": "University of Nevada, Reno",
+   "n": 2
+  },
+  {
+   "v": "University of New Haven",
    "n": 2
   },
   {
@@ -875,10 +887,6 @@
   },
   {
    "v": "Warwick Business School",
-   "n": 2
-  },
-  {
-   "v": "Washington University in St. Louis",
    "n": 2
   },
   {
@@ -951,6 +959,10 @@
   },
   {
    "v": "Aschaffenburg University of Applied Sciences",
+   "n": 1
+  },
+  {
+   "v": "Audencia",
    "n": 1
   },
   {
@@ -1031,6 +1043,10 @@
   },
   {
    "v": "Caldwell University",
+   "n": 1
+  },
+  {
+   "v": "California Polytechnic State University, San Luis Obispo",
    "n": 1
   },
   {
@@ -1314,6 +1330,10 @@
    "n": 1
   },
   {
+   "v": "INSEAD Humanitarian Research Group",
+   "n": 1
+  },
+  {
    "v": "IT University of Copenhagen",
    "n": 1
   },
@@ -1391,6 +1411,10 @@
   },
   {
    "v": "Lousiana Tech Univ",
+   "n": 1
+  },
+  {
+   "v": "Lund University",
    "n": 1
   },
   {
@@ -1479,6 +1503,10 @@
   },
   {
    "v": "Nevada State University",
+   "n": 1
+  },
+  {
+   "v": "New Jersey Institute of Technology (NJIT)",
    "n": 1
   },
   {
@@ -1626,6 +1654,10 @@
    "n": 1
   },
   {
+   "v": "Seattle Pacific University",
+   "n": 1
+  },
+  {
    "v": "Shandong University of Finance and Economics",
    "n": 1
   },
@@ -1759,6 +1791,10 @@
   },
   {
    "v": "Tongji University",
+   "n": 1
+  },
+  {
+   "v": "Toronto Metropolitan University",
    "n": 1
   },
   {
@@ -1926,10 +1962,6 @@
    "n": 1
   },
   {
-   "v": "University of Melbourne",
-   "n": 1
-  },
-  {
    "v": "University of Miami",
    "n": 1
   },
@@ -1958,10 +1990,6 @@
    "n": 1
   },
   {
-   "v": "University of New Haven",
-   "n": 1
-  },
-  {
    "v": "University of New Mexico",
    "n": 1
   },
@@ -1975,6 +2003,10 @@
   },
   {
    "v": "University of North Carolina at Wilmington",
+   "n": 1
+  },
+  {
+   "v": "University of North Carolina Wilmington",
    "n": 1
   },
   {
@@ -2007,6 +2039,10 @@
   },
   {
    "v": "University of South Carolina Upstate",
+   "n": 1
+  },
+  {
+   "v": "University of South Dakota",
    "n": 1
   },
   {
@@ -2134,6 +2170,10 @@
    "n": 1
   },
   {
+   "v": "WHU Otto Beisheim School of Management",
+   "n": 1
+  },
+  {
    "v": "William and Mary",
    "n": 1
   },
@@ -2155,6 +2195,10 @@
   },
   {
    "v": "Worcester State University",
+   "n": 1
+  },
+  {
+   "v": "World Maritime University",
    "n": 1
   },
   {
@@ -2638,10 +2682,6 @@
    "n": 0
   },
   {
-   "v": "WHU – Otto Beisheim School of Management",
-   "n": 0
-  },
-  {
    "v": "Wichita State University",
    "n": 0
   },
@@ -2661,7 +2701,7 @@
  "schools": [
   {
    "v": "College of Business",
-   "n": 26
+   "n": 27
   },
   {
    "v": "College of Engineering",
@@ -2676,12 +2716,12 @@
    "n": 8
   },
   {
-   "v": "UCL Global Business School for Health",
+   "v": "Faculty of Business",
    "n": 8
   },
   {
-   "v": "Faculty of Business",
-   "n": 7
+   "v": "UCL Global Business School for Health",
+   "n": 8
   },
   {
    "v": "School of Engineering",
@@ -2720,11 +2760,19 @@
    "n": 4
   },
   {
+   "v": "Faculty of Engineering",
+   "n": 4
+  },
+  {
    "v": "Jack C. Massey College of Business",
    "n": 4
   },
   {
    "v": "Michael F. Price College of Business",
+   "n": 4
+  },
+  {
+   "v": "Olin Business School",
    "n": 4
   },
   {
@@ -2756,7 +2804,7 @@
    "n": 3
   },
   {
-   "v": "Faculty of Engineering",
+   "v": "Fu Foundation School of Engineering and Applied Science",
    "n": 3
   },
   {
@@ -2808,6 +2856,10 @@
    "n": 2
   },
   {
+   "v": "College of Business and Digital Innovation",
+   "n": 2
+  },
+  {
    "v": "College of Science and Engineering",
    "n": 2
   },
@@ -2853,10 +2905,6 @@
   },
   {
    "v": "Freeman College of Management",
-   "n": 2
-  },
-  {
-   "v": "Fu Foundation School of Engineering and Applied Science",
    "n": 2
   },
   {
@@ -2940,10 +2988,6 @@
    "n": 2
   },
   {
-   "v": "Olin Business School",
-   "n": 2
-  },
-  {
    "v": "Parker College of Business",
    "n": 2
   },
@@ -3004,6 +3048,10 @@
    "n": 2
   },
   {
+   "v": "Warwick Business School",
+   "n": 2
+  },
+  {
    "v": "Wharton School",
    "n": 2
   },
@@ -3052,6 +3100,10 @@
    "n": 1
   },
   {
+   "v": "Beacom School of Business",
+   "n": 1
+  },
+  {
    "v": "Belk College of Business",
    "n": 1
   },
@@ -3085,10 +3137,6 @@
   },
   {
    "v": "College of Business and Computing",
-   "n": 1
-  },
-  {
-   "v": "College of Business and Digital Innovation",
    "n": 1
   },
   {
@@ -3225,6 +3273,10 @@
   },
   {
    "v": "Faculty of Natural",
+   "n": 1
+  },
+  {
+   "v": "Faculty of Population",
    "n": 1
   },
   {
@@ -3460,6 +3512,10 @@
    "n": 1
   },
   {
+   "v": "Orfalea College of Business",
+   "n": 1
+  },
+  {
    "v": "P. C. Rossin College of Engineering and Applied Science",
    "n": 1
   },
@@ -3637,10 +3693,6 @@
   },
   {
    "v": "Warrington College of Business",
-   "n": 1
-  },
-  {
-   "v": "Warwick Business School",
    "n": 1
   },
   {
@@ -4071,7 +4123,7 @@
  "units": [
   {
    "v": "Supply Chain Management",
-   "n": 65
+   "n": 66
   },
   {
    "v": "OM",
@@ -4086,16 +4138,16 @@
    "n": 25
   },
   {
-   "v": "Management",
-   "n": 18
-  },
-  {
    "v": "Operations Management",
-   "n": 18
+   "n": 20
   },
   {
    "v": "Business Analytics",
-   "n": 16
+   "n": 18
+  },
+  {
+   "v": "Management",
+   "n": 18
   },
   {
    "v": "Management Science",
@@ -4111,7 +4163,7 @@
   },
   {
    "v": "Operations and Supply Chain Management",
-   "n": 12
+   "n": 13
   },
   {
    "v": "Business Administration",
@@ -4150,6 +4202,10 @@
    "n": 6
   },
   {
+   "v": "Industrial Engineering and Operations Research",
+   "n": 6
+  },
+  {
    "v": "Information Systems and Analytics",
    "n": 6
   },
@@ -4159,10 +4215,6 @@
   },
   {
    "v": "AI",
-   "n": 5
-  },
-  {
-   "v": "Industrial Engineering and Operations Research",
    "n": 5
   },
   {
@@ -4218,6 +4270,10 @@
    "n": 4
   },
   {
+   "v": "Supply Chain, Operations and Technology",
+   "n": 4
+  },
+  {
    "v": "Analytics and Operations",
    "n": 3
   },
@@ -4255,6 +4311,10 @@
   },
   {
    "v": "Management and Marketing",
+   "n": 3
+  },
+  {
+   "v": "Mechanical and Industrial Engineering",
    "n": 3
   },
   {
@@ -4378,6 +4438,10 @@
    "n": 2
   },
   {
+   "v": "IE",
+   "n": 2
+  },
+  {
    "v": "IEOR",
    "n": 2
   },
@@ -4395,6 +4459,10 @@
   },
   {
    "v": "Information and Technology Management",
+   "n": 2
+  },
+  {
+   "v": "Information Systems and Supply Chain Management",
    "n": 2
   },
   {
@@ -4447,10 +4515,6 @@
   },
   {
    "v": "Marketing and Supply Chain Management",
-   "n": 2
-  },
-  {
-   "v": "Mechanical and Industrial Engineering",
    "n": 2
   },
   {
@@ -4531,10 +4595,6 @@
   },
   {
    "v": "Supply Chain and Logistics Systems",
-   "n": 2
-  },
-  {
-   "v": "Supply Chain, Operations and Technology",
    "n": 2
   },
   {
@@ -4715,6 +4775,10 @@
   },
   {
    "v": "Business Analytics/Statistics, Operations Management, and Information Systems",
+   "n": 1
+  },
+  {
+   "v": "Business and Economics",
    "n": 1
   },
   {
@@ -4906,6 +4970,10 @@
    "n": 1
   },
   {
+   "v": "Decision Sciences and Management",
+   "n": 1
+  },
+  {
    "v": "Decision Sciences and Marketing",
    "n": 1
   },
@@ -4919,6 +4987,10 @@
   },
   {
    "v": "Digital Production Technologies",
+   "n": 1
+  },
+  {
+   "v": "Digital Systems, AI and Production",
    "n": 1
   },
   {
@@ -5046,10 +5118,6 @@
    "n": 1
   },
   {
-   "v": "IE",
-   "n": 1
-  },
-  {
    "v": "IE/OR/Data Science",
    "n": 1
   },
@@ -5059,6 +5127,10 @@
   },
   {
    "v": "IESE Behavioral Lab",
+   "n": 1
+  },
+  {
+   "v": "Industrial and Mechanical Sciences",
    "n": 1
   },
   {
@@ -5131,10 +5203,6 @@
   },
   {
    "v": "Information Systems and Security",
-   "n": 1
-  },
-  {
-   "v": "Information Systems and Supply Chain Management",
    "n": 1
   },
   {
@@ -5766,6 +5834,10 @@
    "n": 1
   },
   {
+   "v": "Shipping and Port Management",
+   "n": 1
+  },
+  {
    "v": "simulation, sustainability, AI + X",
    "n": 1
   },
@@ -5886,7 +5958,15 @@
    "n": 1
   },
   {
+   "v": "UCL Global Business School for Health",
+   "n": 1
+  },
+  {
    "v": "University of Houston (Bauer Human-Centered AI Institute)",
+   "n": 1
+  },
+  {
+   "v": "USD-School of Business",
    "n": 1
   },
   {
@@ -6642,6 +6722,17 @@
     ]
    }
   },
+  "Audencia": {
+   "schools": [],
+   "units": [
+    "Information Systems and Supply Chain Management"
+   ],
+   "bySchool": {
+    "": [
+     "Information Systems and Supply Chain Management"
+    ]
+   }
+  },
   "Augsburg University": {
    "schools": [],
    "units": [
@@ -7072,6 +7163,19 @@
    "schools": [],
    "units": [],
    "bySchool": {}
+  },
+  "California Polytechnic State University, San Luis Obispo": {
+   "schools": [
+    "Orfalea College of Business"
+   ],
+   "units": [
+    "Supply Chain Management"
+   ],
+   "bySchool": {
+    "Orfalea College of Business": [
+     "Supply Chain Management"
+    ]
+   }
   },
   "California State Polytechnic University, Pomona": {
    "schools": [
@@ -9166,6 +9270,11 @@
     ]
    }
   },
+  "INSEAD Humanitarian Research Group": {
+   "schools": [],
+   "units": [],
+   "bySchool": {}
+  },
   "Institut Mines-Télécom": {
    "schools": [
     "Institut Mines-Télécom Business School"
@@ -9673,6 +9782,19 @@
    "bySchool": {
     "Quinlan School of Business": [
      "Information Systems and Operations Management"
+    ]
+   }
+  },
+  "Lund University": {
+   "schools": [
+    "Faculty of Engineering"
+   ],
+   "units": [
+    "Industrial and Mechanical Sciences"
+   ],
+   "bySchool": {
+    "Faculty of Engineering": [
+     "Industrial and Mechanical Sciences"
     ]
    }
   },
@@ -10211,6 +10333,17 @@
    "bySchool": {
     "": [
      "SCM/Quantitative Analysis"
+    ]
+   }
+  },
+  "New Jersey Institute of Technology (NJIT)": {
+   "schools": [],
+   "units": [
+    "Mechanical and Industrial Engineering"
+   ],
+   "bySchool": {
+    "": [
+     "Mechanical and Industrial Engineering"
     ]
    }
   },
@@ -11266,6 +11399,17 @@
     ]
    }
   },
+  "Seattle Pacific University": {
+   "schools": [],
+   "units": [
+    "Operations Management"
+   ],
+   "bySchool": {
+    "": [
+     "Operations Management"
+    ]
+   }
+  },
   "Seoul National University": {
    "schools": [
     "Business School"
@@ -11904,15 +12048,21 @@
    }
   },
   "Tennessee Tech University": {
-   "schools": [],
+   "schools": [
+    "College of Business"
+   ],
    "units": [
     "Decision Sciences",
+    "Decision Sciences and Management",
     "IS"
    ],
    "bySchool": {
     "": [
      "Decision Sciences",
      "IS"
+    ],
+    "College of Business": [
+     "Decision Sciences and Management"
     ]
    }
   },
@@ -12163,6 +12313,7 @@
     "Faculty of Business"
    ],
    "units": [
+    "Business and Economics",
     "Fashion and Textiles",
     "Logistics and Maritime Studies",
     "SCM/OM"
@@ -12173,6 +12324,7 @@
      "SCM/OM"
     ],
     "Faculty of Business": [
+     "Business and Economics",
      "Fashion and Textiles",
      "Logistics and Maritime Studies"
     ]
@@ -12252,6 +12404,17 @@
    "bySchool": {
     "School of Economics and Management": [
      "Operations Management"
+    ]
+   }
+  },
+  "Toronto Metropolitan University": {
+   "schools": [],
+   "units": [
+    "IE"
+   ],
+   "bySchool": {
+    "": [
+     "IE"
     ]
    }
   },
@@ -12358,17 +12521,23 @@
    }
   },
   "UCL Global Business School for Health": {
-   "schools": [],
+   "schools": [
+    "Faculty of Population"
+   ],
    "units": [
     "Operations and Project Management (AI focus)",
     "Supply Chain Management",
-    "Sustainable SCM"
+    "Sustainable SCM",
+    "UCL Global Business School for Health"
    ],
    "bySchool": {
     "": [
      "Operations and Project Management (AI focus)",
      "Supply Chain Management",
      "Sustainable SCM"
+    ],
+    "Faculty of Population": [
+     "UCL Global Business School for Health"
     ]
    }
   },
@@ -13570,11 +13739,13 @@
    "units": [
     "Faculty of Business and Economics",
     "Operations",
+    "Operations and Supply Chain Management",
     "SCM/Management"
    ],
    "bySchool": {
     "": [
      "Faculty of Business and Economics",
+     "Operations and Supply Chain Management",
      "SCM/Management"
     ],
     "Melbourne Business School": [
@@ -13939,6 +14110,17 @@
     ]
    }
   },
+  "University of North Carolina Wilmington": {
+   "schools": [],
+   "units": [
+    "Business Analytics"
+   ],
+   "bySchool": {
+    "": [
+     "Business Analytics"
+    ]
+   }
+  },
   "University of North Carolina, Charlotte": {
    "schools": [
     "William States Lee College of Engineering"
@@ -14273,6 +14455,19 @@
    "bySchool": {
     "George Dean Johnson, Jr. College of Business and Economics": [
      "Economics, Finance and Accounting"
+    ]
+   }
+  },
+  "University of South Dakota": {
+   "schools": [
+    "Beacom School of Business"
+   ],
+   "units": [
+    "USD-School of Business"
+   ],
+   "bySchool": {
+    "Beacom School of Business": [
+     "USD-School of Business"
     ]
    }
   },
@@ -15279,14 +15474,18 @@
     ]
    }
   },
-  "WHU – Otto Beisheim School of Management": {
+  "WHU Otto Beisheim School of Management": {
    "schools": [
     "Otto-Beisheim School of Management"
    ],
    "units": [
+    "Digital Systems, AI and Production",
     "Supply Chain Management"
    ],
    "bySchool": {
+    "": [
+     "Digital Systems, AI and Production"
+    ],
     "Otto-Beisheim School of Management": [
      "Supply Chain Management"
     ]
@@ -15380,6 +15579,17 @@
    "bySchool": {
     "": [
      "Business Administration and Economics"
+    ]
+   }
+  },
+  "World Maritime University": {
+   "schools": [],
+   "units": [
+    "Shipping and Port Management"
+   ],
+   "bySchool": {
+    "": [
+     "Shipping and Port Management"
     ]
    }
   },
@@ -15546,6 +15756,9 @@
   "Bayes Business School": [
    "Operations and Supply Chain Management"
   ],
+  "Beacom School of Business": [
+   "USD-School of Business"
+  ],
   "Beedie School of Business": [
    "Technology and Operations Management"
   ],
@@ -15619,6 +15832,7 @@
    "Business Analytics, Information Systems, and Supply Chain",
    "Decision Analytics and Operations",
    "Decision and Technology Analytics",
+   "Decision Sciences and Management",
    "Decision Sciences/Operations Management",
    "Enterprise AI and Systems",
    "Finance, Supply Chain and Transportation",
@@ -15866,6 +16080,7 @@
   ],
   "Faculty of Business": [
    "Business Analytics",
+   "Business and Economics",
    "Computing and Decision Sciences",
    "Fashion and Textiles",
    "Logistics and Maritime Studies",
@@ -15890,6 +16105,7 @@
   ],
   "Faculty of Engineering": [
    "Engineering and AI",
+   "Industrial and Mechanical Sciences",
    "Industrial Engineering",
    "Systems Engineering and Engineering Management",
    "Technology and Innovation, Center for Supply Chain Digitalisation"
@@ -15908,6 +16124,9 @@
   ],
   "Faculty of Natural": [
    "Mathematical and Engineering Sciences, Mathematics"
+  ],
+  "Faculty of Population": [
+   "UCL Global Business School for Health"
   ],
   "Faculty of Science": [
    "Mathematics, Analytics and Optimization"
@@ -16303,6 +16522,9 @@
   ],
   "Olin Business School": [
    "Supply Chain, Operations and Technology"
+  ],
+  "Orfalea College of Business": [
+   "Supply Chain Management"
   ],
   "Otto-Beisheim School of Management": [
    "Supply Chain Management"

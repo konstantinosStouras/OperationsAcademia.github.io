@@ -605,6 +605,17 @@
   "mapLocationKind": "unresolved"
  },
  {
+  "id": "alfred-university____information-systems",
+  "institution": "Alfred University",
+  "department": "Information Systems",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "alma-college____business-administration",
   "institution": "Alma College",
   "department": "Business Administration",
@@ -1487,6 +1498,21 @@
    }
   },
   "facultyUrl": "https://eng.auburn.edu/insy/people/"
+ },
+ {
+  "id": "audencia____information-systems-and-supply-chain-management",
+  "institution": "Audencia",
+  "department": "Information Systems and Supply Chain Management",
+  "type": "Business School",
+  "country": "France",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-08",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "augsburg-university____business-administration-and-economics",
@@ -2988,6 +3014,37 @@
    }
   },
   "facultyUrl": "https://www.caldwell.edu/academics/academic-departments/dept-computer-science-info-systems/faculty-and-staff/"
+ },
+ {
+  "id": "california-polytechnic-state-university-san-luis-obispo__orfalea-college-of-business__supply-chain-management",
+  "institution": "California Polytechnic State University, San Luis Obispo",
+  "school": "Orfalea College of Business",
+  "department": "Supply Chain Management",
+  "type": "Business School",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-09",
+  "mapLocationIds": [
+   "california-polytechnic-industrial-technology-business"
+  ],
+  "mapLocationKind": "department",
+  "mapInstitutionNames": [
+   "California Polytechnic State University, San Luis Obispo"
+  ],
+  "mapSearchTerms": [
+   "Orfalea College of Business",
+   "Industrial Technology, Packaging, and Entrepreneurship"
+  ],
+  "country": "United States",
+  "mapDepartmentLinks": {
+   "california-polytechnic-industrial-technology-business": {
+    "facultyUrl": "https://orfalea.calpoly.edu/about/directory/industrial-technology-packaging-entrepreneurship"
+   }
+  },
+  "facultyUrl": "https://orfalea.calpoly.edu/about/directory/industrial-technology-packaging-entrepreneurship"
  },
  {
   "id": "california-state-polytechnic-university-pomona____technology-and-operations-management",
@@ -5037,6 +5094,17 @@
   "mapLocationKind": "unresolved"
  },
  {
+  "id": "columbia-university____ieor-ai",
+  "institution": "Columbia University",
+  "department": "IEOR/AI",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "columbia-university__columbia-business-school__decision-risk-and-operations",
   "institution": "Columbia University",
   "school": "Columbia Business School",
@@ -5090,8 +5158,8 @@
    "postings",
    "seed"
   ],
-  "n": 4,
-  "lastPosted": "2026-10-22",
+  "n": 5,
+  "lastPosted": "2026-12-08",
   "sourceRowIds": [
    "columbia-university____ieor",
    "columbia-university____industrial-engineering-and-operations-research"
@@ -6437,6 +6505,17 @@
    "Business School",
    "Management and Marketing"
   ]
+ },
+ {
+  "id": "east-carolina-university____mis-and-data-analytics",
+  "institution": "East Carolina University",
+  "department": "MIS and Data Analytics",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "east-tennessee-state-university____supply-chain-management",
@@ -8016,6 +8095,17 @@
   ]
  },
  {
+  "id": "furman-university____data-analytics-operations",
+  "institution": "Furman University",
+  "department": "data analytics, operations",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "george-fox-university__college-of-business__business-analytics-and-quantitative-methods",
   "institution": "George Fox University",
   "school": "College of Business",
@@ -9574,6 +9664,38 @@
   "facultyUrl": "https://www.hofstra.edu/about/administration/provosts-office/faculty/?department=information+systems+and+business+analytics"
  },
  {
+  "id": "hong-kong-polytechnic-university__faculty-of-business__business-and-economics",
+  "institution": "Hong Kong Polytechnic University",
+  "school": "Faculty of Business",
+  "department": "Business and Economics",
+  "type": "Business School",
+  "country": "Hong Kong",
+  "characteristics": [
+   "Research seminars",
+   "PhD",
+   "Masters",
+   "MBA",
+   "Undergrad",
+   "Exec Ed"
+  ],
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-10",
+  "mapLocationIds": [
+   "hong-kong-polytechnic-logistics-hung-hom-bay"
+  ],
+  "mapLocationKind": "school",
+  "mapInstitutionNames": [
+   "Hong Kong Polytechnic University"
+  ],
+  "mapSearchTerms": [
+   "Faculty of Business"
+  ]
+ },
+ {
   "id": "hong-kong-polytechnic-university__faculty-of-business__fashion-and-textiles",
   "institution": "Hong Kong Polytechnic University",
   "school": "Faculty of Business",
@@ -9645,6 +9767,17 @@
   "mapInstitutionNames": [
    "Hong Kong Polytechnic University"
   ]
+ },
+ {
+  "id": "hong-kong-university-of-science-and-technology____industrial-engineering-and-decision-analytics",
+  "institution": "Hong Kong University of Science and Technology",
+  "department": "Industrial Engineering and Decision Analytics",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "hong-kong-university-of-science-and-technology__business-school__information-systems-business-statistics-and-operations-manag",
@@ -10785,6 +10918,17 @@
   "deptUrlInherited": true
  },
  {
+  "id": "indiana-university-northwest____ba",
+  "institution": "Indiana University Northwest",
+  "department": "BA",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "indiana-university-northwest____mis",
   "institution": "Indiana University Northwest",
   "department": "MIS",
@@ -10965,6 +11109,18 @@
    }
   },
   "facultyUrl": "https://www.insead.edu/faculty-research/academic-areas/technology-operations-management"
+ },
+ {
+  "id": "insead-humanitarian-research-group",
+  "institution": "INSEAD Humanitarian Research Group",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-11",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "institut-mines-telecom",
@@ -12794,6 +12950,33 @@
    "Quinlan School of Business",
    "Information Systems and Operations Management"
   ]
+ },
+ {
+  "id": "lund-university__faculty-of-engineering__industrial-and-mechanical-sciences",
+  "institution": "Lund University",
+  "school": "Faculty of Engineering",
+  "department": "Industrial and Mechanical Sciences",
+  "type": "University",
+  "country": "Sweden",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-08",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
+  "id": "maastricht-university____operations-and-supply-chain-management",
+  "institution": "Maastricht University",
+  "department": "Operations and Supply Chain Management",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "maastricht-university__school-of-business-and-economics__marketing-and-supply-chain-management",
@@ -14980,6 +15163,21 @@
    }
   },
   "facultyUrl": "https://nevadastate.edu/department/department-of-business/"
+ },
+ {
+  "id": "new-jersey-institute-of-technology____mechanical-and-industrial-engineering",
+  "institution": "New Jersey Institute of Technology (NJIT)",
+  "department": "Mechanical and Industrial Engineering",
+  "type": "University",
+  "country": "United States",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-09",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "new-mexico-highlands-university____supply-chain-management",
@@ -19035,6 +19233,21 @@
   "facultyUrl": "https://savannahstate.edu/colleges/business-administration/"
  },
  {
+  "id": "seattle-pacific-university____operations-management",
+  "institution": "Seattle Pacific University",
+  "department": "Operations Management",
+  "type": "University",
+  "country": "United States",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-11",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "seoul-national-university__business-school__operations-management",
   "institution": "Seoul National University",
   "school": "Business School",
@@ -20138,6 +20351,17 @@
    }
   },
   "facultyUrl": "https://www.smcsc.edu/department/business/?post_type=directory"
+ },
+ {
+  "id": "spartanburg-methodist-college____business-statistics-business-analytics-om",
+  "institution": "Spartanburg Methodist College",
+  "department": "Business Statistics, Business Analytics, OM",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "spartanburg-methodist-college____statistics-data-analytics",
@@ -21433,6 +21657,48 @@
    "College of Business",
    "Department of Decision Sciences and Management"
   ],
+  "mapDepartmentLinks": {
+   "tennessee-tech-decision-sciences-foundation": {
+    "facultyUrl": "https://www.tntech.edu/business/directory.php"
+   }
+  },
+  "facultyUrl": "https://www.tntech.edu/business/directory.php"
+ },
+ {
+  "id": "tennessee-tech-university____scm-and-operations",
+  "institution": "Tennessee Tech University",
+  "department": "SCM and Operations",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
+  "id": "tennessee-tech-university__college-of-business__decision-sciences-and-management",
+  "institution": "Tennessee Tech University",
+  "school": "College of Business",
+  "department": "Decision Sciences and Management",
+  "type": "Business School",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-09",
+  "mapLocationIds": [
+   "tennessee-tech-decision-sciences-foundation"
+  ],
+  "mapLocationKind": "department",
+  "mapInstitutionNames": [
+   "Tennessee Technological University"
+  ],
+  "mapSearchTerms": [
+   "College of Business",
+   "Department of Decision Sciences and Management"
+  ],
+  "country": "United States",
   "mapDepartmentLinks": {
    "tennessee-tech-decision-sciences-foundation": {
     "facultyUrl": "https://www.tntech.edu/business/directory.php"
@@ -23328,6 +23594,21 @@
   "facultyUrl": "https://sem.tongji.edu.cn/semen/category/faculty-cv/faculty-by-department/management-science-and-engineering"
  },
  {
+  "id": "toronto-metropolitan-university____ie",
+  "institution": "Toronto Metropolitan University",
+  "department": "IE",
+  "type": "University",
+  "country": "Canada",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-03",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "toulouse-business-school-tbs-education__toulouse-business-school__information-operations-and-management-sciences",
   "institution": "Toulouse Business School (TBS Education)",
   "school": "Toulouse Business School",
@@ -23388,6 +23669,17 @@
    }
   },
   "facultyUrl": "https://trinity.edu/finance/faculty"
+ },
+ {
+  "id": "truman-state-university____management-and-business-analytics",
+  "institution": "Truman State University",
+  "department": "management and business analytics",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "tsinghua-university____om-is",
@@ -23778,8 +24070,11 @@
   "department": "UCL Global Business School for Health",
   "type": "Business School",
   "sources": [
+   "postings",
    "seed"
   ],
+  "n": 1,
+  "lastPosted": "2026-11-18",
   "mapLocationIds": [],
   "mapLocationKind": "unresolved"
  },
@@ -24268,6 +24563,17 @@
   ],
   "mapSearchTerms": [],
   "country": "Ireland"
+ },
+ {
+  "id": "university-college-dublin____management-information-systems-business-analytics-focus",
+  "institution": "University College Dublin",
+  "department": "Management Information Systems (Business Analytics focus)",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "university-college-dublin____mis",
@@ -26071,6 +26377,17 @@
    "Cambridge Judge Business School",
    "Operations and Technology Management"
   ]
+ },
+ {
+  "id": "university-of-central-arkansas____computer-information-systems-and-analytics",
+  "institution": "University of Central Arkansas",
+  "department": "Computer Information Systems and Analytics",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "university-of-central-arkansas____logistics-and-supply-chain-management",
@@ -28746,6 +29063,21 @@
   "facultyUrl": "https://www.uml.edu/MSB/Departments/Operations-Info-Systems/Faculty/"
  },
  {
+  "id": "university-of-melbourne____operations-and-supply-chain-management",
+  "institution": "University of Melbourne",
+  "department": "Operations and Supply Chain Management",
+  "type": "University",
+  "country": "Australia",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-02",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "university-of-melbourne____scm-management",
   "institution": "University of Melbourne",
   "department": "SCM/Management",
@@ -29831,8 +30163,8 @@
    "postings",
    "seed"
   ],
-  "n": 1,
-  "lastPosted": "2026-09-05",
+  "n": 2,
+  "lastPosted": "2026-12-10",
   "mapLocationIds": [
    "new-haven-riyadh-business-digital-innovation"
   ],
@@ -30159,6 +30491,21 @@
    "Kenan-Flagler Business School",
    "Operations"
   ]
+ },
+ {
+  "id": "university-of-north-carolina-wilmington____business-analytics",
+  "institution": "University of North Carolina Wilmington",
+  "department": "Business Analytics",
+  "type": "Business School",
+  "country": "United States",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-11",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "university-of-north-dakota__nistler-college-of-business-and-public-administration__middleton-school-of-entrepreneurship-and-management",
@@ -31420,14 +31767,17 @@
   "facultyUrl": "https://academic-catalog.uscupstate.edu/jcbe/efa/"
  },
  {
-  "id": "university-of-south-dakota__school-of-business__usd-school-of-business",
+  "id": "university-of-south-dakota__beacom-school-of-business__usd-school-of-business",
   "institution": "University of South Dakota",
-  "school": "School of Business",
+  "school": "Beacom School of Business",
   "department": "USD-School of Business",
   "type": "Business School",
   "sources": [
+   "postings",
    "seed"
   ],
+  "n": 1,
+  "lastPosted": "2026-11-20",
   "mapLocationIds": [],
   "mapLocationKind": "unresolved"
  },
@@ -33040,11 +33390,15 @@
   "school": "Warwick Business School",
   "department": "Operations Management",
   "type": "Business School",
+  "country": "United Kingdom",
   "deptUrl": "https://www.wbs.ac.uk/research/academics-and-research-students/?subjectGroupNames=Operations+Management&facetFields=subjectGroupNames",
   "sources": [
    "omlist",
+   "postings",
    "seed"
   ],
+  "n": 1,
+  "lastPosted": "2026-12-10",
   "mapLocationIds": [
    "warwick-operations-scarman"
   ],
@@ -33056,7 +33410,6 @@
    "Warwick Business School",
    "Operations Management"
   ],
-  "country": "United Kingdom",
   "mapDepartmentLinks": {
    "warwick-operations-scarman": {
     "facultyUrl": "https://www.wbs.ac.uk/research/academics-and-research-students/?facetFields=subjectGroupNames&subjectGroupNames=Operations+Management"
@@ -34693,8 +35046,8 @@
    "postings",
    "seed"
   ],
-  "n": 4,
-  "lastPosted": "2026-10-28",
+  "n": 6,
+  "lastPosted": "2026-12-09",
   "lat": 38.6501423,
   "lng": -90.3117331,
   "mapLocationIds": [
@@ -35075,9 +35428,13 @@
   "institution": "WHU Otto Beisheim School of Management",
   "department": "Digital Systems, AI and Production",
   "type": "Business School",
+  "country": "Germany",
   "sources": [
+   "postings",
    "seed"
   ],
+  "n": 1,
+  "lastPosted": "2026-11-27",
   "mapLocationIds": [],
   "mapLocationKind": "unresolved"
  },
@@ -35104,6 +35461,7 @@
    "Otto Beisheim School of Management",
    "Supply Chain Management Group"
   ],
+  "country": "Germany",
   "mapDepartmentLinks": {
    "whu-supply-chain-building-5-duesseldorf": {
     "facultyUrl": "https://www.whu.edu/en/faculty-research/supply-chain-management-group/"
@@ -35326,6 +35684,21 @@
    }
   },
   "facultyUrl": "https://www.worcester.edu/business-administration-economics/faculty/"
+ },
+ {
+  "id": "world-maritime-university____shipping-and-port-management",
+  "institution": "World Maritime University",
+  "department": "Shipping and Port Management",
+  "type": "University",
+  "country": "Sweden",
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-02",
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "woxsen-university__school-of-business__business-analytics",

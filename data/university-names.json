@@ -14,6 +14,7 @@
   "Alabama A&M University",
   "Alba Graduate Business School",
   "Alfaisal University (AU)",
+  "Alfred University",
   "Alma College",
   "American University",
   "American University in the Emirates",
@@ -29,6 +30,7 @@
   "Aschaffenburg University of Applied Sciences",
   "Asian Institute of Management",
   "Auburn University",
+  "Audencia",
   "Augsburg University",
   "Augusta University",
   "Augustana University",
@@ -60,6 +62,7 @@
   "Butler University",
   "Cal Poly San Luis Obispo",
   "Caldwell University",
+  "California Polytechnic State University, San Luis Obispo",
   "California State Polytechnic University, Pomona",
   "California State University, Bakersfield",
   "California State University, Channel Islands",
@@ -119,6 +122,7 @@
   "Drexel University",
   "Duke University",
   "Durham University",
+  "East Carolina University",
   "East Tennessee State University",
   "East Texas A&M University",
   "Eastern Connecticut State University",
@@ -148,6 +152,7 @@
   "Frankfurt School of Finance and Management",
   "Franklin and Marshall College",
   "Fudan University",
+  "Furman University",
   "George Fox University",
   "George Mason University",
   "George Washington University",
@@ -189,6 +194,7 @@
   "Indiana University",
   "Indiana University Northwest",
   "INSEAD",
+  "INSEAD Humanitarian Research Group",
   "Institut Mines-Télécom",
   "Iowa State University",
   "IT University of Copenhagen",
@@ -222,6 +228,7 @@
   "Loughborough University",
   "Louisiana Tech University",
   "Loyola University Chicago",
+  "Lund University",
   "Maastricht University",
   "MacEwan University",
   "Maine Maritime Academy",
@@ -259,6 +266,7 @@
   "Nazarbayev University",
   "NEOMA Business School",
   "Nevada State University",
+  "New Jersey Institute of Technology (NJIT)",
   "New Mexico Highlands University",
   "New Uzbekistan University",
   "New York Institute of Technology",
@@ -322,6 +330,7 @@
   "Santa Clara University",
   "Savannah College of Art and Design",
   "Savannah State University",
+  "Seattle Pacific University",
   "Seoul National University",
   "Seton Hall University",
   "Shandong University of Finance and Economics",
@@ -384,8 +393,10 @@
   "Tilburg University",
   "TOBB University of Economics and Technology",
   "Tongji University",
+  "Toronto Metropolitan University",
   "Toulouse Business School (TBS Education)",
   "Trinity University",
+  "Truman State University",
   "Tsinghua University",
   "Tulane University",
   "Tusculum University",
@@ -586,6 +597,7 @@
   "Woosong University",
   "Worcester Polytechnic Institute",
   "Worcester State University",
+  "World Maritime University",
   "Woxsen University",
   "WU Vienna",
   "WU Vienna University of Economics and Business",
@@ -660,6 +672,10 @@
   [
    "Barry S. Miller College of Business",
    "University of Central Florida"
+  ],
+  [
+   "Beacom School of Business",
+   "University of South Dakota"
   ],
   [
    "Beedie School of Business",
@@ -1294,6 +1310,10 @@
    "Washington University in St. Louis"
   ],
   [
+   "Orfalea College of Business",
+   "California Polytechnic State University, San Luis Obispo"
+  ],
+  [
    "Otto-Beisheim School of Management",
    "WHU – Otto Beisheim School of Management"
   ],
@@ -1862,6 +1882,10 @@
   [
    "University of North Carolina (UNC) Chapel Hill",
    "University of North Carolina at Chapel Hill"
+  ],
+  [
+   "University of North Carolina Wilmington",
+   "University of North Carolina at Wilmington"
   ],
   [
    "University of Tennessee at Knoxville",

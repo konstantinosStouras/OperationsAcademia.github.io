@@ -1,47 +1,48 @@
 {
- "generated": "2026-12-02T07:54:05.563Z",
- "count": 984,
+ "generated": "2026-12-15T08:12:16.999Z",
+ "count": 1004,
  "years": {
   "2026": 496,
-  "2027": 487,
+  "2027": 507,
   "2028": 1
  },
  "types": {
-  "University": 490,
-  "Business School": 457
+  "University": 497,
+  "Business School": 469
  },
  "levels": {
-  "Assistant Professor": 427,
-  "Other Ranks": 228,
-  "Non-tenure track (teaching) position": 72,
-  "Post-Doc": 33,
+  "Assistant Professor": 438,
+  "Other Ranks": 234,
+  "Non-tenure track (teaching) position": 76,
+  "Post-Doc": 36,
   "Visiting Faculty (various levels)": 17,
   "PhD": 3,
   "RA or Pre-doc": 1
  },
  "countries": {
-  "United States": 684,
-  "United Kingdom": 41,
+  "United States": 690,
+  "United Kingdom": 42,
   "China": 40,
-  "Canada": 30,
-  "Hong Kong": 22,
-  "France": 20,
+  "Canada": 31,
+  "Hong Kong": 23,
+  "France": 21,
   "Singapore": 15,
   "Spain": 12,
   "United Arab Emirates": 12,
-  "Germany": 9,
+  "Germany": 10,
   "India": 9,
+  "Australia": 7,
   "South Korea": 7,
   "Turkey": 7,
-  "Australia": 6,
   "Netherlands": 5,
   "Portugal": 5,
+  "Saudi Arabia": 5,
   "Austria": 4,
   "Belgium": 4,
   "Denmark": 4,
   "Finland": 4,
   "Philippines": 4,
-  "Saudi Arabia": 4,
+  "Sweden": 4,
   "Ireland": 3,
   "Lebanon": 3,
   "Mexico": 3,
@@ -52,7 +53,6 @@
   "Macau": 2,
   "Oman": 2,
   "Qatar": 2,
-  "Sweden": 2,
   "Cyprus": 1,
   "Greece": 1,
   "Iraq": 1,
@@ -64,13 +64,13 @@
   "Uzbekistan": 1
  },
  "characteristics": {
-  "Research seminars": 118,
-  "MBA": 115,
-  "Undergrad": 115,
-  "Masters": 114,
-  "PhD": 101,
-  "Exec Ed": 90
+  "Research seminars": 120,
+  "MBA": 117,
+  "Undergrad": 117,
+  "Masters": 116,
+  "PhD": 103,
+  "Exec Ed": 92
  },
  "featured": 1,
- "newestPosted": "2026-11-29"
+ "newestPosted": "2026-12-11"
 }

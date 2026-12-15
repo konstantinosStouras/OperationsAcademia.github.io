@@ -95,6 +95,11 @@
   "department": "Business Analytics and AI"
  },
  {
+  "institution": "Alfred University",
+  "school": "",
+  "department": "Information Systems"
+ },
+ {
   "institution": "Alma College",
   "school": "",
   "department": "Business Administration"
@@ -258,6 +263,11 @@
   "institution": "Auburn University",
   "school": "Samuel Ginn College of Engineering",
   "department": "Industrial and Systems Engineering"
+ },
+ {
+  "institution": "Audencia",
+  "school": "",
+  "department": "Information Systems and Supply Chain Management"
  },
  {
   "institution": "Augsburg University",
@@ -468,6 +478,11 @@
   "institution": "Caldwell University",
   "school": "",
   "department": ""
+ },
+ {
+  "institution": "California Polytechnic State University, San Luis Obispo",
+  "school": "Orfalea College of Business",
+  "department": "Supply Chain Management"
  },
  {
   "institution": "California State Polytechnic University, Pomona",
@@ -751,6 +766,11 @@
  },
  {
   "institution": "Columbia University",
+  "school": "",
+  "department": "IEOR/AI"
+ },
+ {
+  "institution": "Columbia University",
   "school": "Columbia Business School",
   "department": "Decision, Risk and Operations"
  },
@@ -913,6 +933,11 @@
   "institution": "Duke University",
   "school": "Fuqua School of Business",
   "department": "Operations Management"
+ },
+ {
+  "institution": "East Carolina University",
+  "school": "",
+  "department": "MIS and Data Analytics"
  },
  {
   "institution": "East Tennessee State University",
@@ -1123,6 +1148,11 @@
   "institution": "Fudan University",
   "school": "School of Management",
   "department": "Management Science"
+ },
+ {
+  "institution": "Furman University",
+  "school": "",
+  "department": "data analytics, operations"
  },
  {
   "institution": "George Fox University",
@@ -1382,6 +1412,11 @@
  {
   "institution": "Hong Kong Polytechnic University",
   "school": "Faculty of Business",
+  "department": "Business and Economics"
+ },
+ {
+  "institution": "Hong Kong Polytechnic University",
+  "school": "Faculty of Business",
   "department": "Logistics and Maritime Studies"
  },
  {
@@ -1393,6 +1428,11 @@
   "institution": "Hong Kong University of Science and Technology (Guangzhou)",
   "school": "",
   "department": "DS and Analytics"
+ },
+ {
+  "institution": "Hong Kong University of Science and Technology",
+  "school": "",
+  "department": "Industrial Engineering and Decision Analytics"
  },
  {
   "institution": "Hong Kong University of Science and Technology",
@@ -1537,12 +1577,22 @@
  {
   "institution": "Indiana University Northwest",
   "school": "",
+  "department": "BA"
+ },
+ {
+  "institution": "Indiana University Northwest",
+  "school": "",
   "department": "MIS"
  },
  {
   "institution": "Indiana University",
   "school": "Kelley School of Business",
   "department": "Operations and Decision Technologies"
+ },
+ {
+  "institution": "INSEAD Humanitarian Research Group",
+  "school": "",
+  "department": ""
  },
  {
   "institution": "INSEAD",
@@ -1798,6 +1848,16 @@
   "institution": "Lousiana Tech Univ",
   "school": "",
   "department": "Supply Chain Management"
+ },
+ {
+  "institution": "Lund University",
+  "school": "Faculty of Engineering",
+  "department": "Industrial and Mechanical Sciences"
+ },
+ {
+  "institution": "Maastricht University",
+  "school": "",
+  "department": "Operations and Supply Chain Management"
  },
  {
   "institution": "MacEwan University",
@@ -2108,6 +2168,11 @@
   "institution": "Nevada State University",
   "school": "",
   "department": "SCM/Quantitative Analysis"
+ },
+ {
+  "institution": "New Jersey Institute of Technology (NJIT)",
+  "school": "",
+  "department": "Mechanical and Industrial Engineering"
  },
  {
   "institution": "New Mexico Highlands University",
@@ -2635,6 +2700,11 @@
   "department": "General Business"
  },
  {
+  "institution": "Seattle Pacific University",
+  "school": "",
+  "department": "Operations Management"
+ },
+ {
   "institution": "Seton Hall University",
   "school": "",
   "department": "Business Analytics and Supply Chain Management"
@@ -2773,6 +2843,11 @@
   "institution": "Spartanburg Methodist College",
   "school": "",
   "department": "Business Stat/DA/SCM/OM"
+ },
+ {
+  "institution": "Spartanburg Methodist College",
+  "school": "",
+  "department": "Business Statistics, Business Analytics, OM"
  },
  {
   "institution": "Spartanburg Methodist College",
@@ -2938,6 +3013,16 @@
   "institution": "Tennessee Tech University",
   "school": "",
   "department": "IS"
+ },
+ {
+  "institution": "Tennessee Tech University",
+  "school": "",
+  "department": "SCM and Operations"
+ },
+ {
+  "institution": "Tennessee Tech University",
+  "school": "College of Business",
+  "department": "Decision Sciences and Management"
  },
  {
   "institution": "Tennessee Wesleyan University",
@@ -3145,6 +3230,11 @@
   "department": "Operations Management"
  },
  {
+  "institution": "Toronto Metropolitan University",
+  "school": "",
+  "department": "IE"
+ },
+ {
   "institution": "Toulouse Business School (TBS Education)",
   "school": "Toulouse Business School",
   "department": "Information, Operations and Management Sciences"
@@ -3153,6 +3243,11 @@
   "institution": "Trinity University",
   "school": "Neidorff School of Business",
   "department": "Finance and Business Analytics"
+ },
+ {
+  "institution": "Truman State University",
+  "school": "",
+  "department": "management and business analytics"
  },
  {
   "institution": "Tsinghua University",
@@ -3273,6 +3368,11 @@
   "institution": "University College Dublin",
   "school": "",
   "department": ""
+ },
+ {
+  "institution": "University College Dublin",
+  "school": "",
+  "department": "Management Information Systems (Business Analytics focus)"
  },
  {
   "institution": "University College Dublin",
@@ -3493,6 +3593,11 @@
   "institution": "University of Cambridge",
   "school": "",
   "department": ""
+ },
+ {
+  "institution": "University of Central Arkansas",
+  "school": "",
+  "department": "Computer Information Systems and Analytics"
  },
  {
   "institution": "University of Central Arkansas",
@@ -3832,6 +3937,11 @@
  {
   "institution": "University of Melbourne",
   "school": "",
+  "department": "Operations and Supply Chain Management"
+ },
+ {
+  "institution": "University of Melbourne",
+  "school": "",
   "department": "SCM/Management"
  },
  {
@@ -4005,6 +4115,11 @@
   "department": "Supply Chain Management"
  },
  {
+  "institution": "University of North Carolina Wilmington",
+  "school": "",
+  "department": "Business Analytics"
+ },
+ {
   "institution": "University of North Carolina, Charlotte",
   "school": "William States Lee College of Engineering",
   "department": "Industrial and Systems Engineering"
@@ -4166,7 +4281,7 @@
  },
  {
   "institution": "University of South Dakota",
-  "school": "School of Business",
+  "school": "Beacom School of Business",
   "department": "USD-School of Business"
  },
  {
@@ -4398,6 +4513,11 @@
   "institution": "University of Warwick",
   "school": "Warwick Business School",
   "department": "Information Systems and Analytics"
+ },
+ {
+  "institution": "University of Warwick",
+  "school": "Warwick Business School",
+  "department": "Operations Management"
  },
  {
   "institution": "University of Washington Bothell",
@@ -4683,6 +4803,11 @@
   "institution": "Worcester State University",
   "school": "",
   "department": "Business Administration and Economics"
+ },
+ {
+  "institution": "World Maritime University",
+  "school": "",
+  "department": "Shipping and Port Management"
  },
  {
   "institution": "Woxsen University",
