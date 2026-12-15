@@ -225,6 +225,7 @@
     'Hull University Business School': 'University of Hull',
     'IESE': 'University of Navarra',
     'IESE Business School': 'University of Navarra',
+    'INSEAD Humanitarian Research Group': 'INSEAD',
     'IPADE Business School': 'Universidad Panamericana',
     'Neeley School of Business (Texas Christian Univ)': 'Texas Christian University',
     'Nova School of Business and Economics': 'NOVA University Lisbon',
@@ -294,6 +295,7 @@
     'Skolkovo Institute of Science and Technology (Skoltech)',
     'Southern University of Science and Technology (SUSTech)',
     'Stockholm School of Economics (SSE)',
+    'Toulouse Business School (TBS Education)',
     'WHU – Otto Beisheim School of Management'
   ];
 

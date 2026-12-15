@@ -608,6 +608,21 @@ export const {
   advertLink, publishedAdvertRepeat, advertRepeat, findAdvertRepeats, repeatNote,
 } = require('../assets/oa-advert-dup.js');
 
+// Review the whole queue, including POMS and rows that have since left
+// the workbook. Use the same edited links for the sweep and its audit.
+export function publishedQueueRepeats(site, docs, refreshed = new Map()) {
+  const published = [...site, ...docs.filter(d => d.status === APPROVED && d.row)
+    .map(d => ({ ...d.row, ...d.edits }))];
+  const matches = [];
+  for (const doc of docs) {
+    if (doc.status !== PENDING || !doc.row) continue;
+    const row = { ...(refreshed.get(doc.rowId) || doc.row), ...doc.edits };
+    const of = publishedAdvertRepeat(row, published);
+    if (of) matches.push({ doc, row, of });
+  }
+  return matches;
+}
+
 /* -------------------------------------------------------- business school */
 
 /**

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { publishedAdvertRepeat, advertRepeat } from './jobreview.mjs';
+import { publishedAdvertRepeat, publishedQueueRepeats, advertRepeat } from './jobreview.mjs';
 
 const live = { id: 'live', institution: 'Ohio State University', year: 2027,
   department: 'College of Engineering, Integrated Systems Engineering',
@@ -20,6 +20,15 @@ const generic = { ...live, adUrl: 'https://university.edu/jobs' };
 const otherDepartment = { ...crawled, adUrl: generic.adUrl };
 assert.equal(publishedAdvertRepeat(otherDepartment, [generic])?.id, 'live');
 assert.equal(advertRepeat(otherDepartment, [generic]), null, 'pending comparisons keep existing guards');
+// An older pending advert can match an approval even after it disappears
+// from the workbook. An edited destination supersedes the original link.
+const missing = { rowId: 'old', status: 'pending', row: { id: 'old', postedAtUrl: live.adUrl } };
+const approved = { rowId: 'new', status: 'approved', row: { id: 'new' }, edits: { adUrl: live.adUrl } };
+assert.deepEqual(publishedQueueRepeats([], [missing, approved]).map(d => d.of.id), ['new']);
+assert.equal(publishedQueueRepeats([live], [{ ...missing, edits: { postedAtUrl: '' } }]).length, 0);
+assert.equal(publishedQueueRepeats([live], [missing], new Map([['old', { id: 'old' }]])).length, 0);
+assert.equal(publishedQueueRepeats([live], [{ ...missing, status: 'rejected' }]).length, 0);
+assert.equal(publishedQueueRepeats([], [missing, { ...approved, status: 'pending' }]).length, 0);
 console.log('Published advert admission checks passed.');
 
 // Either field can contain the vacancy URL on either side of the comparison.

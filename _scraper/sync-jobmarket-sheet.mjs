@@ -70,7 +70,7 @@ import { applyAdverts, emptyCache as emptyAdvertsCache } from './adverts.mjs';
 import {
   COLLECTION as REVIEW_COL, partition, needMail, PENDING, REJECTED,
   duplicatesOf, sameDups, businessCheck, sameBiz,
-  publishedAdvertRepeat, advertRepeat, findAdvertRepeats, repeatNote, clearOfCrawledIds,
+  publishedAdvertRepeat, publishedQueueRepeats, advertRepeat, findAdvertRepeats, repeatNote, clearOfCrawledIds,
 } from './jobreview.mjs';
 import { fillSchoolFromDirectory, campusCountries, healCountry } from './vocab.mjs';
 import { shell, esc, send, transport, toPlain, firestore, SITE, CONTACT } from './_mail.mjs';
@@ -257,13 +257,18 @@ async function writeQueue(db, split, reflag = []) {
 async function rejectRepeats(db, rejects) {
   const col = db.collection(REVIEW_COL);
   let n = 0;
-  for (const { rowId, patch } of rejects) {
+  for (const { rowId, patch, original } of rejects) {
     const ref = col.doc(rowId);
     try {
       const wrote = await db.runTransaction(async (tx) => {
         const snap = await tx.get(ref);
         if (!snap.exists) return false;
-        if (((snap.data() || {}).status || '') !== PENDING) return false;
+        const current = snap.data();
+        if (current.status !== PENDING) return false;
+        // A corrected link while this run was in flight deserves a fresh check.
+        if (original && ['adUrl', 'postedAtUrl'].some(field =>
+          (current.edits?.[field] ?? current.row?.[field]) !==
+          (original.edits?.[field] ?? original.row?.[field]))) return false;
         tx.set(ref, patch, { merge: true });
         return true;
       });
@@ -897,11 +902,13 @@ async function main() {
            in OLDEST FIRST — the one that has been waiting longest is the one
            that stays. */
         const freshRowFor = new Map(split.refresh.map((d) => [d.rowId, d.row]));
+        const repeats = publishedQueueRepeats(site, queue.docs, freshRowFor);
+        const alreadyListed = new Set(repeats.map(d => d.doc.rowId));
         const pendingPairs = split.pending
-          .slice()
+          .filter(doc => !alreadyListed.has(doc.rowId))
           .sort((a, b) => String(a.queuedAt || '').localeCompare(String(b.queuedAt || '')))
           /* judged on the row the SHEET NOW GIVES, like the flags below */
-          .map((doc) => ({ doc, row: freshRowFor.get(doc.rowId) || doc.row }));
+          .map((doc) => ({ doc, row: { ...(freshRowFor.get(doc.rowId) || doc.row), ...doc.edits } }));
         const docForRow = new Map(pendingPairs.map((p) => [p.row, p.doc]));
         /* WHAT COUNTS AS "ALREADY LISTED" IS NOT data/jobs.json ALONE (owner,
            2026-08-26). A posting the maintainer has APPROVED is out of the
@@ -929,12 +936,13 @@ async function main() {
           } });
         }
         const droppedIds = new Set();
-        for (const d of swept.drop) {
-          const doc = docForRow.get(d.row);
+        for (const d of [...repeats, ...swept.drop]) {
+          const doc = d.doc || docForRow.get(d.row);
           if (!doc) continue;
           droppedIds.add(doc.rowId);
           rejects.push({
             rowId: doc.rowId,
+            original: doc,
             patch: {
               status: REJECTED,
               reviewedAt: isoStamp(now),

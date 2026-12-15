@@ -169,6 +169,8 @@
       { school: 'Williams School of Commerce, Economics and Politics', unit: '' },
     'School of Business, Economics and Law':
       { school: 'School of Business, Economics and Law', unit: '' },
+    'Faculty of Natural, Mathematical and Engineering Sciences':
+      { school: 'Faculty of Natural, Mathematical and Engineering Sciences', unit: '' },
     'Faculty of Science, Engineering and Medicine':
       { school: 'Faculty of Science, Engineering and Medicine', unit: '' },
     'Ross School of Business Technology and Operations':
