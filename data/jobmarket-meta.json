@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T07:55:29.709Z",
- "count": 848,
+ "generated": "2026-12-15T07:57:03.946Z",
+ "count": 849,
  "newestPosted": "2026-12-11",
  "oldestPosted": "2025-01-03",
  "years": {
   "2026": 425,
-  "2027": 423
+  "2027": 424
  },
  "countries": {
   "United States": 610,
   "China": 31,
-  "United Kingdom": 28,
+  "United Kingdom": 29,
   "Canada": 25,
   "Hong Kong": 13,
   "France": 12,
@@ -51,7 +51,7 @@
   "Uzbekistan": 1
  },
  "levels": {
-  "Assistant Professor": 331,
+  "Assistant Professor": 332,
   "Other Ranks": 172,
   "Non-tenure track (teaching) position": 61,
   "Post-Doc": 21,
