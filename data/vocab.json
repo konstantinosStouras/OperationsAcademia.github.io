@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:12:16.999Z",
+ "generated": "2026-12-15T09:43:45.820Z",
  "universities": [
   {
    "v": "University of Houston",
@@ -191,10 +191,6 @@
   },
   {
    "v": "Virginia Tech",
-   "n": 4
-  },
-  {
-   "v": "Washington University in St. Louis",
    "n": 4
   },
   {
@@ -407,6 +403,10 @@
   },
   {
    "v": "Villanova University",
+   "n": 3
+  },
+  {
+   "v": "Washington University in St. Louis",
    "n": 3
   },
   {
@@ -2772,10 +2772,6 @@
    "n": 4
   },
   {
-   "v": "Olin Business School",
-   "n": 4
-  },
-  {
    "v": "Schulich School of Business",
    "n": 4
   },
@@ -2825,6 +2821,10 @@
   },
   {
    "v": "Max M. Fisher College of Business",
+   "n": 3
+  },
+  {
+   "v": "Olin Business School",
    "n": 3
   },
   {
@@ -4270,10 +4270,6 @@
    "n": 4
   },
   {
-   "v": "Supply Chain, Operations and Technology",
-   "n": 4
-  },
-  {
    "v": "Analytics and Operations",
    "n": 3
   },
@@ -4347,6 +4343,10 @@
   },
   {
    "v": "Supply Chain Management and Analytics",
+   "n": 3
+  },
+  {
+   "v": "Supply Chain, Operations and Technology",
    "n": 3
   },
   {
