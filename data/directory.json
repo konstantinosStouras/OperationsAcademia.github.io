@@ -24074,8 +24074,17 @@
   ],
   "n": 1,
   "lastPosted": "2026-11-18",
-  "mapLocationIds": [],
-  "mapLocationKind": "unresolved"
+  "mapLocationIds": [
+   "ucl-global-business-health-marshgate"
+  ],
+  "mapLocationKind": "exact",
+  "mapInstitutionNames": [
+   "University College London"
+  ],
+  "mapSearchTerms": [
+   "Global Business School for Health"
+  ],
+  "country": "United Kingdom"
  },
  {
   "id": "ucl-school-of-management____om",

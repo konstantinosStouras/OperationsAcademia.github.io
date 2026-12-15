@@ -2535,4 +2535,6 @@ body.v3 #oa-candidates .oa-card-sub, body.v3 .oa-card-preview .oa-card-sub { whi
 body.v3 #oa-candidates .oa-card-sub::first-line, body.v3 .oa-card-preview .oa-card-sub::first-line { color:var(--ink); font-weight:500; }
 
 /* Announcement badges expire together; hidden also wins in flex layouts. */
-html[data-oa-new-expired] .oa-nav-new, .oa-nav-new[hidden] { display: none !important; }
+/* Start without the badge, so a previously expired launch cannot shift
+   the navigation when the deferred account scripts finish loading. */
+html:not([data-oa-new-current]) .oa-nav-new, .oa-nav-new[hidden] { display: none !important; }

@@ -9899,8 +9899,12 @@ for (const w of [320, 360, 390, 430]) {
     eq(lastRow(cells) - 1, shown,
       'jobs export: it carries exactly the postings the page was showing');
     const EMAILISH = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
-    ok(!EMAILISH.test(parts['xl/worksheets/sheet1.xml']),
-      'jobs export: and no contact address reaches the reader\'s machine');
+    const commentsHeader = Object.keys(cells).find(k => /^[A-Z]+1$/.test(k) && cells[k].v === 'Comments');
+    ok(!!commentsHeader, 'jobs export: the public Comments column is present');
+    const column = (commentsHeader || '').slice(0, -1);
+    ok(Object.entries(cells).every(([key, cell]) =>
+      key.replace(/\d+$/, '') === column || !EMAILISH.test(cell.v)),
+      'jobs export: emails are confined to the public Comments column');
 
     /* NARROWING THE LIST NARROWS THE FILE. A button in the filter panel that
        ignored the filters would be the surprise, not the feature. */

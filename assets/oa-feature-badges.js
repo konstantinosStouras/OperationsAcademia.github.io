@@ -8,7 +8,7 @@
   function refresh() {
     if (!root.document) return;
     var expired = Date.now() >= expires;
-    root.document.documentElement.toggleAttribute('data-oa-new-expired', expired);
+    root.document.documentElement.toggleAttribute('data-oa-new-current', !expired);
     var user = root.OAAccounts && root.OAAccounts.user ? root.OAAccounts.user() : null;
     root.document.querySelectorAll('[data-profile-analytics-new]').forEach(function (badge) { badge.hidden = !eligible(user); });
   }
