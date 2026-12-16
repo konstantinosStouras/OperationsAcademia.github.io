@@ -540,6 +540,11 @@
   "department": "AI"
  },
  {
+  "institution": "California State University, San Marcos",
+  "school": "",
+  "department": "Management Information Systems"
+ },
+ {
   "institution": "California State University, Stanislaus",
   "school": "",
   "department": "Computer Information Systems"
@@ -883,6 +888,11 @@
   "institution": "Dakota State University",
   "school": "",
   "department": "Production and OM"
+ },
+ {
+  "institution": "Dallas College",
+  "school": "",
+  "department": "Applied AI in Business"
  },
  {
   "institution": "DePauw University",
@@ -1933,6 +1943,11 @@
   "institution": "Miami University",
   "school": "",
   "department": "Emerging Technology in Business and Design"
+ },
+ {
+  "institution": "Miami University",
+  "school": "",
+  "department": "Information Systems"
  },
  {
   "institution": "Miami University",

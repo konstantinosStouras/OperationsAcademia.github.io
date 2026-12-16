@@ -3416,6 +3416,17 @@
   "facultyUrl": "https://www.csus.edu/college/business-administration/information-systems-business-analytics/meet-us/"
  },
  {
+  "id": "california-state-university-san-marcos____management-information-systems",
+  "institution": "California State University, San Marcos",
+  "department": "Management Information Systems",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "california-state-university-stanislaus____computer-information-systems",
   "institution": "California State University, Stanislaus",
   "department": "Computer Information Systems",
@@ -6058,6 +6069,17 @@
    }
   },
   "facultyUrl": "https://dsu.edu/directory/college-of-business-and-information-systems.html"
+ },
+ {
+  "id": "dallas-college____applied-ai-in-business",
+  "institution": "Dallas College",
+  "department": "Applied AI in Business",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "dartmouth-college__thayer-school-of-engineering",
@@ -13600,6 +13622,17 @@
    }
   },
   "facultyUrl": "https://miamioh.edu/profiles/cca/etbd/"
+ },
+ {
+  "id": "miami-university____information-systems",
+  "institution": "Miami University",
+  "department": "Information Systems",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "miami-university__farmer-school-of-business__department-of-information-systems-and-analytics",
