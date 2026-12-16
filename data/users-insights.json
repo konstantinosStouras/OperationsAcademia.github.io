@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-16T00:13:32.825Z",
- "members": 521,
+ "generated": "2026-12-16T15:17:27.627Z",
+ "members": 523,
  "k": 3,
  "affiliation": {
-  "listed": 441,
+  "listed": 443,
   "other": 50,
   "none": 30
  },
@@ -171,6 +171,11 @@
     "members": 4
    },
    {
+    "name": "University of California, Los Angeles (UCLA)",
+    "country": "United States",
+    "members": 4
+   },
+   {
     "name": "University of Chicago",
     "country": "United States",
     "members": 4
@@ -204,21 +209,16 @@
     "name": "Yale University",
     "country": "United States",
     "members": 4
-   },
-   {
-    "name": "Boston University",
-    "country": "United States",
-    "members": 3
    }
   ],
-  "rest": 224
+  "rest": 225
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 264
+    "members": 265
    },
    {
     "name": "Canada",
@@ -229,11 +229,11 @@
     "members": 25
    },
    {
-    "name": "China",
-    "members": 17
+    "name": "Singapore",
+    "members": 18
    },
    {
-    "name": "Singapore",
+    "name": "China",
     "members": 17
    },
    {
