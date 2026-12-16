@@ -35484,11 +35484,22 @@
   "school": "Otto-Beisheim School of Management",
   "department": "Supply Chain Management",
   "type": "Business School",
+  "country": "Germany",
   "deptUrl": "https://www.whu.edu/en/faculty-research/supply-chain-management-group/",
+  "characteristics": [
+   "Research seminars",
+   "PhD",
+   "MBA",
+   "Undergrad",
+   "Exec Ed"
+  ],
   "sources": [
    "omlist",
+   "postings",
    "seed"
   ],
+  "n": 1,
+  "lastPosted": "2026-12-16",
   "mapLocationIds": [
    "whu-supply-chain-building-5-duesseldorf",
    "whu-supply-chain-group-speaker-building-v"
@@ -35501,7 +35512,6 @@
    "Otto Beisheim School of Management",
    "Supply Chain Management Group"
   ],
-  "country": "Germany",
   "mapDepartmentLinks": {
    "whu-supply-chain-building-5-duesseldorf": {
     "facultyUrl": "https://www.whu.edu/en/faculty-research/supply-chain-management-group/"

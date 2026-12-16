@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T09:43:45.820Z",
+ "generated": "2026-12-16T21:06:03.972Z",
  "universities": [
   {
    "v": "University of Houston",
@@ -891,6 +891,10 @@
   },
   {
    "v": "Western University",
+   "n": 2
+  },
+  {
+   "v": "WHU – Otto Beisheim School of Management",
    "n": 2
   },
   {
@@ -2167,10 +2171,6 @@
   },
   {
    "v": "Wheaton College of Massachusetts",
-   "n": 1
-  },
-  {
-   "v": "WHU Otto Beisheim School of Management",
    "n": 1
   },
   {
@@ -3516,6 +3516,10 @@
    "n": 1
   },
   {
+   "v": "Otto-Beisheim School of Management",
+   "n": 1
+  },
+  {
    "v": "P. C. Rossin College of Engineering and Applied Science",
    "n": 1
   },
@@ -3956,10 +3960,6 @@
    "n": 0
   },
   {
-   "v": "Otto-Beisheim School of Management",
-   "n": 0
-  },
-  {
    "v": "Owen Graduate School of Management",
    "n": 0
   },
@@ -4123,7 +4123,7 @@
  "units": [
   {
    "v": "Supply Chain Management",
-   "n": 66
+   "n": 67
   },
   {
    "v": "OM",
@@ -15470,7 +15470,7 @@
     ]
    }
   },
-  "WHU Otto Beisheim School of Management": {
+  "WHU – Otto Beisheim School of Management": {
    "schools": [
     "Otto-Beisheim School of Management"
    ],
