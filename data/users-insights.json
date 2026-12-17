@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T10:08:55.622Z",
+ "generated": "2026-12-17T16:29:44.683Z",
  "members": 525,
  "k": 3,
  "affiliation": {
-  "listed": 445,
+  "listed": 446,
   "other": 50,
-  "none": 30
+  "none": 29
  },
  "universities": {
   "count": 188,
@@ -211,7 +211,7 @@
     "members": 4
    }
   ],
-  "rest": 226
+  "rest": 227
  },
  "countries": {
   "count": 19,
@@ -259,9 +259,13 @@
    {
     "name": "Australia",
     "members": 3
+   },
+   {
+    "name": "India",
+    "members": 3
    }
   ],
-  "rest": 12,
-  "unknown": 109
+  "rest": 10,
+  "unknown": 108
  }
 }
