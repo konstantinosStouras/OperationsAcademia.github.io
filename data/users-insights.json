@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-16T23:01:21.877Z",
- "members": 524,
+ "generated": "2026-12-17T10:08:55.622Z",
+ "members": 525,
  "k": 3,
  "affiliation": {
-  "listed": 444,
+  "listed": 445,
   "other": 50,
   "none": 30
  },
@@ -13,7 +13,7 @@
    {
     "name": "National University of Singapore",
     "country": "Singapore",
-    "members": 13
+    "members": 14
    },
    {
     "name": "Cornell University",
@@ -230,7 +230,7 @@
    },
    {
     "name": "Singapore",
-    "members": 18
+    "members": 19
    },
    {
     "name": "China",
