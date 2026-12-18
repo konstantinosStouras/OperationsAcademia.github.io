@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-18T10:41:00.994Z",
+ "generated": "2026-12-18T14:09:34.810Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -10,12 +10,6 @@
   {
    "source": "usage",
    "days": 124,
-   "from": "",
-   "to": ""
-  },
-  {
-   "source": "ga4",
-   "days": 1158,
    "from": "",
    "to": ""
   }
@@ -6427,28 +6421,28 @@
    84
   ],
   "2026-12-18": [
-   25,
-   40,
-   40
+   28,
+   57,
+   57
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 6678,
-   "avgSec": 622
+   "views": 6684,
+   "avgSec": 621
   },
   {
    "path": "/",
    "title": "",
-   "views": 4622,
+   "views": 4629,
    "avgSec": 250
   },
   {
    "path": "/candidates.html",
    "title": "",
-   "views": 2035,
+   "views": 2037,
    "avgSec": 480
   },
   {
@@ -6460,8 +6454,8 @@
   {
    "path": "/universities.html",
    "title": "",
-   "views": 619,
-   "avgSec": 475
+   "views": 621,
+   "avgSec": 474
   },
   {
    "path": "/verify-email.html",
@@ -6582,32 +6576,32 @@
   "source": "usage",
   "from": "2026-09-20",
   "to": "2026-12-18",
-  "views": 16733
+  "views": 16750
  },
  "pagesWindows": {
   "30": {
    "days": 30,
    "from": "2026-11-19",
    "to": "2026-12-18",
-   "views": 2707,
+   "views": 2724,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 1001,
-     "avgSec": 619
+     "views": 1007,
+     "avgSec": 615
     },
     {
      "path": "/",
      "title": "",
-     "views": 917,
+     "views": 924,
      "avgSec": 218
     },
     {
      "path": "/candidates.html",
      "title": "",
-     "views": 376,
-     "avgSec": 362
+     "views": 378,
+     "avgSec": 361
     },
     {
      "path": "/recent-faculty.html",
@@ -6618,8 +6612,8 @@
     {
      "path": "/universities.html",
      "title": "",
-     "views": 62,
-     "avgSec": 229
+     "views": 64,
+     "avgSec": 223
     },
     {
      "path": "/profile-analytics.html",
@@ -6736,24 +6730,24 @@
    "days": 90,
    "from": "2026-09-20",
    "to": "2026-12-18",
-   "views": 16733,
+   "views": 16750,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 6678,
-     "avgSec": 622
+     "views": 6684,
+     "avgSec": 621
     },
     {
      "path": "/",
      "title": "",
-     "views": 4622,
+     "views": 4629,
      "avgSec": 250
     },
     {
      "path": "/candidates.html",
      "title": "",
-     "views": 2035,
+     "views": 2037,
      "avgSec": 480
     },
     {
@@ -6765,8 +6759,8 @@
     {
      "path": "/universities.html",
      "title": "",
-     "views": 619,
-     "avgSec": 475
+     "views": 621,
+     "avgSec": 474
     },
     {
      "path": "/verify-email.html",
@@ -6887,45 +6881,39 @@
   },
   "365": {
    "days": 365,
-   "from": "2025-12-19",
+   "from": "2026-08-17",
    "to": "2026-12-18",
-   "views": 36620,
+   "views": 22801,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13950,
-     "avgSec": 407
+     "views": 9173,
+     "avgSec": 619
     },
     {
      "path": "/",
      "title": "",
-     "views": 10490,
-     "avgSec": 190
+     "views": 6788,
+     "avgSec": 294
     },
     {
      "path": "/candidates.html",
      "title": "",
-     "views": 3926,
-     "avgSec": 249
-    },
-    {
-     "path": "/placements.html",
-     "title": "",
-     "views": 1341,
-     "avgSec": 0
-    },
-    {
-     "path": "/universities.html",
-     "title": "",
-     "views": 1080,
-     "avgSec": 351
+     "views": 2037,
+     "avgSec": 480
     },
     {
      "path": "/post-a-job.html",
      "title": "",
      "views": 927,
      "avgSec": 224
+    },
+    {
+     "path": "/universities.html",
+     "title": "",
+     "views": 824,
+     "avgSec": 459
     },
     {
      "path": "/verify-email.html",
@@ -6940,34 +6928,22 @@
      "avgSec": 205
     },
     {
-     "path": "/recent-faculty.html",
-     "title": "",
-     "views": 461,
-     "avgSec": 170
-    },
-    {
      "path": "/post-a-candidate.html",
      "title": "",
-     "views": 418,
-     "avgSec": 355
+     "views": 417,
+     "avgSec": 356
     },
     {
-     "path": "/survey.html",
+     "path": "/recent-faculty.html",
      "title": "",
-     "views": 370,
-     "avgSec": 14
-    },
-    {
-     "path": "/resources-for-candidates.html",
-     "title": "",
-     "views": 329,
-     "avgSec": 0
+     "views": 337,
+     "avgSec": 232
     },
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 321,
-     "avgSec": 176
+     "views": 232,
+     "avgSec": 243
     },
     {
      "path": "/profile-analytics.html",
@@ -6978,14 +6954,8 @@
     {
      "path": "/analytics.html",
      "title": "",
-     "views": 181,
-     "avgSec": 499
-    },
-    {
-     "path": "/logoHeader.html",
-     "title": "",
-     "views": 135,
-     "avgSec": 13
+     "views": 161,
+     "avgSec": 561
     },
     {
      "path": "/my-postings.html",
@@ -7000,64 +6970,28 @@
      "avgSec": 365
     },
     {
-     "path": "/faqs.html",
+     "path": "/survey.html",
      "title": "",
-     "views": 94,
-     "avgSec": 0
-    },
-    {
-     "path": "/jobsFooterWasClicked.html",
-     "title": "",
-     "views": 92,
-     "avgSec": 9
+     "views": 73,
+     "avgSec": 72
     },
     {
      "path": "/whats-new.html",
      "title": "",
-     "views": 66,
-     "avgSec": 507
-    },
-    {
-     "path": "/survey-faqs.html",
-     "title": "",
      "views": 65,
-     "avgSec": 3
-    },
-    {
-     "path": "/placementsFooterWasClicked.html",
-     "title": "",
-     "views": 59,
-     "avgSec": 12
-    },
-    {
-     "path": "/terms-and-conditions.html",
-     "title": "",
-     "views": 55,
-     "avgSec": 85
-    },
-    {
-     "path": "/contact.html",
-     "title": "",
-     "views": 52,
-     "avgSec": 0
+     "avgSec": 515
     },
     {
      "path": "/feedback.html",
      "title": "",
-     "views": 42,
-     "avgSec": 399
+     "views": 41,
+     "avgSec": 409
     },
     {
-     "path": "/candidatesFooterWasClicked.html",
+     "path": "/terms-and-conditions.html",
      "title": "",
-     "views": 39,
-     "avgSec": 11
-    },
-    {
-     "path": "/privacy-policy.html",
-     "title": "",
-     "views": 31,
-     "avgSec": 181
+     "views": 35,
+     "avgSec": 133
     },
     {
      "path": "/messages.html",
@@ -7066,82 +7000,22 @@
      "avgSec": 262
     },
     {
-     "path": "/recent-facultyFooterWasClicked.html",
+     "path": "/survey-faqs.html",
      "title": "",
-     "views": 28,
-     "avgSec": 11
+     "views": 23,
+     "avgSec": 8
     },
     {
-     "path": "/Research Summaries of the 2017-2018 Candidates.html",
+     "path": "/privacy-policy.html",
      "title": "",
-     "views": 27,
-     "avgSec": 6
-    },
-    {
-     "path": "/directors-and-contributors.html",
-     "title": "",
-     "views": 26,
-     "avgSec": 0
-    },
-    {
-     "path": "/Nikhil Garg Job Market Advice.html",
-     "title": "",
-     "views": 24,
-     "avgSec": 12
-    },
-    {
-     "path": "/Survey Slides by Kostas and Serguei.html",
-     "title": "",
-     "views": 24,
-     "avgSec": 13
-    },
-    {
-     "path": "/JMbook.html",
-     "title": "",
-     "views": 22,
-     "avgSec": 10
+     "views": 18,
+     "avgSec": 313
     },
     {
      "path": "/post-a-placement.html",
      "title": "",
-     "views": 20,
-     "avgSec": 63
-    },
-    {
-     "path": "/Tarek Abdallah Recent Faculty.html",
-     "title": "",
      "views": 17,
-     "avgSec": 0
-    },
-    {
-     "path": "/How to create a website.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 11
-    },
-    {
-     "path": "/donateFooterWasClicked.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 27
-    },
-    {
-     "path": "/blogFooterWasClicked.html",
-     "title": "",
-     "views": 10,
-     "avgSec": 10
-    },
-    {
-     "path": "/resources-for-candidatesFooterWasClicked.html",
-     "title": "",
-     "views": 9,
-     "avgSec": 46
-    },
-    {
-     "path": "/Yufeng Cao Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 5
+     "avgSec": 74
     },
     {
      "path": "/informed_consent_statement.html",
@@ -7150,547 +7024,49 @@
      "avgSec": 3
     },
     {
-     "path": "/surveyFooterWasClicked.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 9
-    },
-    {
-     "path": "/Hartline Blog.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 8
-    },
-    {
-     "path": "/Junyu Cao Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 5
-    },
-    {
-     "path": "/Nasser Barjesteh Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 4
-    },
-    {
-     "path": "/analyticsFooterWasClicked.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 6
-    },
-    {
-     "path": "/Ali Aouad Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 4
-    },
-    {
-     "path": "/Arian Aflaki Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 2
-    },
-    {
-     "path": "/CS (Theory) jobs Resources.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 13
-    },
-    {
-     "path": "/Hamsa Bastani Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 5
-    },
-    {
-     "path": "/Jiaru Bai Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 2
-    },
-    {
-     "path": "/Lennart Baardman Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 29
-    },
-    {
-     "path": "/Priyank Arora Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 3
-    },
-    {
-     "path": "/cuhkFooterWasClicked.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 13
-    },
-    {
-     "path": "/Lina Song Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 5
-    },
-    {
-     "path": "/Zhe Liu Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 1
-    },
-    {
-     "path": "/A Guide and Advice for Economists on the US Market.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 6
-    },
-    {
-     "path": "/Athey paper - careers in Tech.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 19
-    },
-    {
-     "path": "/CvilleFooterWasClicked.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 5
-    },
-    {
-     "path": "/Fernanda Bravo Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 2
-    },
-    {
-     "path": "/Hyunwoo Park Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 6
-    },
-    {
-     "path": "/Katherine Ashley Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 3
-    },
-    {
-     "path": "/Maxime Cohen Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 0
-    },
-    {
-     "path": "/Yifan Feng Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 1
-    },
-    {
-     "path": "/contactFooterWasClicked.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 11
-    },
-    {
-     "path": "/logoFooterClicked.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 6
-    },
-    {
-     "path": "/Boxiao (Beryl) Chen Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 13
-    },
-    {
-     "path": "/Clara Carrera Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 11
-    },
-    {
-     "path": "/Econ Q&A Forum.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 18
-    },
-    {
-     "path": "/Econ/CS post Blog.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 10
-    },
-    {
-     "path": "/Philipp B. Cornelius Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 13
-    },
-    {
-     "path": "/Rui Gao Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 3
-    },
-    {
-     "path": "/Simin Li Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 19
-    },
-    {
-     "path": "/Sina  Ansari Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/Spyros Zoumpoulis Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 9
-    },
-    {
-     "path": "/Xiaojia Guo Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 37
-    },
-    {
-     "path": "/Xiaoyang Long Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/Zhihao (Terry) Zhang Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 59
-    },
-    {
-     "path": "/Alfonso J. Pedraza-Martinez Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 8
-    },
-    {
-     "path": "/Anna Saez de Tejada Cuenca Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 9
-    },
-    {
-     "path": "/Hummy Song Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 2
-    },
-    {
-     "path": "/Junghee Lee Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 2
-    },
-    {
-     "path": "/Kejia (Carrie) Hu Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 49
-    },
-    {
-     "path": "/Ken Moon Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 14
-    },
-    {
-     "path": "/Qi (George) Chen Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 8
-    },
-    {
-     "path": "/Rowena Gan Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 6
-    },
-    {
-     "path": "/Ruomeng Cui Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 25
-    },
-    {
-     "path": "/Tinglong Dai Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 6
-    },
-    {
-     "path": "/Yao Cui Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 3
-    },
-    {
-     "path": "/Yueran  Zhuo Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 10
-    },
-    {
-     "path": "/Zhi Chen Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 7
-    },
-    {
-     "path": "/athensFooterWasClicked.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 5
-    },
-    {
-     "path": "/faqsFooterWasClicked.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 15
-    },
-    {
-     "path": "/msomSocietyFooterWasClicked.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 5
-    },
-    {
-     "path": "/Andre Calmon Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 3
-    },
-    {
-     "path": "/Athey HBR article.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 6
-    },
-    {
-     "path": "/Jiding Zhang Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 73
-    },
-    {
-     "path": "/Jue Wang Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 3
-    },
-    {
-     "path": "/Lusheng Shao Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 8
-    },
-    {
-     "path": "/M. Serkan Akturk Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Marcus Bellamy Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 6
-    },
-    {
-     "path": "/Matthew Walsman Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 67
-    },
-    {
-     "path": "/Moontae Lee Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 13
-    },
-    {
-     "path": "/Peng Shi Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 8
-    },
-    {
-     "path": "/Rongqing (Brian) Han Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 10
-    },
-    {
-     "path": "/Sandun Perera Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Sasa Zorc Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 4
-    },
-    {
-     "path": "/Sheng Liu Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 8
-    },
-    {
-     "path": "/SingyFooterWasClicked.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 4
-    },
-    {
-     "path": "/Tian Chan Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 12
-    },
-    {
-     "path": "/Wei Chen Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 12
-    },
-    {
-     "path": "/Weiming Zhu Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 2
-    },
-    {
-     "path": "/Yixin (Iris) Wang Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 13
-    },
-    {
-     "path": "/Yixuan Liu Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 10
-    },
-    {
      "path": "/school-only-preview.html",
      "title": "",
      "views": 1,
      "avgSec": 420
-    },
-    {
-     "path": "/universitiesFooterLeftClicked.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 13
-    },
-    {
-     "path": "/universitiesFooterWasClicked.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 1
     }
    ],
-   "source": "usage+ga4"
+   "source": "usage"
   },
   "all": {
    "days": 0,
-   "from": "2023-06-16",
+   "from": "2026-08-17",
    "to": "2026-12-18",
-   "views": 146618,
+   "views": 22801,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 51010,
-     "avgSec": 111
+     "views": 9173,
+     "avgSec": 619
     },
     {
      "path": "/",
      "title": "",
-     "views": 39034,
-     "avgSec": 51
+     "views": 6788,
+     "avgSec": 294
     },
     {
      "path": "/candidates.html",
      "title": "",
-     "views": 22212,
-     "avgSec": 44
-    },
-    {
-     "path": "/placements.html",
-     "title": "",
-     "views": 9562,
-     "avgSec": 0
-    },
-    {
-     "path": "/resources-for-candidates.html",
-     "title": "",
-     "views": 3580,
-     "avgSec": 0
-    },
-    {
-     "path": "/universities.html",
-     "title": "",
-     "views": 3135,
-     "avgSec": 121
-    },
-    {
-     "path": "/survey.html",
-     "title": "",
-     "views": 2714,
-     "avgSec": 2
-    },
-    {
-     "path": "/recent-faculty.html",
-     "title": "",
-     "views": 1603,
-     "avgSec": 49
-    },
-    {
-     "path": "/logoHeader.html",
-     "title": "",
-     "views": 1297,
-     "avgSec": 10
-    },
-    {
-     "path": "/previous-markets.html",
-     "title": "",
-     "views": 1208,
-     "avgSec": 47
-    },
-    {
-     "path": "/jobsFooterWasClicked.html",
-     "title": "",
-     "views": 973,
-     "avgSec": 10
-    },
-    {
-     "path": "/faqs.html",
-     "title": "",
-     "views": 947,
-     "avgSec": 0
+     "views": 2037,
+     "avgSec": 480
     },
     {
      "path": "/post-a-job.html",
      "title": "",
      "views": 927,
      "avgSec": 224
+    },
+    {
+     "path": "/universities.html",
+     "title": "",
+     "views": 824,
+     "avgSec": 459
     },
     {
      "path": "/verify-email.html",
@@ -7705,52 +7081,22 @@
      "avgSec": 205
     },
     {
-     "path": "/candidatesFooterWasClicked.html",
-     "title": "",
-     "views": 442,
-     "avgSec": 11
-    },
-    {
      "path": "/post-a-candidate.html",
      "title": "",
-     "views": 418,
-     "avgSec": 355
+     "views": 417,
+     "avgSec": 356
     },
     {
-     "path": "/placementsFooterWasClicked.html",
+     "path": "/recent-faculty.html",
      "title": "",
-     "views": 413,
-     "avgSec": 11
+     "views": 337,
+     "avgSec": 232
     },
     {
-     "path": "/analytics.html",
+     "path": "/previous-markets.html",
      "title": "",
-     "views": 388,
-     "avgSec": 233
-    },
-    {
-     "path": "/survey-faqs.html",
-     "title": "",
-     "views": 367,
-     "avgSec": 1
-    },
-    {
-     "path": "/contact.html",
-     "title": "",
-     "views": 358,
-     "avgSec": 0
-    },
-    {
-     "path": "/recent-facultyFooterWasClicked.html",
-     "title": "",
-     "views": 254,
-     "avgSec": 11
-    },
-    {
-     "path": "/Research Summaries of the 2017-2018 Candidates.html",
-     "title": "",
-     "views": 243,
-     "avgSec": 7
+     "views": 232,
+     "avgSec": 243
     },
     {
      "path": "/profile-analytics.html",
@@ -7759,64 +7105,10 @@
      "avgSec": 364
     },
     {
-     "path": "/Yeonjoo Lee Placement.html",
+     "path": "/analytics.html",
      "title": "",
-     "views": 218,
-     "avgSec": 2
-    },
-    {
-     "path": "/Helen Wang Placement.html",
-     "title": "",
-     "views": 200,
-     "avgSec": 3
-    },
-    {
-     "path": "/Clare Snyder Placement.html",
-     "title": "",
-     "views": 147,
-     "avgSec": 3
-    },
-    {
-     "path": "/Survey Slides by Kostas and Serguei.html",
-     "title": "",
-     "views": 143,
-     "avgSec": 17
-    },
-    {
-     "path": "/directors-and-contributors.html",
-     "title": "",
-     "views": 141,
-     "avgSec": 0
-    },
-    {
-     "path": "/Research%20Summaries%20of%20the%202017-2018%20Candidates.html",
-     "title": "",
-     "views": 136,
-     "avgSec": 6
-    },
-    {
-     "path": "/Vinit Tipnis Placement.html",
-     "title": "",
-     "views": 135,
-     "avgSec": 4
-    },
-    {
-     "path": "/Marios Papachristou Placement.html",
-     "title": "",
-     "views": 129,
-     "avgSec": 3
-    },
-    {
-     "path": "/Nikhil Garg Job Market Advice.html",
-     "title": "",
-     "views": 129,
-     "avgSec": 11
-    },
-    {
-     "path": "/Parshan Pakiman Placement.html",
-     "title": "",
-     "views": 110,
-     "avgSec": 3
+     "views": 161,
+     "avgSec": 561
     },
     {
      "path": "/my-postings.html",
@@ -7825,136 +7117,34 @@
      "avgSec": 305
     },
     {
-     "path": "/terms-and-conditions.html",
-     "title": "",
-     "views": 109,
-     "avgSec": 43
-    },
-    {
-     "path": "/Harriet Jeon Placement.html",
-     "title": "",
-     "views": 108,
-     "avgSec": 2
-    },
-    {
-     "path": "/privacy-policy.html",
-     "title": "",
-     "views": 106,
-     "avgSec": 53
-    },
-    {
      "path": "/alerts.html",
      "title": "",
      "views": 103,
      "avgSec": 365
     },
     {
-     "path": "/resources-for-candidatesFooterWasClicked.html",
+     "path": "/survey.html",
      "title": "",
-     "views": 90,
-     "avgSec": 16
-    },
-    {
-     "path": "/Nikhil%20Garg%20Job%20Market%20Advice.html",
-     "title": "",
-     "views": 80,
-     "avgSec": 10
-    },
-    {
-     "path": "/universitiesFooterWasClicked.html",
-     "title": "",
-     "views": 80,
-     "avgSec": 12
-    },
-    {
-     "path": "/JMbook.html",
-     "title": "",
-     "views": 79,
-     "avgSec": 11
-    },
-    {
-     "path": "/blogFooterWasClicked.html",
-     "title": "",
-     "views": 69,
-     "avgSec": 17
+     "views": 73,
+     "avgSec": 72
     },
     {
      "path": "/whats-new.html",
      "title": "",
-     "views": 66,
-     "avgSec": 507
-    },
-    {
-     "path": "/Angela Kohlenberg Placement.html",
-     "title": "",
-     "views": 60,
-     "avgSec": 3
-    },
-    {
-     "path": "/How to create a website.html",
-     "title": "",
-     "views": 60,
-     "avgSec": 11
-    },
-    {
-     "path": "/Survey%20Slides%20by%20Kostas%20and%20Serguei.html",
-     "title": "",
-     "views": 51,
-     "avgSec": 13
-    },
-    {
-     "path": "/contactFooterWasClicked.html",
-     "title": "",
-     "views": 48,
-     "avgSec": 12
-    },
-    {
-     "path": "/Tarek Abdallah Recent Faculty.html",
-     "title": "",
-     "views": 47,
-     "avgSec": 1
-    },
-    {
-     "path": "/surveyFooterWasClicked.html",
-     "title": "",
-     "views": 47,
-     "avgSec": 10
-    },
-    {
-     "path": "/How%20to%20create%20a%20website.html",
-     "title": "",
-     "views": 45,
-     "avgSec": 9
+     "views": 65,
+     "avgSec": 515
     },
     {
      "path": "/feedback.html",
      "title": "",
-     "views": 42,
-     "avgSec": 399
+     "views": 41,
+     "avgSec": 409
     },
     {
-     "path": "/MKT%20Academia%20tips%20for%20Candidates.html",
+     "path": "/terms-and-conditions.html",
      "title": "",
-     "views": 39,
-     "avgSec": 11
-    },
-    {
-     "path": "/Hartline Blog.html",
-     "title": "",
-     "views": 32,
-     "avgSec": 10
-    },
-    {
-     "path": "/analyticsFooterWasClicked.html",
-     "title": "",
-     "views": 32,
-     "avgSec": 21
-    },
-    {
-     "path": "/donateFooterWasClicked.html",
-     "title": "",
-     "views": 32,
-     "avgSec": 20
+     "views": 35,
+     "avgSec": 133
     },
     {
      "path": "/messages.html",
@@ -7963,262 +7153,22 @@
      "avgSec": 262
     },
     {
-     "path": "/faqsFooterWasClicked.html",
+     "path": "/survey-faqs.html",
      "title": "",
-     "views": 27,
-     "avgSec": 10
+     "views": 23,
+     "avgSec": 8
     },
     {
-     "path": "/Jiaru Bai Recent Faculty.html",
+     "path": "/privacy-policy.html",
      "title": "",
-     "views": 26,
-     "avgSec": 3
-    },
-    {
-     "path": "/CS (Theory) jobs Resources.html",
-     "title": "",
-     "views": 24,
-     "avgSec": 10
-    },
-    {
-     "path": "/Hartline%20Blog.html",
-     "title": "",
-     "views": 22,
-     "avgSec": 9
-    },
-    {
-     "path": "/A%20Guide%20and%20Advice%20for%20Economists%20on%20the%20US%20Market.html",
-     "title": "",
-     "views": 21,
-     "avgSec": 11
+     "views": 18,
+     "avgSec": 313
     },
     {
      "path": "/post-a-placement.html",
      "title": "",
-     "views": 20,
-     "avgSec": 63
-    },
-    {
-     "path": "/CS%20(Theory)%20jobs%20Resources.html",
-     "title": "",
-     "views": 18,
-     "avgSec": 9
-    },
-    {
-     "path": "/Priyank Arora Recent Faculty.html",
-     "title": "",
-     "views": 18,
-     "avgSec": 3
-    },
-    {
-     "path": "/Ali Aouad Recent Faculty.html",
-     "title": "",
      "views": 17,
-     "avgSec": 2
-    },
-    {
-     "path": "/Arian Aflaki Recent Faculty.html",
-     "title": "",
-     "views": 17,
-     "avgSec": 1
-    },
-    {
-     "path": "/Nasser Barjesteh Recent Faculty.html",
-     "title": "",
-     "views": 16,
-     "avgSec": 6
-    },
-    {
-     "path": "/logoFooterClicked.html",
-     "title": "",
-     "views": 16,
-     "avgSec": 16
-    },
-    {
-     "path": "/Yufeng Cao Recent Faculty.html",
-     "title": "",
-     "views": 15,
-     "avgSec": 5
-    },
-    {
-     "path": "/Qi (George) Chen Recent Faculty.html",
-     "title": "",
-     "views": 14,
-     "avgSec": 7
-    },
-    {
-     "path": "/cuhkFooterWasClicked.html",
-     "title": "",
-     "views": 14,
-     "avgSec": 10
-    },
-    {
-     "path": "/Econ/CS%20post%20Blog.html",
-     "title": "",
-     "views": 13,
-     "avgSec": 6
-    },
-    {
-     "path": "/A Guide and Advice for Economists on the US Market.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 18
-    },
-    {
-     "path": "/Athey paper - careers in Tech.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 19
-    },
-    {
-     "path": "/Lennart Baardman Recent Faculty.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 18
-    },
-    {
-     "path": "/MKT Academia tips for Candidates.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 34
-    },
-    {
-     "path": "/universitiesFooterLeftClicked.html",
-     "title": "",
-     "views": 12,
-     "avgSec": 6
-    },
-    {
-     "path": "/CvilleFooterWasClicked.html",
-     "title": "",
-     "views": 11,
-     "avgSec": 8
-    },
-    {
-     "path": "/Econ/CS post Blog.html",
-     "title": "",
-     "views": 11,
-     "avgSec": 19
-    },
-    {
-     "path": "/Ekaterina (Kate) Astashkina Recent Faculty.html",
-     "title": "",
-     "views": 11,
-     "avgSec": 9
-    },
-    {
-     "path": "/Fernanda Bravo Recent Faculty.html",
-     "title": "",
-     "views": 11,
-     "avgSec": 7
-    },
-    {
-     "path": "/Tian Chan Recent Faculty.html",
-     "title": "",
-     "views": 11,
-     "avgSec": 4
-    },
-    {
-     "path": "/athensFooterWasClicked.html",
-     "title": "",
-     "views": 11,
-     "avgSec": 10
-    },
-    {
-     "path": "/Econ%20Job%20Market%20Resources.html",
-     "title": "",
-     "views": 10,
-     "avgSec": 11
-    },
-    {
-     "path": "/Junyu Cao Recent Faculty.html",
-     "title": "",
-     "views": 10,
-     "avgSec": 11
-    },
-    {
-     "path": "/Lina Song Recent Faculty.html",
-     "title": "",
-     "views": 10,
-     "avgSec": 5
-    },
-    {
-     "path": "/Xiaojia Guo Recent Faculty.html",
-     "title": "",
-     "views": 10,
-     "avgSec": 33
-    },
-    {
-     "path": "/Andre Calmon Recent Faculty.html",
-     "title": "",
-     "views": 9,
-     "avgSec": 11
-    },
-    {
-     "path": "/Emmanouil  Avgerinos Recent Faculty.html",
-     "title": "",
-     "views": 9,
-     "avgSec": 4
-    },
-    {
-     "path": "/Zhe Liu Recent Faculty.html",
-     "title": "",
-     "views": 9,
-     "avgSec": 3
-    },
-    {
-     "path": "/Athey%20paper%20-%20careers%20in%20Tech.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 31
-    },
-    {
-     "path": "/Econ Q&A Forum.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 13
-    },
-    {
-     "path": "/Feyza G. Sahinyazan Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 3
-    },
-    {
-     "path": "/Hamsa Bastani Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 4
-    },
-    {
-     "path": "/Katherine Ashley Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 2
-    },
-    {
-     "path": "/Philipp B. Cornelius Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 11
-    },
-    {
-     "path": "/Simin Li Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 11
-    },
-    {
-     "path": "/Spyros Zoumpoulis Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 21
-    },
-    {
-     "path": "/Zhihao (Terry) Zhang Recent Faculty.html",
-     "title": "",
-     "views": 8,
-     "avgSec": 27
+     "avgSec": 74
     },
     {
      "path": "/informed_consent_statement.html",
@@ -8227,1099 +7177,13 @@
      "avgSec": 3
     },
     {
-     "path": "/Boxiao (Beryl) Chen Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 6
-    },
-    {
-     "path": "/Hyunwoo Park Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 6
-    },
-    {
-     "path": "/Maxime Cohen Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 1
-    },
-    {
-     "path": "/Michael Klein Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 4
-    },
-    {
-     "path": "/Mohammadreza (M. Reza) Skandari Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 1
-    },
-    {
-     "path": "/Shadi Goodarzi Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 12
-    },
-    {
-     "path": "/Yao Cui Recent Faculty.html",
-     "title": "",
-     "views": 7,
-     "avgSec": 19
-    },
-    {
-     "path": "/Andres Jola-Sanchez Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 5
-    },
-    {
-     "path": "/Jacob Chestnut Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 1
-    },
-    {
-     "path": "/Juan Serpa Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 1
-    },
-    {
-     "path": "/Kejia (Carrie) Hu Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 19
-    },
-    {
-     "path": "/Marcus Bellamy Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 4
-    },
-    {
-     "path": "/Oguz Cetin Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 4
-    },
-    {
-     "path": "/Sina  Ansari Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 4
-    },
-    {
-     "path": "/Yiangos Papanastasiou Recent Faculty.html",
-     "title": "",
-     "views": 6,
-     "avgSec": 1
-    },
-    {
-     "path": "/Amrita Kundu Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 2
-    },
-    {
-     "path": "/Athey HBR article.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 7
-    },
-    {
-     "path": "/Dipayan Banerjee Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 5
-    },
-    {
-     "path": "/Evgeny Kagan Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 0
-    },
-    {
-     "path": "/FontyFooterWasClicked.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 3
-    },
-    {
-     "path": "/Sheng Liu Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 6
-    },
-    {
-     "path": "/Wei Chen Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 15
-    },
-    {
-     "path": "/Xiaoyang Long Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 0
-    },
-    {
-     "path": "/Yanzhe (Murray) Lei Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 4
-    },
-    {
-     "path": "/Yueran  Zhuo Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 4
-    },
-    {
-     "path": "/Zhi Chen Recent Faculty.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 3
-    },
-    {
-     "path": "/privacy-policyFooterWasClicked.html",
-     "title": "",
-     "views": 5,
-     "avgSec": 11
-    },
-    {
-     "path": "/A. Serdar Simsek Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 5
-    },
-    {
-     "path": "/Christian Blanco Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 9
-    },
-    {
-     "path": "/Christopher Chen Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 8
-    },
-    {
-     "path": "/Daniel Freund Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 16
-    },
-    {
-     "path": "/Hummy Song Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 6
-    },
-    {
-     "path": "/Jonas Oddur Jonasson Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 10
-    },
-    {
-     "path": "/Lakshminarayana Nittala Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 0
-    },
-    {
-     "path": "/Masoud Kamalahmadi Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 6
-    },
-    {
-     "path": "/Moontae Lee Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 6
-    },
-    {
-     "path": "/OperationsAcademia.github.io/contact.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 0
-    },
-    {
-     "path": "/Rad Niazadeh Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 5
-    },
-    {
-     "path": "/Rakesh Mallipeddi Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 3
-    },
-    {
-     "path": "/Rowena Gan Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 8
-    },
-    {
-     "path": "/Rui Gao Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 3
-    },
-    {
-     "path": "/Safak Yucel Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 7
-    },
-    {
-     "path": "/SingyFooterWasClicked.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 11
-    },
-    {
-     "path": "/Weiming Zhu Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 4
-    },
-    {
-     "path": "/Yifan Feng Recent Faculty.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 1
-    },
-    {
-     "path": "/feedbackFooterWasClicked.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 7
-    },
-    {
-     "path": "/msomSocietyFooterWasClicked.html",
-     "title": "",
-     "views": 4,
-     "avgSec": 9
-    },
-    {
-     "path": "/Abhishek Roy Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 5
-    },
-    {
-     "path": "/Adam Elmachtoub Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 15
-    },
-    {
-     "path": "/Andrew E. Frazelle Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 12
-    },
-    {
-     "path": "/Athey%20HBR%20article.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 4
-    },
-    {
-     "path": "/Clara Carrera Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 11
-    },
-    {
-     "path": "/Dongyuan Zhan Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 5
-    },
-    {
-     "path": "/Hale Erkan Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 13
-    },
-    {
-     "path": "/Hayri (Alper) Arslan Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 2
-    },
-    {
-     "path": "/Long Zhao Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 5
-    },
-    {
-     "path": "/M. Serkan Akturk Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/Matthew Walsman Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 29
-    },
-    {
-     "path": "/Negin Golrezaei Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 3
-    },
-    {
-     "path": "/New%20York%20University%20Shanghai%202024.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 6
-    },
-    {
-     "path": "/Nil Karacaoglu Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 28
-    },
-    {
-     "path": "/OperationsAcademia.github.io/",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/analytics.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/analytics.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/candidates.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/contact.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/directors-and-contributors.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/faqs.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/informed_consent_statement.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/jobs.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/placements.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/previous-markets.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/privacy-policy.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/recent-faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/resources-for-candidates.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/survey-faqs.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/terms-and-conditions.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/universities.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/candidates.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/faqs.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/informed_consent_statement.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/jobs%20-%20Copy.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/jobs.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/placements.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/previous-markets.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/privacy-policy.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/recent-faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/resources-for-candidates.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/survey-faqs.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/survey.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/terms-and-conditions.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/universities.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/Ovunc Yilmaz Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 1
-    },
-    {
-     "path": "/Ozlem Yildiz Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 1
-    },
-    {
-     "path": "/Panos Markou Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 23
-    },
-    {
-     "path": "/Rongqing (Brian) Han Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 8
-    },
-    {
-     "path": "/Ruomeng Cui Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 20
-    },
-    {
-     "path": "/Sanjith Gopalakrishnan Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 42
-    },
-    {
-     "path": "/Sasa Zorc Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 3
-    },
-    {
-     "path": "/Shima Nassiri Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 9
-    },
-    {
-     "path": "/Thiago Serra Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 0
-    },
-    {
-     "path": "/University%20of%20Oklahoma%202024.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 6
-    },
-    {
-     "path": "/Yeqing Zhou Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 3
-    },
-    {
-     "path": "/Yixin (Iris) Wang Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 4
-    },
-    {
-     "path": "/Yixuan Liu Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 6
-    },
-    {
-     "path": "/Zhaohui (Zoey) Jiang Recent Faculty.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 6
-    },
-    {
-     "path": "/terms-and-conditionsFooterWasClicked.html",
-     "title": "",
-     "views": 3,
-     "avgSec": 48
-    },
-    {
-     "path": "/Ahmet Colak Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 25
-    },
-    {
-     "path": "/Alfonso J. Pedraza-Martinez Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 8
-    },
-    {
-     "path": "/Angela Zhou Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 3
-    },
-    {
-     "path": "/Anna Saez de Tejada Cuenca Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 9
-    },
-    {
-     "path": "/Ashish Kabra Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 10
-    },
-    {
-     "path": "/Changseung (Chang) Yoo Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 1
-    },
-    {
-     "path": "/Daniela Saban Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 27
-    },
-    {
-     "path": "/David F. Drake Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 0
-    },
-    {
-     "path": "/Econ Job Market Resources.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 11
-    },
-    {
-     "path": "/Econ%20Q&A%20Forum.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 4
-    },
-    {
-     "path": "/Fei Gao Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 12
-    },
-    {
-     "path": "/Harish Guda Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 7
-    },
-    {
-     "path": "/Jue Wang Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 16
-    },
-    {
-     "path": "/Junghee Lee Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 2
-    },
-    {
-     "path": "/Ken Moon Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 14
-    },
-    {
-     "path": "/Kris Johnson Ferreira Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 13
-    },
-    {
-     "path": "/OperationsAcademia.github.io/back%20up/2024/survey.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 0
-    },
-    {
-     "path": "/OperationsAcademia.github.io/directors-and-contributors.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 0
-    },
-    {
-     "path": "/Park Sinchaisri Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 22
-    },
-    {
-     "path": "/Parshuram Hotkar Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 0
-    },
-    {
-     "path": "/Peng Shi Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 9
-    },
-    {
-     "path": "/Qinshen Tang Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 9
-    },
-    {
-     "path": "/Rachel Cummings Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 1
-    },
-    {
-     "path": "/Sajad Modaresi Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 7
-    },
-    {
-     "path": "/Sandun Perera Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 7
-    },
-    {
-     "path": "/Siddharth Prakash Singh Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 4
-    },
-    {
-     "path": "/Soudipta (Dip) Chakraborty Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 15
-    },
-    {
-     "path": "/Swati Gupta Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 25
-    },
-    {
-     "path": "/Teng Huang Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 0
-    },
-    {
-     "path": "/Tilburg%20University%202024.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 3
-    },
-    {
-     "path": "/Tinglong Dai Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 6
-    },
-    {
-     "path": "/University%20of%20Mannheim%202024.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 6
-    },
-    {
-     "path": "/Wenchang Zhang Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 21
-    },
-    {
-     "path": "/Youngsoo Kim Recent Faculty.html",
-     "title": "",
-     "views": 2,
-     "avgSec": 8
-    },
-    {
-     "path": "/Aleksandr Kazachkov Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 17
-    },
-    {
-     "path": "/Dawson Kaaua  Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/DublinFooterWasClicked.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 6
-    },
-    {
-     "path": "/Eric Webb Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Ersin Korpeoglu Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 4
-    },
-    {
-     "path": "/Florin Ciocan Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Isil Koyuncu Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 5
-    },
-    {
-     "path": "/Jiding Zhang Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 73
-    },
-    {
-     "path": "/Kashish Arora Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Konstantinos Stouras Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 4
-    },
-    {
-     "path": "/Kraig Delana Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 27
-    },
-    {
-     "path": "/Levi DeValve Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 9
-    },
-    {
-     "path": "/Lusheng Shao Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 8
-    },
-    {
-     "path": "/Luyi Yang Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 13
-    },
-    {
-     "path": "/Marat Salikhov Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 7
-    },
-    {
-     "path": "/Maria Ibanez Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 4
-    },
-    {
-     "path": "/Mohamad Soltani Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/National%20University%20of%20Singapore%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 22
-    },
-    {
-     "path": "/Nitish Jain Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Olga Bountali Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Ozge Yapar Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 13
-    },
-    {
-     "path": "/Remi Charpin Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 5
-    },
-    {
-     "path": "/Rice%20University%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Ruslan Momot Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Sam Kirshner Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Sara Rezaee Vessal Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 17
-    },
-    {
-     "path": "/Scott Rodilitz Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 3
-    },
-    {
-     "path": "/Sreyaa Guha Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 51
-    },
-    {
-     "path": "/The%20Nanyang%20Business%20School%20(NBS),%20Nanyang%20Technological%20University,%20Singapore.%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 16
-    },
-    {
-     "path": "/University%20College%20London%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 10
-    },
-    {
-     "path": "/University%20of%20Notre%20Dame%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 25
-    },
-    {
-     "path": "/University%20of%20San%20Diego%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 6
-    },
-    {
-     "path": "/University%20of%20Toronto%202024.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 21
-    },
-    {
-     "path": "/Utku Serhatli Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 14
-    },
-    {
-     "path": "/Velibor Misic Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 2
-    },
-    {
-     "path": "/Vijay Kamble Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Ville Satopää Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
-     "path": "/Yue Zhang Recent Faculty.html",
-     "title": "",
-     "views": 1,
-     "avgSec": 14
-    },
-    {
-     "path": "/proxy_u/en-ru.ru.d3e9962c-66312add-06233735-74722d776562/www.operationsacademia.org/",
-     "title": "",
-     "views": 1,
-     "avgSec": 0
-    },
-    {
      "path": "/school-only-preview.html",
      "title": "",
      "views": 1,
      "avgSec": 420
     }
    ],
-   "source": "usage+ga4"
+   "source": "usage"
   }
  },
  "breakdowns": {
@@ -9329,7 +7193,7 @@
    "to": "2026-12-18",
    "metric": "visits",
    "zone": "UTC",
-   "total": 16733,
+   "total": 16750,
    "items": [
     {
      "name": "00",
@@ -9377,11 +7241,11 @@
     },
     {
      "name": "11",
-     "value": 425
+     "value": 438
     },
     {
      "name": "12",
-     "value": 546
+     "value": 550
     },
     {
      "name": "13",
@@ -9942,7 +7806,7 @@
   "source": "usage",
   "from": "2026-09-20",
   "to": "2026-12-18",
-  "sessions": 16733,
+  "sessions": 16750,
   "avgSessionSec": 430,
   "viewsPerSession": 1
  },
@@ -10371,8 +8235,8 @@
     "days": 30,
     "from": "2026-11-19",
     "to": "2026-12-18",
-    "seen": 1932,
-    "resolved": 567,
+    "seen": 1936,
+    "resolved": 568,
     "academic": 44,
     "placed": 298,
     "all": [
@@ -10562,8 +8426,8 @@
     "days": 90,
     "from": "2026-09-20",
     "to": "2026-12-18",
-    "seen": 9567,
-    "resolved": 2919,
+    "seen": 9571,
+    "resolved": 2920,
     "academic": 193,
     "placed": 1518,
     "all": [
@@ -10917,8 +8781,8 @@
     "days": 365,
     "from": "2026-08-30",
     "to": "2026-12-18",
-    "seen": 11656,
-    "resolved": 3524,
+    "seen": 11660,
+    "resolved": 3525,
     "academic": 212,
     "placed": 1628,
     "all": [
@@ -11288,8 +9152,8 @@
     "days": 0,
     "from": "2026-08-30",
     "to": "2026-12-18",
-    "seen": 11656,
-    "resolved": 3524,
+    "seen": 11660,
+    "resolved": 3525,
     "academic": 212,
     "placed": 1628,
     "all": [
@@ -11657,123 +9521,123 @@
    }
   },
   "recentDays": 7,
-  "seen": 11656,
-  "resolved": 3524,
+  "seen": 11660,
+  "resolved": 3525,
   "academic": 212,
   "placed": 1628
  },
  "totals": {
-  "visitors": 50623,
-  "sessions": 73412,
-  "pageviews": 146676,
+  "visitors": 50626,
+  "sessions": 73429,
+  "pageviews": 146693,
   "days": 1282,
   "universities": 90
  },
  "breakdownWindows": {
   "30": {
    "hours": {
-    "source": "ga4",
+    "source": "usage",
     "from": "2026-11-19",
     "to": "2026-12-18",
     "metric": "visits",
-    "zone": "property",
-    "total": 1589,
+    "zone": "UTC",
+    "total": 2724,
     "items": [
      {
       "name": "00",
-      "value": 66
+      "value": 77
      },
      {
       "name": "01",
-      "value": 76
+      "value": 121
      },
      {
       "name": "02",
-      "value": 48
+      "value": 161
      },
      {
       "name": "03",
-      "value": 83
+      "value": 142
      },
      {
       "name": "04",
-      "value": 76
+      "value": 146
      },
      {
       "name": "05",
-      "value": 86
+      "value": 107
      },
      {
       "name": "06",
-      "value": 71
+      "value": 83
      },
      {
       "name": "07",
-      "value": 62
+      "value": 112
      },
      {
       "name": "08",
-      "value": 42
+      "value": 111
      },
      {
       "name": "09",
-      "value": 63
+      "value": 102
      },
      {
       "name": "10",
-      "value": 52
+      "value": 92
      },
      {
       "name": "11",
-      "value": 54
-     },
-     {
-      "name": "12",
-      "value": 59
-     },
-     {
-      "name": "13",
-      "value": 44
-     },
-     {
-      "name": "14",
-      "value": 60
-     },
-     {
-      "name": "15",
-      "value": 53
-     },
-     {
-      "name": "16",
-      "value": 58
-     },
-     {
-      "name": "17",
-      "value": 69
-     },
-     {
-      "name": "18",
-      "value": 59
-     },
-     {
-      "name": "19",
-      "value": 79
-     },
-     {
-      "name": "20",
-      "value": 96
-     },
-     {
-      "name": "21",
       "value": 76
      },
      {
+      "name": "12",
+      "value": 86
+     },
+     {
+      "name": "13",
+      "value": 53
+     },
+     {
+      "name": "14",
+      "value": 66
+     },
+     {
+      "name": "15",
+      "value": 134
+     },
+     {
+      "name": "16",
+      "value": 107
+     },
+     {
+      "name": "17",
+      "value": 142
+     },
+     {
+      "name": "18",
+      "value": 156
+     },
+     {
+      "name": "19",
+      "value": 108
+     },
+     {
+      "name": "20",
+      "value": 155
+     },
+     {
+      "name": "21",
+      "value": 136
+     },
+     {
       "name": "22",
-      "value": 90
+      "value": 101
      },
      {
       "name": "23",
-      "value": 67
+      "value": 150
      }
     ]
    },
@@ -12168,108 +10032,108 @@
   },
   "90": {
    "hours": {
-    "source": "ga4",
+    "source": "usage",
     "from": "2026-09-20",
     "to": "2026-12-18",
     "metric": "visits",
-    "zone": "property",
-    "total": 7578,
+    "zone": "UTC",
+    "total": 16750,
     "items": [
      {
       "name": "00",
-      "value": 388
+      "value": 658
      },
      {
       "name": "01",
-      "value": 347
+      "value": 655
      },
      {
       "name": "02",
-      "value": 265
+      "value": 720
      },
      {
       "name": "03",
-      "value": 329
+      "value": 635
      },
      {
       "name": "04",
-      "value": 324
+      "value": 588
      },
      {
       "name": "05",
-      "value": 339
+      "value": 553
      },
      {
       "name": "06",
-      "value": 278
+      "value": 482
      },
      {
       "name": "07",
-      "value": 270
+      "value": 447
      },
      {
       "name": "08",
-      "value": 229
+      "value": 478
      },
      {
       "name": "09",
-      "value": 221
+      "value": 1406
      },
      {
       "name": "10",
-      "value": 238
+      "value": 455
      },
      {
       "name": "11",
-      "value": 224
+      "value": 438
      },
      {
       "name": "12",
-      "value": 195
+      "value": 550
      },
      {
       "name": "13",
-      "value": 194
+      "value": 631
      },
      {
       "name": "14",
-      "value": 248
+      "value": 704
      },
      {
       "name": "15",
-      "value": 280
+      "value": 864
      },
      {
       "name": "16",
-      "value": 398
+      "value": 803
      },
      {
       "name": "17",
-      "value": 421
+      "value": 804
      },
      {
       "name": "18",
-      "value": 400
+      "value": 746
      },
      {
       "name": "19",
-      "value": 414
+      "value": 861
      },
      {
       "name": "20",
-      "value": 382
+      "value": 928
      },
      {
       "name": "21",
-      "value": 376
+      "value": 932
      },
      {
       "name": "22",
-      "value": 388
+      "value": 734
      },
      {
       "name": "23",
-      "value": 430
+      "value": 678
      }
     ]
    },
@@ -12784,108 +10648,108 @@
   },
   "365": {
    "hours": {
-    "source": "ga4",
-    "from": "2025-12-19",
+    "source": "usage",
+    "from": "2026-08-17",
     "to": "2026-12-18",
     "metric": "visits",
-    "zone": "property",
-    "total": 15478,
+    "zone": "UTC",
+    "total": 22801,
     "items": [
      {
       "name": "00",
-      "value": 791
+      "value": 880
      },
      {
       "name": "01",
-      "value": 656
+      "value": 890
      },
      {
       "name": "02",
-      "value": 568
+      "value": 950
      },
      {
       "name": "03",
-      "value": 648
+      "value": 841
      },
      {
       "name": "04",
-      "value": 606
+      "value": 804
      },
      {
       "name": "05",
-      "value": 681
+      "value": 742
      },
      {
       "name": "06",
-      "value": 588
+      "value": 678
      },
      {
       "name": "07",
-      "value": 556
+      "value": 683
      },
      {
       "name": "08",
-      "value": 446
+      "value": 627
      },
      {
       "name": "09",
-      "value": 458
+      "value": 1666
      },
      {
       "name": "10",
-      "value": 474
+      "value": 645
      },
      {
       "name": "11",
-      "value": 442
+      "value": 609
      },
      {
       "name": "12",
-      "value": 436
+      "value": 772
      },
      {
       "name": "13",
-      "value": 400
+      "value": 891
      },
      {
       "name": "14",
-      "value": 466
+      "value": 1058
      },
      {
       "name": "15",
-      "value": 583
+      "value": 1186
      },
      {
       "name": "16",
-      "value": 790
+      "value": 1166
      },
      {
       "name": "17",
-      "value": 896
+      "value": 1154
      },
      {
       "name": "18",
-      "value": 864
+      "value": 1064
      },
      {
       "name": "19",
-      "value": 815
+      "value": 1195
      },
      {
       "name": "20",
-      "value": 785
+      "value": 1268
      },
      {
       "name": "21",
-      "value": 836
+      "value": 1175
      },
      {
       "name": "22",
-      "value": 851
+      "value": 940
      },
      {
       "name": "23",
-      "value": 842
+      "value": 917
      }
     ]
    },
@@ -13552,108 +11416,108 @@
   },
   "all": {
    "hours": {
-    "source": "ga4",
-    "from": "2023-06-16",
+    "source": "usage",
+    "from": "2026-08-17",
     "to": "2026-12-18",
     "metric": "visits",
-    "zone": "property",
-    "total": 61041,
+    "zone": "UTC",
+    "total": 22801,
     "items": [
      {
       "name": "00",
-      "value": 2851
+      "value": 880
      },
      {
       "name": "01",
-      "value": 2570
+      "value": 890
      },
      {
       "name": "02",
-      "value": 2248
+      "value": 950
      },
      {
       "name": "03",
-      "value": 2249
+      "value": 841
      },
      {
       "name": "04",
-      "value": 2341
+      "value": 804
      },
      {
       "name": "05",
-      "value": 2348
+      "value": 742
      },
      {
       "name": "06",
-      "value": 2134
+      "value": 678
      },
      {
       "name": "07",
-      "value": 1861
+      "value": 683
      },
      {
       "name": "08",
-      "value": 1947
+      "value": 627
      },
      {
       "name": "09",
-      "value": 2000
+      "value": 1666
      },
      {
       "name": "10",
-      "value": 2071
+      "value": 645
      },
      {
       "name": "11",
-      "value": 2030
+      "value": 609
      },
      {
       "name": "12",
-      "value": 1865
+      "value": 772
      },
      {
       "name": "13",
-      "value": 1819
+      "value": 891
      },
      {
       "name": "14",
-      "value": 2051
+      "value": 1058
      },
      {
       "name": "15",
-      "value": 2537
+      "value": 1186
      },
      {
       "name": "16",
-      "value": 3067
+      "value": 1166
      },
      {
       "name": "17",
-      "value": 3352
+      "value": 1154
      },
      {
       "name": "18",
-      "value": 3387
+      "value": 1064
      },
      {
       "name": "19",
-      "value": 3080
+      "value": 1195
      },
      {
       "name": "20",
-      "value": 3137
+      "value": 1268
      },
      {
       "name": "21",
-      "value": 3452
+      "value": 1175
      },
      {
       "name": "22",
-      "value": 3569
+      "value": 940
      },
      {
       "name": "23",
-      "value": 3075
+      "value": 917
      }
     ]
    },
@@ -14589,36 +12453,36 @@
  },
  "engagementWindows": {
   "30": {
-   "source": "ga4",
+   "source": "usage",
    "from": "2026-11-19",
    "to": "2026-12-18",
-   "sessions": 1521,
-   "avgSessionSec": 181,
-   "viewsPerSession": 1.61
+   "sessions": 2724,
+   "avgSessionSec": 381,
+   "viewsPerSession": 1
   },
   "90": {
-   "source": "ga4",
+   "source": "usage",
    "from": "2026-09-20",
    "to": "2026-12-18",
-   "sessions": 7187,
-   "avgSessionSec": 232,
-   "viewsPerSession": 2.14
+   "sessions": 16750,
+   "avgSessionSec": 430,
+   "viewsPerSession": 1
   },
   "365": {
-   "source": "ga4",
-   "from": "2025-12-19",
+   "source": "usage",
+   "from": "2026-08-17",
    "to": "2026-12-18",
-   "sessions": 14734,
-   "avgSessionSec": 162,
-   "viewsPerSession": 2.23
+   "sessions": 22801,
+   "avgSessionSec": 439,
+   "viewsPerSession": 1
   },
   "all": {
-   "source": "ga4",
-   "from": "2023-06-16",
+   "source": "usage",
+   "from": "2026-08-17",
    "to": "2026-12-18",
-   "sessions": 59465,
-   "avgSessionSec": 105,
-   "viewsPerSession": 2.4
+   "sessions": 22801,
+   "avgSessionSec": 439,
+   "viewsPerSession": 1
   }
  },
  "range": {
