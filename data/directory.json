@@ -8965,6 +8965,17 @@
   "facultyUrl": "https://www.gvsu.edu/seidman/form/6e5d5f89-fb66-4eb5-9eb2-50e1ccf7aed6/response?question_12671=Management"
  },
  {
+  "id": "greensboro-college____business-supply-chain-management",
+  "institution": "Greensboro College",
+  "department": "Business (Supply Chain Management)",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "grenoble-ecole-de-management____supply-chain-management",
   "institution": "Grenoble Ecole de Management",
   "department": "Supply Chain Management",
