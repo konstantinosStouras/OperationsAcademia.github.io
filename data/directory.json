@@ -2092,6 +2092,17 @@
   "mapSearchTerms": []
  },
  {
+  "id": "bilkent-university____industrial-engineering",
+  "institution": "Bilkent University",
+  "department": "Industrial Engineering",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "bilkent-university__faculty-of-business-administration__operations-management",
   "institution": "Bilkent University",
   "school": "Faculty of Business Administration",
