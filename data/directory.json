@@ -28863,6 +28863,17 @@
   "facultyUrl": "https://www.bwl.uni-mannheim.de/en/fleischmann/team/"
  },
  {
+  "id": "university-of-maryland____information-systems-ai-and-its-applications-in-business-and-",
+  "institution": "University of Maryland",
+  "department": "Information Systems, AI and its applications in business and policy",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "university-of-maryland____om-is",
   "institution": "University of Maryland",
   "department": "OM/IS",
