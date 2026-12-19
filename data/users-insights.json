@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-18T16:51:07.132Z",
- "members": 526,
+ "generated": "2026-12-19T09:58:00.194Z",
+ "members": 527,
  "k": 3,
  "affiliation": {
-  "listed": 446,
+  "listed": 447,
   "other": 51,
   "none": 29
  },
@@ -71,6 +71,11 @@
     "members": 6
    },
    {
+    "name": "University of Southern California",
+    "country": "United States",
+    "members": 6
+   },
+   {
     "name": "University of Toronto",
     "country": "Canada",
     "members": 6
@@ -102,11 +107,6 @@
    },
    {
     "name": "University of Illinois at Urbana-Champaign",
-    "country": "United States",
-    "members": 5
-   },
-   {
-    "name": "University of Southern California",
     "country": "United States",
     "members": 5
    },
@@ -218,7 +218,7 @@
   "shown": [
    {
     "name": "United States",
-    "members": 265
+    "members": 266
    },
    {
     "name": "Canada",
