@@ -1285,6 +1285,11 @@
   "department": "BA"
  },
  {
+  "institution": "Goldey-Beacom College",
+  "school": "",
+  "department": "Business Analytics"
+ },
+ {
   "institution": "Grand Valley State University",
   "school": "",
   "department": "Management"
@@ -1818,6 +1823,11 @@
   "institution": "Lehigh University",
   "school": "P. C. Rossin College of Engineering and Applied Science",
   "department": "Industrial and Systems Engineering"
+ },
+ {
+  "institution": "Lehman College",
+  "school": "",
+  "department": "Data Analytics"
  },
  {
   "institution": "Lenoir-Rhyne University",
@@ -3058,6 +3068,11 @@
   "institution": "Texas A&M International University",
   "school": "",
   "department": "Transportation/Logistics"
+ },
+ {
+  "institution": "Texas A&M Texarkana",
+  "school": "",
+  "department": "Supply Chain Management and Management Information Systems"
  },
  {
   "institution": "Texas A&M University - Texarkana",

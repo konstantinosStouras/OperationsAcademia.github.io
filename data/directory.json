@@ -12699,6 +12699,17 @@
   "facultyUrl": "https://engineering.lehigh.edu/ise/faculty"
  },
  {
+  "id": "lehman-college____data-analytics",
+  "institution": "Lehman College",
+  "department": "Data Analytics",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "lincoln-memorial-university____ba",
   "institution": "Lincoln Memorial University",
   "department": "BA",
@@ -21820,6 +21831,16 @@
    }
   },
   "facultyUrl": "https://www.tamiu.edu/arssb/ibts.shtml"
+ },
+ {
+  "id": "texas-a-m-texarkana____supply-chain-management-and-management-information-systems",
+  "institution": "Texas A&M Texarkana",
+  "department": "Supply Chain Management and Management Information Systems",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "texas-a-m-university____is",
