@@ -1077,6 +1077,11 @@
  {
   "institution": "Ferris State University",
   "school": "",
+  "department": "AI applications in business"
+ },
+ {
+  "institution": "Ferris State University",
+  "school": "",
   "department": "DA"
  },
  {
@@ -3100,6 +3105,11 @@
   "department": "Logistics and Supply Chain Management"
  },
  {
+  "institution": "Texas A&M University, Galveston",
+  "school": "",
+  "department": "Maritime Logistics and Maritime Management"
+ },
+ {
   "institution": "Texas A&M University",
   "school": "",
   "department": "IS"
@@ -3123,6 +3133,11 @@
   "institution": "Texas Christian University",
   "school": "Neeley School of Business",
   "department": "Information Systems and Supply Chain Management"
+ },
+ {
+  "institution": "Texas College",
+  "school": "",
+  "department": "Supply Chain Management and Logistics"
  },
  {
   "institution": "Texas Southern University",

@@ -7601,6 +7601,17 @@
   "facultyUrl": "https://www.ferris.edu/business/profiles/accountancy-finance-and-information-systems/"
  },
  {
+  "id": "ferris-state-university____ai-applications-in-business",
+  "institution": "Ferris State University",
+  "department": "AI applications in business",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "ferris-state-university____da",
   "institution": "Ferris State University",
   "department": "DA",
@@ -22064,6 +22075,17 @@
   "facultyUrl": "https://www.tamucc.edu/engineering/roster.php?program=ieen"
  },
  {
+  "id": "texas-a-m-university-galveston____maritime-logistics-and-maritime-management",
+  "institution": "Texas A&M University, Galveston",
+  "department": "Maritime Logistics and Maritime Management",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "texas-a-m-university-san-antonio____supply-chain-management",
   "institution": "Texas A&M University-San Antonio",
   "department": "Supply Chain Management",
@@ -22152,6 +22174,17 @@
    "Neeley School of Business",
    "Department of Information Systems and Supply Chain Management"
   ]
+ },
+ {
+  "id": "texas-college____supply-chain-management-and-logistics",
+  "institution": "Texas College",
+  "department": "Supply Chain Management and Logistics",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "texas-southern-university____operations-and-logistics-management",
