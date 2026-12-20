@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-19T09:58:00.194Z",
- "members": 527,
+ "generated": "2026-12-20T06:13:43.165Z",
+ "members": 528,
  "k": 3,
  "affiliation": {
-  "listed": 447,
+  "listed": 448,
   "other": 51,
   "none": 29
  },
@@ -211,14 +211,14 @@
     "members": 4
    }
   ],
-  "rest": 227
+  "rest": 228
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 266
+    "members": 267
    },
    {
     "name": "Canada",
