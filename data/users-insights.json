@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-20T06:13:43.165Z",
- "members": 528,
+ "generated": "2026-12-20T17:29:54.773Z",
+ "members": 529,
  "k": 3,
  "affiliation": {
-  "listed": 448,
+  "listed": 449,
   "other": 51,
   "none": 29
  },
@@ -111,6 +111,11 @@
     "members": 5
    },
    {
+    "name": "University of Mannheim",
+    "country": "Germany",
+    "members": 5
+   },
+   {
     "name": "A’Sharqiyah University",
     "country": "Oman",
     "members": 4
@@ -181,11 +186,6 @@
     "members": 4
    },
    {
-    "name": "University of Mannheim",
-    "country": "Germany",
-    "members": 4
-   },
-   {
     "name": "University of Maryland",
     "country": "United States",
     "members": 4
@@ -246,7 +246,7 @@
    },
    {
     "name": "Germany",
-    "members": 8
+    "members": 9
    },
    {
     "name": "Spain",
