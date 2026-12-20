@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:06:03.972Z",
+ "generated": "2026-12-20T02:50:50.480Z",
  "universities": [
   {
    "v": "University of Houston",
@@ -82,6 +82,10 @@
    "n": 5
   },
   {
+   "v": "Kennesaw State University",
+   "n": 5
+  },
+  {
    "v": "Purdue University",
    "n": 5
   },
@@ -131,10 +135,6 @@
   },
   {
    "v": "HEC Paris",
-   "n": 4
-  },
-  {
-   "v": "Kennesaw State University",
    "n": 4
   },
   {
@@ -3148,6 +3148,10 @@
    "n": 1
   },
   {
+   "v": "College of Computing and Software Engineering",
+   "n": 1
+  },
+  {
    "v": "College of Education and Professional Studies",
    "n": 1
   },
@@ -4951,6 +4955,10 @@
   },
   {
    "v": "Data and Systems Engineering",
+   "n": 1
+  },
+  {
+   "v": "Data Science and Analytics",
    "n": 1
   },
   {
@@ -9439,9 +9447,11 @@
   },
   "Kennesaw State University": {
    "schools": [
+    "College of Computing and Software Engineering",
     "Michael J. Coles College of Business"
    ],
    "units": [
+    "Data Science and Analytics",
     "DS and Analytics",
     "Information Systems and Security",
     "IS (Cybersecurity)",
@@ -9452,6 +9462,9 @@
      "DS and Analytics",
      "IS (Cybersecurity)",
      "IS (FinTech)"
+    ],
+    "College of Computing and Software Engineering": [
+     "Data Science and Analytics"
     ],
     "Michael J. Coles College of Business": [
      "Information Systems and Security"
@@ -15884,6 +15897,9 @@
   ],
   "College of Business and Public Policy": [
    "Management, Marketing, Logistics, and Business Analytics"
+  ],
+  "College of Computing and Software Engineering": [
+   "Data Science and Analytics"
   ],
   "College of Education and Professional Studies": [
    "Information Technology Management"

@@ -1741,6 +1741,11 @@
  },
  {
   "institution": "Kennesaw State University",
+  "school": "College of Computing and Software Engineering",
+  "department": "Data Science and Analytics"
+ },
+ {
+  "institution": "Kennesaw State University",
   "school": "Michael J. Coles College of Business",
   "department": "Information Systems and Security"
  },

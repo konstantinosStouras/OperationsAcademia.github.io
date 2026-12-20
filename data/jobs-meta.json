@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-16T21:06:03.972Z",
- "count": 1004,
+ "generated": "2026-12-20T02:50:50.480Z",
+ "count": 1005,
  "years": {
   "2026": 496,
-  "2027": 507,
+  "2027": 508,
   "2028": 1
  },
  "types": {
-  "University": 497,
+  "University": 498,
   "Business School": 469
  },
  "levels": {
-  "Assistant Professor": 438,
+  "Assistant Professor": 439,
   "Other Ranks": 235,
   "Non-tenure track (teaching) position": 76,
   "Post-Doc": 35,
@@ -20,7 +20,7 @@
   "RA or Pre-doc": 1
  },
  "countries": {
-  "United States": 689,
+  "United States": 690,
   "United Kingdom": 42,
   "China": 40,
   "Canada": 31,
@@ -64,7 +64,7 @@
   "Uzbekistan": 1
  },
  "characteristics": {
-  "Research seminars": 121,
+  "Research seminars": 122,
   "MBA": 118,
   "Undergrad": 118,
   "Masters": 116,
@@ -72,5 +72,5 @@
   "Exec Ed": 93
  },
  "featured": 1,
- "newestPosted": "2026-12-16"
+ "newestPosted": "2026-12-20"
 }

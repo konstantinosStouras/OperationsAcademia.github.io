@@ -11929,6 +11929,40 @@
   "facultyUrl": "https://campus.kennesaw.edu/colleges-departments/coles/academics/information-systems-security/faculty-staff.php"
  },
  {
+  "id": "kennesaw-state-university__college-of-computing-and-software-engineering__data-science-and-analytics",
+  "institution": "Kennesaw State University",
+  "school": "College of Computing and Software Engineering",
+  "department": "Data Science and Analytics",
+  "type": "University",
+  "country": "United States",
+  "characteristics": [
+   "Research seminars"
+  ],
+  "sources": [
+   "postings",
+   "seed"
+  ],
+  "n": 1,
+  "lastPosted": "2026-12-20",
+  "mapLocationIds": [
+   "kennesaw-data-science-analytics-atrium"
+  ],
+  "mapLocationKind": "department",
+  "mapInstitutionNames": [
+   "Kennesaw State University"
+  ],
+  "mapSearchTerms": [
+   "College of Computing and Software Engineering",
+   "School of Data Science and Analytics"
+  ],
+  "mapDepartmentLinks": {
+   "kennesaw-data-science-analytics-atrium": {
+    "facultyUrl": "https://campus.kennesaw.edu/colleges-departments/ccse/academics/data-science-analytics/about/faculty-staff.php"
+   }
+  },
+  "facultyUrl": "https://campus.kennesaw.edu/colleges-departments/ccse/academics/data-science-analytics/about/faculty-staff.php"
+ },
+ {
   "id": "kennesaw-state-university__michael-j-coles-college-of-business__information-systems-and-security",
   "institution": "Kennesaw State University",
   "school": "Michael J. Coles College of Business",

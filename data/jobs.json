@@ -42,6 +42,43 @@
   "applicationStatus": ""
  },
  {
+  "id": "2027-kennesaw-state-university-20261220",
+  "year": 2027,
+  "years": [
+   2027
+  ],
+  "posted": "2026-12-20",
+  "institution": "Kennesaw State University",
+  "department": "College of Computing and Software Engineering, Data Science and Analytics",
+  "school": "College of Computing and Software Engineering",
+  "unit": "Data Science and Analytics",
+  "type": "University",
+  "levels": [
+   "Assistant Professor"
+  ],
+  "applyBy": "February 5, 2027",
+  "applyByDate": "2027-02-05",
+  "comments": "",
+  "country": "United States",
+  "countries": [
+   "United States"
+  ],
+  "adUrl": "https://drive.google.com/file/d/1D5Fr5qaZnGHF-sfQ4jRh9LwOraRDJ1TL/view?usp=drivesdk",
+  "adLabel": "link to Job ad",
+  "postedAtUrl": "https://careers.hprod.onehcm.usg.edu/psp/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=43000&JobOpeningId=306993&PostingSeq=1",
+  "postedAtLabel": "link",
+  "furtherInfoUrl": "https://www.operationsacademia.org/universities?filterA=Kennesaw%20State%20University",
+  "characteristics": [
+   "Research seminars"
+  ],
+  "featured": false,
+  "source": "oa-form",
+  "addedAt": "2026-12-20T02:49:31Z",
+  "ref": "OA-JOB-261219-4KDF",
+  "owner": "da31e3802c2d7a09",
+  "applicationStatus": ""
+ },
+ {
   "id": "2027-whu-otto-beisheim-school-of-management-20261216",
   "year": 2027,
   "years": [
