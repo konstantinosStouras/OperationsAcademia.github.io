@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-20T17:29:54.773Z",
- "members": 529,
+ "generated": "2026-12-23T16:30:03.410Z",
+ "members": 530,
  "k": 3,
  "affiliation": {
-  "listed": 449,
+  "listed": 450,
   "other": 51,
   "none": 29
  },
@@ -156,6 +156,11 @@
     "members": 4
    },
    {
+    "name": "Indiana University",
+    "country": "United States",
+    "members": 4
+   },
+   {
     "name": "London Business School",
     "country": "United Kingdom",
     "members": 4
@@ -204,21 +209,16 @@
     "name": "University of Washington",
     "country": "United States",
     "members": 4
-   },
-   {
-    "name": "Yale University",
-    "country": "United States",
-    "members": 4
    }
   ],
-  "rest": 228
+  "rest": 229
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 267
+    "members": 268
    },
    {
     "name": "Canada",
