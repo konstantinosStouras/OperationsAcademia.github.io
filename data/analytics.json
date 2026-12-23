@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-23T11:42:12.682Z",
+ "generated": "2026-12-23T12:45:14.704Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -6452,22 +6452,22 @@
    44
   ],
   "2026-12-23": [
-   15,
-   22,
-   22
+   17,
+   25,
+   25
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 6290,
-   "avgSec": 624
+   "views": 6292,
+   "avgSec": 623
   },
   {
    "path": "/",
    "title": "",
-   "views": 4393,
+   "views": 4394,
    "avgSec": 239
   },
   {
@@ -6607,25 +6607,25 @@
   "source": "usage",
   "from": "2026-09-25",
   "to": "2026-12-23",
-  "views": 15989
+  "views": 15992
  },
  "pagesWindows": {
   "30": {
    "days": 30,
    "from": "2026-11-24",
    "to": "2026-12-23",
-   "views": 2518,
+   "views": 2521,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 907,
-     "avgSec": 614
+     "views": 909,
+     "avgSec": 613
     },
     {
      "path": "/",
      "title": "",
-     "views": 878,
+     "views": 879,
      "avgSec": 210
     },
     {
@@ -6761,18 +6761,18 @@
    "days": 90,
    "from": "2026-09-25",
    "to": "2026-12-23",
-   "views": 15989,
+   "views": 15992,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 6290,
-     "avgSec": 624
+     "views": 6292,
+     "avgSec": 623
     },
     {
      "path": "/",
      "title": "",
-     "views": 4393,
+     "views": 4394,
      "avgSec": 239
     },
     {
@@ -6914,18 +6914,18 @@
    "days": 365,
    "from": "2025-12-24",
    "to": "2026-12-23",
-   "views": 36532,
+   "views": 36535,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13914,
+     "views": 13916,
      "avgSec": 411
     },
     {
      "path": "/",
      "title": "",
-     "views": 10494,
+     "views": 10495,
      "avgSec": 193
     },
     {
@@ -7637,18 +7637,18 @@
    "days": 0,
    "from": "2023-06-16",
    "to": "2026-12-23",
-   "views": 146878,
+   "views": 146881,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 51101,
+     "views": 51103,
      "avgSec": 112
     },
     {
      "path": "/",
      "title": "",
-     "views": 39139,
+     "views": 39140,
      "avgSec": 52
     },
     {
@@ -9354,7 +9354,7 @@
    "to": "2026-12-23",
    "metric": "visits",
    "zone": "UTC",
-   "total": 15989,
+   "total": 15992,
    "items": [
     {
      "name": "00",
@@ -9406,7 +9406,7 @@
     },
     {
      "name": "12",
-     "value": 520
+     "value": 523
     },
     {
      "name": "13",
@@ -9963,7 +9963,7 @@
   "source": "usage",
   "from": "2026-09-25",
   "to": "2026-12-23",
-  "sessions": 15989,
+  "sessions": 15992,
   "avgSessionSec": 428,
   "viewsPerSession": 1
  },
@@ -10141,6 +10141,10 @@
     "visits": 9
    },
    {
+    "name": "Bilkent University",
+    "visits": 8
+   },
+   {
     "name": "University of British Columbia",
     "visits": 8
    },
@@ -10151,10 +10155,6 @@
    {
     "name": "Wake Forest University",
     "visits": 8
-   },
-   {
-    "name": "Bilkent University",
-    "visits": 7
    },
    {
     "name": "University College London",
@@ -10348,7 +10348,7 @@
    },
    {
     "name": "Bilkent University",
-    "visits": 2
+    "visits": 3
    },
    {
     "name": "Cornell University",
@@ -10388,10 +10388,10 @@
     "days": 30,
     "from": "2026-11-24",
     "to": "2026-12-23",
-    "seen": 1866,
+    "seen": 1868,
     "resolved": 579,
     "academic": 47,
-    "placed": 247,
+    "placed": 248,
     "all": [
      {
       "name": "Indiana University Bloomington",
@@ -10410,12 +10410,12 @@
       "visits": 8
      },
      {
-      "name": "University of California, Berkeley",
+      "name": "Bilkent University",
       "visits": 7
      },
      {
-      "name": "Bilkent University",
-      "visits": 6
+      "name": "University of California, Berkeley",
+      "visits": 7
      },
      {
       "name": "Rice University",
@@ -10583,10 +10583,10 @@
     "days": 90,
     "from": "2026-09-25",
     "to": "2026-12-23",
-    "seen": 9204,
+    "seen": 9206,
     "resolved": 2833,
     "academic": 197,
-    "placed": 1504,
+    "placed": 1505,
     "all": [
      {
       "name": "Indiana University Bloomington",
@@ -10749,16 +10749,16 @@
       "visits": 9
      },
      {
+      "name": "Bilkent University",
+      "visits": 8
+     },
+     {
       "name": "University of British Columbia",
       "visits": 8
      },
      {
       "name": "University of Miami",
       "visits": 8
-     },
-     {
-      "name": "Bilkent University",
-      "visits": 7
      },
      {
       "name": "University of Illinois at Urbana-Champaign",
@@ -10942,10 +10942,10 @@
     "days": 365,
     "from": "2026-08-30",
     "to": "2026-12-23",
-    "seen": 11861,
+    "seen": 11863,
     "resolved": 3604,
     "academic": 216,
-    "placed": 1643,
+    "placed": 1644,
     "all": [
      {
       "name": "Indiana University Bloomington",
@@ -11116,6 +11116,10 @@
       "visits": 9
      },
      {
+      "name": "Bilkent University",
+      "visits": 8
+     },
+     {
       "name": "University of British Columbia",
       "visits": 8
      },
@@ -11126,10 +11130,6 @@
      {
       "name": "Wake Forest University",
       "visits": 8
-     },
-     {
-      "name": "Bilkent University",
-      "visits": 7
      },
      {
       "name": "University College London",
@@ -11317,10 +11317,10 @@
     "days": 0,
     "from": "2026-08-30",
     "to": "2026-12-23",
-    "seen": 11861,
+    "seen": 11863,
     "resolved": 3604,
     "academic": 216,
-    "placed": 1643,
+    "placed": 1644,
     "all": [
      {
       "name": "Indiana University Bloomington",
@@ -11491,6 +11491,10 @@
       "visits": 9
      },
      {
+      "name": "Bilkent University",
+      "visits": 8
+     },
+     {
       "name": "University of British Columbia",
       "visits": 8
      },
@@ -11501,10 +11505,6 @@
      {
       "name": "Wake Forest University",
       "visits": 8
-     },
-     {
-      "name": "Bilkent University",
-      "visits": 7
      },
      {
       "name": "University College London",
@@ -11690,15 +11690,15 @@
    }
   },
   "recentDays": 7,
-  "seen": 11861,
+  "seen": 11863,
   "resolved": 3604,
   "academic": 216,
-  "placed": 1643
+  "placed": 1644
  },
  "totals": {
-  "visitors": 50772,
-  "sessions": 73672,
-  "pageviews": 146936,
+  "visitors": 50774,
+  "sessions": 73675,
+  "pageviews": 146939,
   "days": 1287,
   "universities": 91
  },
