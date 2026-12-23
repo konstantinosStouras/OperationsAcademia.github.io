@@ -247,6 +247,17 @@
   "facultyUrl": "https://blogs.acu.edu/coba/management-sciences-faculty/"
  },
  {
+  "id": "abilene-christian-university____management-information-system",
+  "institution": "Abilene Christian University",
+  "department": "Management Information System",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "abilene-christian-university__college-of-business-administration__management-science",
   "institution": "Abilene Christian University",
   "school": "College of Business Administration",
