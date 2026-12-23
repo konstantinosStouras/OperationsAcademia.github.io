@@ -490,6 +490,11 @@
   "department": ""
  },
  {
+  "institution": "California Institute of Technology",
+  "school": "",
+  "department": "Engineering and Applied Science"
+ },
+ {
   "institution": "California Polytechnic State University, San Luis Obispo",
   "school": "Orfalea College of Business",
   "department": "Supply Chain Management"
@@ -4158,6 +4163,11 @@
   "institution": "University of New South Wales",
   "school": "UNSW Business School",
   "department": "Information Systems and Technology Management"
+ },
+ {
+  "institution": "University of North Carolina at Chapel Hill",
+  "school": "",
+  "department": "Risk Management and Insurance Innovation"
  },
  {
   "institution": "University of North Carolina at Chapel Hill",

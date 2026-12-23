@@ -3038,6 +3038,17 @@
   "facultyUrl": "https://www.caldwell.edu/academics/academic-departments/dept-computer-science-info-systems/faculty-and-staff/"
  },
  {
+  "id": "california-institute-of-technology____engineering-and-applied-science",
+  "institution": "California Institute of Technology",
+  "department": "Engineering and Applied Science",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "california-polytechnic-state-university-san-luis-obispo__orfalea-college-of-business__supply-chain-management",
   "institution": "California Polytechnic State University, San Luis Obispo",
   "school": "Orfalea College of Business",
@@ -30416,6 +30427,17 @@
    "University of New South Wales Business School",
    "School of Information Systems and Technology Management"
   ]
+ },
+ {
+  "id": "university-of-north-carolina-at-chapel-hill____risk-management-and-insurance-innovation",
+  "institution": "University of North Carolina at Chapel Hill",
+  "department": "Risk Management and Insurance Innovation",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "university-of-north-carolina-at-chapel-hill__college-of-arts-and-sciences__computer-science-safeguarding-ai-in-health",
