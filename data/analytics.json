@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-24T11:00:48.098Z",
+ "generated": "2026-12-24T11:48:19.696Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -9459,7 +9459,7 @@
    "to": "2026-12-24",
    "metric": "visits",
    "zone": "",
-   "total": 6965,
+   "total": 6966,
    "items": [
     {
      "name": "United States",
@@ -9471,7 +9471,7 @@
     },
     {
      "name": "Singapore",
-     "value": 379
+     "value": 380
     },
     {
      "name": "Hong Kong",
@@ -9763,11 +9763,11 @@
    "to": "2026-12-24",
    "metric": "visits",
    "zone": "",
-   "total": 6863,
+   "total": 6864,
    "items": [
     {
      "name": "Direct",
-     "value": 4426
+     "value": 4427
     },
     {
      "name": "Organic Search",
@@ -9797,11 +9797,11 @@
    "to": "2026-12-24",
    "metric": "visits",
    "zone": "",
-   "total": 6668,
+   "total": 6669,
    "items": [
     {
      "name": "Typed or bookmarked",
-     "value": 4426
+     "value": 4427
     },
     {
      "name": "google",
@@ -11693,7 +11693,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "property",
-    "total": 1491,
+    "total": 1492,
     "items": [
      {
       "name": "00",
@@ -11741,7 +11741,7 @@
      },
      {
       "name": "11",
-      "value": 45
+      "value": 46
      },
      {
       "name": "12",
@@ -11799,7 +11799,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 1431,
+    "total": 1432,
     "items": [
      {
       "name": "United States",
@@ -11807,7 +11807,7 @@
      },
      {
       "name": "Singapore",
-      "value": 123
+      "value": 124
      },
      {
       "name": "Australia",
@@ -12033,11 +12033,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 1429,
+    "total": 1430,
     "items": [
      {
       "name": "desktop",
-      "value": 1175
+      "value": 1176
      },
      {
       "name": "mobile",
@@ -12051,11 +12051,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 1429,
+    "total": 1430,
     "items": [
      {
       "name": "Direct",
-      "value": 1034
+      "value": 1035
      },
      {
       "name": "Organic Search",
@@ -12085,11 +12085,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 1423,
+    "total": 1424,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 1034
+      "value": 1035
      },
      {
       "name": "google",
@@ -12165,7 +12165,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "property",
-    "total": 7281,
+    "total": 7282,
     "items": [
      {
       "name": "00",
@@ -12213,7 +12213,7 @@
      },
      {
       "name": "11",
-      "value": 209
+      "value": 210
      },
      {
       "name": "12",
@@ -12271,7 +12271,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 6965,
+    "total": 6966,
     "items": [
      {
       "name": "United States",
@@ -12283,7 +12283,7 @@
      },
      {
       "name": "Singapore",
-      "value": 379
+      "value": 380
      },
      {
       "name": "Hong Kong",
@@ -12575,11 +12575,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 6863,
+    "total": 6864,
     "items": [
      {
       "name": "Direct",
-      "value": 4426
+      "value": 4427
      },
      {
       "name": "Organic Search",
@@ -12609,11 +12609,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 6668,
+    "total": 6669,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 4426
+      "value": 4427
      },
      {
       "name": "google",
@@ -12777,7 +12777,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "property",
-    "total": 15474,
+    "total": 15475,
     "items": [
      {
       "name": "00",
@@ -12825,7 +12825,7 @@
      },
      {
       "name": "11",
-      "value": 436
+      "value": 437
      },
      {
       "name": "12",
@@ -12883,7 +12883,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 14855,
+    "total": 14856,
     "items": [
      {
       "name": "United States",
@@ -12895,7 +12895,7 @@
      },
      {
       "name": "Singapore",
-      "value": 706
+      "value": 707
      },
      {
       "name": "Hong Kong",
@@ -13271,11 +13271,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 14784,
+    "total": 14786,
     "items": [
      {
       "name": "Direct",
-      "value": 9720
+      "value": 9722
      },
      {
       "name": "Organic Search",
@@ -13305,11 +13305,11 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 14433,
+    "total": 14435,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 9720
+      "value": 9722
      },
      {
       "name": "google",
@@ -13545,7 +13545,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "property",
-    "total": 61223,
+    "total": 61224,
     "items": [
      {
       "name": "00",
@@ -13593,7 +13593,7 @@
      },
      {
       "name": "11",
-      "value": 2032
+      "value": 2033
      },
      {
       "name": "12",
@@ -13651,7 +13651,7 @@
     "to": "2026-12-24",
     "metric": "visits",
     "zone": "",
-    "total": 60016,
+    "total": 60017,
     "items": [
      {
       "name": "United States",
@@ -13663,7 +13663,7 @@
      },
      {
       "name": "Singapore",
-      "value": 2216
+      "value": 2217
      },
      {
       "name": "Hong Kong",
@@ -14580,7 +14580,7 @@
    "source": "ga4",
    "from": "2026-11-25",
    "to": "2026-12-24",
-   "sessions": 1429,
+   "sessions": 1430,
    "avgSessionSec": 175,
    "viewsPerSession": 1.6
   },
