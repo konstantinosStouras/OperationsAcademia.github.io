@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-23T16:30:03.410Z",
- "members": 530,
+ "generated": "2026-12-25T14:55:33.235Z",
+ "members": 531,
  "k": 3,
  "affiliation": {
   "listed": 450,
-  "other": 51,
+  "other": 52,
   "none": 29
  },
  "universities": {
@@ -266,6 +266,6 @@
    }
   ],
   "rest": 10,
-  "unknown": 109
+  "unknown": 110
  }
 }
