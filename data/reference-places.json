@@ -1221,6 +1221,11 @@
  },
  {
   "institution": "Georgia College and State University",
+  "school": "",
+  "department": "Information Systems"
+ },
+ {
+  "institution": "Georgia College and State University",
   "school": "J. Whitney Bunting College of Business and Technology",
   "department": "Management, Marketing, and Logistics"
  },
@@ -3020,6 +3025,11 @@
   "department": "Business Innovation"
  },
  {
+  "institution": "Taylor University",
+  "school": "",
+  "department": "data analytics, OM, supply chain/logistics, and project management"
+ },
+ {
   "institution": "TBS Education",
   "school": "",
   "department": ""
@@ -4740,6 +4750,11 @@
   "department": "Accounting and Information Systems"
  },
  {
+  "institution": "Vin University",
+  "school": "",
+  "department": "Operation and Supply Chain Management"
+ },
+ {
   "institution": "Virgina Darden",
   "school": "",
   "department": "DADS"
@@ -4778,6 +4793,16 @@
   "institution": "Virginia Tech",
   "school": "Grado Department of Industrial and Systems Engineering",
   "department": "Operations Research"
+ },
+ {
+  "institution": "Virginia Union University",
+  "school": "",
+  "department": "Business Analytics"
+ },
+ {
+  "institution": "Virginia Union University",
+  "school": "",
+  "department": "Operations, data analytics, quality management"
  },
  {
   "institution": "Vrije Universiteit Amsterdam",

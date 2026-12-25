@@ -8511,6 +8511,17 @@
   "facultyUrl": "https://msb.georgetown.edu/faculty-research/operations-analytics/"
  },
  {
+  "id": "georgia-college-and-state-university____information-systems",
+  "institution": "Georgia College and State University",
+  "department": "Information Systems",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "georgia-college-and-state-university__j-whitney-bunting-college-of-business-and-technology__management-marketing-and-logistics",
   "institution": "Georgia College and State University",
   "school": "J. Whitney Bunting College of Business and Technology",
@@ -21290,6 +21301,17 @@
    }
   },
   "facultyUrl": "https://whitman.syracuse.edu/academic-areas/supply-chain-management/supply-chain-faculty"
+ },
+ {
+  "id": "taylor-university____data-analytics-om-supply-chain-logistics-and-project-managem",
+  "institution": "Taylor University",
+  "department": "data analytics, OM, supply chain/logistics, and project management",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "tbs-education",
@@ -34628,6 +34650,17 @@
   "facultyUrl": "https://www.villanova.edu/university/business/faculty-and-research/faculty-by-department.html#4"
  },
  {
+  "id": "vin-university____operation-and-supply-chain-management",
+  "institution": "Vin University",
+  "department": "Operation and Supply Chain Management",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "vinuniversity__college-of-business-and-management__supply-chain",
   "institution": "VinUniversity",
   "school": "College of Business and Management",
@@ -34929,6 +34962,28 @@
    }
   },
   "facultyUrl": "https://bit.vt.edu/faculty/directory.html"
+ },
+ {
+  "id": "virginia-union-university____business-analytics",
+  "institution": "Virginia Union University",
+  "department": "Business Analytics",
+  "type": "Business School",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
+  "id": "virginia-union-university____operations-data-analytics-quality-management",
+  "institution": "Virginia Union University",
+  "department": "Operations, data analytics, quality management",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "vrije-universiteit-amsterdam__faculty-of-science__mathematics-analytics-and-optimization",
