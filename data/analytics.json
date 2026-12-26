@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-26T14:32:21.270Z",
+ "generated": "2026-12-26T19:04:24.018Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -6467,22 +6467,22 @@
    75
   ],
   "2026-12-26": [
-   18,
-   24,
-   24
+   19,
+   26,
+   26
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 6164,
-   "avgSec": 616
+   "views": 6165,
+   "avgSec": 617
   },
   {
    "path": "/",
    "title": "",
-   "views": 4305,
+   "views": 4306,
    "avgSec": 236
   },
   {
@@ -6622,25 +6622,25 @@
   "source": "usage",
   "from": "2026-09-28",
   "to": "2026-12-26",
-  "views": 15718
+  "views": 15720
  },
  "pagesWindows": {
   "30": {
    "days": 30,
    "from": "2026-11-27",
    "to": "2026-12-26",
-   "views": 2373,
+   "views": 2375,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 885,
-     "avgSec": 584
+     "views": 886,
+     "avgSec": 587
     },
     {
      "path": "/",
      "title": "",
-     "views": 822,
+     "views": 823,
      "avgSec": 209
     },
     {
@@ -6776,18 +6776,18 @@
    "days": 90,
    "from": "2026-09-28",
    "to": "2026-12-26",
-   "views": 15718,
+   "views": 15720,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 6164,
-     "avgSec": 616
+     "views": 6165,
+     "avgSec": 617
     },
     {
      "path": "/",
      "title": "",
-     "views": 4305,
+     "views": 4306,
      "avgSec": 236
     },
     {
@@ -6929,18 +6929,18 @@
    "days": 365,
    "from": "2025-12-27",
    "to": "2026-12-26",
-   "views": 36499,
+   "views": 36501,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13937,
+     "views": 13938,
      "avgSec": 412
     },
     {
      "path": "/",
      "title": "",
-     "views": 10489,
+     "views": 10490,
      "avgSec": 193
     },
     {
@@ -7646,18 +7646,18 @@
    "days": 0,
    "from": "2023-06-16",
    "to": "2026-12-26",
-   "views": 147025,
+   "views": 147027,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 51182,
+     "views": 51183,
      "avgSec": 112
     },
     {
      "path": "/",
      "title": "",
-     "views": 39183,
+     "views": 39184,
      "avgSec": 52
     },
     {
@@ -9363,7 +9363,7 @@
    "to": "2026-12-26",
    "metric": "visits",
    "zone": "UTC",
-   "total": 15718,
+   "total": 15720,
    "items": [
     {
      "name": "00",
@@ -9439,7 +9439,7 @@
     },
     {
      "name": "18",
-     "value": 705
+     "value": 707
     },
     {
      "name": "19",
@@ -9469,7 +9469,7 @@
    "to": "2026-12-26",
    "metric": "visits",
    "zone": "",
-   "total": 6917,
+   "total": 6919,
    "items": [
     {
      "name": "United States",
@@ -9549,7 +9549,7 @@
     },
     {
      "name": "Türkiye",
-     "value": 21
+     "value": 22
     },
     {
      "name": "Portugal",
@@ -9576,6 +9576,10 @@
      "value": 9
     },
     {
+     "name": "Argentina",
+     "value": 6
+    },
+    {
      "name": "Bangladesh",
      "value": 6
     },
@@ -9594,10 +9598,6 @@
     {
      "name": "Switzerland",
      "value": 6
-    },
-    {
-     "name": "Argentina",
-     "value": 5
     },
     {
      "name": "Pakistan",
@@ -9755,11 +9755,11 @@
    "to": "2026-12-26",
    "metric": "visits",
    "zone": "",
-   "total": 6830,
+   "total": 6834,
    "items": [
     {
      "name": "desktop",
-     "value": 5716
+     "value": 5720
     },
     {
      "name": "mobile",
@@ -9976,7 +9976,7 @@
   "source": "usage",
   "from": "2026-09-28",
   "to": "2026-12-26",
-  "sessions": 15718,
+  "sessions": 15720,
   "avgSessionSec": 424,
   "viewsPerSession": 1
  },
@@ -10405,8 +10405,8 @@
     "days": 30,
     "from": "2026-11-27",
     "to": "2026-12-26",
-    "seen": 1761,
-    "resolved": 550,
+    "seen": 1763,
+    "resolved": 551,
     "academic": 41,
     "placed": 224,
     "all": [
@@ -10596,8 +10596,8 @@
     "days": 90,
     "from": "2026-09-28",
     "to": "2026-12-26",
-    "seen": 9052,
-    "resolved": 2786,
+    "seen": 9054,
+    "resolved": 2787,
     "academic": 198,
     "placed": 1496,
     "all": [
@@ -10955,8 +10955,8 @@
     "days": 365,
     "from": "2026-08-30",
     "to": "2026-12-26",
-    "seen": 11973,
-    "resolved": 3639,
+    "seen": 11975,
+    "resolved": 3640,
     "academic": 217,
     "placed": 1654,
     "all": [
@@ -11334,8 +11334,8 @@
     "days": 0,
     "from": "2026-08-30",
     "to": "2026-12-26",
-    "seen": 11973,
-    "resolved": 3639,
+    "seen": 11975,
+    "resolved": 3640,
     "academic": 217,
     "placed": 1654,
     "all": [
@@ -11711,15 +11711,15 @@
    }
   },
   "recentDays": 7,
-  "seen": 11973,
-  "resolved": 3639,
+  "seen": 11975,
+  "resolved": 3640,
   "academic": 217,
   "placed": 1654
  },
  "totals": {
-  "visitors": 50849,
-  "sessions": 73819,
-  "pageviews": 147083,
+  "visitors": 50850,
+  "sessions": 73821,
+  "pageviews": 147085,
   "days": 1290,
   "universities": 92
  },
@@ -11731,7 +11731,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "property",
-    "total": 1446,
+    "total": 1449,
     "items": [
      {
       "name": "00",
@@ -11795,11 +11795,11 @@
      },
      {
       "name": "15",
-      "value": 50
+      "value": 51
      },
      {
       "name": "16",
-      "value": 47
+      "value": 48
      },
      {
       "name": "17",
@@ -11807,7 +11807,7 @@
      },
      {
       "name": "18",
-      "value": 58
+      "value": 59
      },
      {
       "name": "19",
@@ -11837,7 +11837,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 1389,
+    "total": 1391,
     "items": [
      {
       "name": "United States",
@@ -11908,20 +11908,20 @@
       "value": 7
      },
      {
+      "name": "Türkiye",
+      "value": 7
+     },
+     {
       "name": "Portugal",
       "value": 6
      },
      {
-      "name": "Türkiye",
-      "value": 6
+      "name": "Argentina",
+      "value": 5
      },
      {
       "name": "Netherlands",
       "value": 5
-     },
-     {
-      "name": "Argentina",
-      "value": 4
      },
      {
       "name": "Bangladesh",
@@ -12067,11 +12067,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 1390,
+    "total": 1392,
     "items": [
      {
       "name": "desktop",
-      "value": 1149
+      "value": 1151
      },
      {
       "name": "mobile",
@@ -12085,11 +12085,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 1390,
+    "total": 1392,
     "items": [
      {
       "name": "Direct",
-      "value": 1015
+      "value": 1017
      },
      {
       "name": "Organic Search",
@@ -12119,11 +12119,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 1385,
+    "total": 1387,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 1015
+      "value": 1017
      },
      {
       "name": "google",
@@ -12195,7 +12195,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "property",
-    "total": 7233,
+    "total": 7236,
     "items": [
      {
       "name": "00",
@@ -12259,11 +12259,11 @@
      },
      {
       "name": "15",
-      "value": 260
+      "value": 261
      },
      {
       "name": "16",
-      "value": 379
+      "value": 380
      },
      {
       "name": "17",
@@ -12271,7 +12271,7 @@
      },
      {
       "name": "18",
-      "value": 388
+      "value": 389
      },
      {
       "name": "19",
@@ -12301,7 +12301,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 6917,
+    "total": 6919,
     "items": [
      {
       "name": "United States",
@@ -12381,7 +12381,7 @@
      },
      {
       "name": "Türkiye",
-      "value": 21
+      "value": 22
      },
      {
       "name": "Portugal",
@@ -12408,6 +12408,10 @@
       "value": 9
      },
      {
+      "name": "Argentina",
+      "value": 6
+     },
+     {
       "name": "Bangladesh",
       "value": 6
      },
@@ -12426,10 +12430,6 @@
      {
       "name": "Switzerland",
       "value": 6
-     },
-     {
-      "name": "Argentina",
-      "value": 5
      },
      {
       "name": "Pakistan",
@@ -12587,11 +12587,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 6830,
+    "total": 6834,
     "items": [
      {
       "name": "desktop",
-      "value": 5716
+      "value": 5720
      },
      {
       "name": "mobile",
@@ -12811,7 +12811,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "property",
-    "total": 15493,
+    "total": 15496,
     "items": [
      {
       "name": "00",
@@ -12875,11 +12875,11 @@
      },
      {
       "name": "15",
-      "value": 584
+      "value": 585
      },
      {
       "name": "16",
-      "value": 785
+      "value": 786
      },
      {
       "name": "17",
@@ -12887,7 +12887,7 @@
      },
      {
       "name": "18",
-      "value": 862
+      "value": 863
      },
      {
       "name": "19",
@@ -12917,7 +12917,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 14861,
+    "total": 14863,
     "items": [
      {
       "name": "United States",
@@ -12993,7 +12993,7 @@
      },
      {
       "name": "Türkiye",
-      "value": 76
+      "value": 77
      },
      {
       "name": "Taiwan",
@@ -13056,6 +13056,10 @@
       "value": 10
      },
      {
+      "name": "Argentina",
+      "value": 9
+     },
+     {
       "name": "Colombia",
       "value": 9
      },
@@ -13066,10 +13070,6 @@
      {
       "name": "Thailand",
       "value": 9
-     },
-     {
-      "name": "Argentina",
-      "value": 8
      },
      {
       "name": "Bangladesh",
@@ -13283,11 +13283,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 14923,
+    "total": 14926,
     "items": [
      {
       "name": "desktop",
-      "value": 12313
+      "value": 12316
      },
      {
       "name": "mobile",
@@ -13305,11 +13305,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 14816,
+    "total": 14818,
     "items": [
      {
       "name": "Direct",
-      "value": 9748
+      "value": 9750
      },
      {
       "name": "Organic Search",
@@ -13339,11 +13339,11 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 14465,
+    "total": 14467,
     "items": [
      {
       "name": "Typed or bookmarked",
-      "value": 9748
+      "value": 9750
      },
      {
       "name": "google",
@@ -13579,7 +13579,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "property",
-    "total": 61286,
+    "total": 61290,
     "items": [
      {
       "name": "00",
@@ -13643,11 +13643,11 @@
      },
      {
       "name": "15",
-      "value": 2546
+      "value": 2547
      },
      {
       "name": "16",
-      "value": 3076
+      "value": 3078
      },
      {
       "name": "17",
@@ -13655,7 +13655,7 @@
      },
      {
       "name": "18",
-      "value": 3395
+      "value": 3396
      },
      {
       "name": "19",
@@ -13685,7 +13685,7 @@
     "to": "2026-12-26",
     "metric": "visits",
     "zone": "",
-    "total": 60070,
+    "total": 60072,
     "items": [
      {
       "name": "United States",
@@ -13741,7 +13741,7 @@
      },
      {
       "name": "Türkiye",
-      "value": 423
+      "value": 424
      },
      {
       "name": "Australia",
@@ -13865,7 +13865,7 @@
      },
      {
       "name": "Argentina",
-      "value": 29
+      "value": 30
      },
      {
       "name": "Malaysia",
@@ -14614,15 +14614,15 @@
    "source": "ga4",
    "from": "2026-11-27",
    "to": "2026-12-26",
-   "sessions": 1389,
-   "avgSessionSec": 167,
+   "sessions": 1391,
+   "avgSessionSec": 168,
    "viewsPerSession": 1.59
   },
   "90": {
    "source": "ga4",
    "from": "2026-09-28",
    "to": "2026-12-26",
-   "sessions": 6871,
+   "sessions": 6873,
    "avgSessionSec": 231,
    "viewsPerSession": 2.13
   },
@@ -14630,7 +14630,7 @@
    "source": "ga4",
    "from": "2025-12-27",
    "to": "2026-12-26",
-   "sessions": 14763,
+   "sessions": 14767,
    "avgSessionSec": 163,
    "viewsPerSession": 2.22
   },
