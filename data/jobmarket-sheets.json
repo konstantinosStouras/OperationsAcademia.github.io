@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T23:37:04Z",
+ "generated": "2026-12-27T02:50:20Z",
  "current": "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8",
  "sheets": [
   {
    "id": "1zJPoPCUm11AZ5B74pzmaZKGNSUqU7onIIRQSzIxDkq8",
    "from": "seed",
    "discoveredAt": "",
-   "lastReadAt": "2026-12-26T23:37:04Z",
+   "lastReadAt": "2026-12-27T02:50:20Z",
    "rows": 981,
    "newestPosted": "2026-12-24",
    "tabs": [
@@ -19,7 +19,7 @@
   }
  ],
  "staleness": {
-  "lastCheckedAt": "2026-12-26T23:37:04Z",
+  "lastCheckedAt": "2026-12-27T02:50:20Z",
   "lastWarnedAt": "2026-12-22T07:00:02Z",
   "lastReason": "unread-tab",
   "newestPosted": "2026-12-24"
