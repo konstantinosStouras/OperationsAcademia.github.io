@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-28T00:02:24.350Z",
+ "generated": "2026-12-28T06:02:07.885Z",
  "sources": [
   {
    "source": "usage",
-   "days": 133,
+   "days": 134,
    "from": "",
    "to": ""
   },
   {
    "source": "ga4",
-   "days": 1159,
+   "days": 1158,
    "from": "",
    "to": ""
   }
@@ -17,6 +17,6 @@
  "days": 1292,
  "from": "2023-06-16",
  "to": "2026-12-28",
- "visitors": 50887,
- "pageviews": 147164
+ "visitors": 50892,
+ "pageviews": 147169
 }
