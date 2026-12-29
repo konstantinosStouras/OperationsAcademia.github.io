@@ -2082,6 +2082,11 @@
  {
   "institution": "MIT Sloan",
   "school": "",
+  "department": "Applied Artificial Intelligence (AI) and Management Innovation"
+ },
+ {
+  "institution": "MIT Sloan",
+  "school": "",
   "department": "OM"
  },
  {
@@ -2993,6 +2998,11 @@
   "institution": "Stonehill College",
   "school": "",
   "department": "Data Analytics"
+ },
+ {
+  "institution": "Stony Brook Institute at Anhui University",
+  "school": "",
+  "department": "Information Systems and Technology"
  },
  {
   "institution": "Stony Brook University",

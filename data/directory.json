@@ -14230,6 +14230,16 @@
   "facultyUrl": "https://www.mit.edu/~lids/people/faculty-pi.html"
  },
  {
+  "id": "mit-sloan____applied-artificial-intelligence-ai-and-management-innovation",
+  "institution": "MIT Sloan",
+  "department": "Applied Artificial Intelligence (AI) and Management Innovation",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "mit-sloan____om",
   "institution": "MIT Sloan",
   "department": "OM",
@@ -21105,6 +21115,17 @@
    }
   },
   "facultyUrl": "https://www.stonehill.edu/programs/business-analytics/business-analytics-faculty/"
+ },
+ {
+  "id": "stony-brook-institute-at-anhui-university____information-systems-and-technology",
+  "institution": "Stony Brook Institute at Anhui University",
+  "department": "Information Systems and Technology",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "stony-brook-university____om-ds",
