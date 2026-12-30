@@ -17194,6 +17194,16 @@
   "facultyUrl": "https://www.pba.edu/academics/schools/rinker-business/faculty/"
  },
  {
+  "id": "paris-dauphine-psl-university",
+  "institution": "Paris Dauphine - PSL University",
+  "type": "University",
+  "sources": [
+   "members"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "peking-university____om-and-is",
   "institution": "Peking University",
   "department": "OM and IS",
