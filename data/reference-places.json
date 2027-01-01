@@ -295,6 +295,11 @@
   "department": "Business"
  },
  {
+  "institution": "Augustana University",
+  "school": "",
+  "department": "Computer Information Systems"
+ },
+ {
   "institution": "Austin Peay State University",
   "school": "",
   "department": "BA"
@@ -333,6 +338,11 @@
   "institution": "Beijing Normal-Hong Kong Baptist University (BNBU)",
   "school": "",
   "department": "BA"
+ },
+ {
+  "institution": "Beijing Normal-Hong Kong Baptist University",
+  "school": "",
+  "department": "Fintech with Artificial Intelligence"
  },
  {
   "institution": "Bellarmine University",

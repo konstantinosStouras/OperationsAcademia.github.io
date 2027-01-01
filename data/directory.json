@@ -1640,6 +1640,17 @@
   }
  },
  {
+  "id": "augustana-university____computer-information-systems",
+  "institution": "Augustana University",
+  "department": "Computer Information Systems",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "austin-peay-state-university____ba",
   "institution": "Austin Peay State University",
   "department": "BA",
@@ -1860,6 +1871,17 @@
   "facultyUrl": "https://www.bayes.citystgeorges.ac.uk/faculties-and-research/management/people",
   "deptUrl": "https://www.bayes.citystgeorges.ac.uk/faculties-and-research/management/people#accordion-927190-header-2",
   "deptUrlInherited": true
+ },
+ {
+  "id": "beijing-normal-hong-kong-baptist-university____fintech-with-artificial-intelligence",
+  "institution": "Beijing Normal-Hong Kong Baptist University",
+  "department": "Fintech with Artificial Intelligence",
+  "type": "University",
+  "sources": [
+   "seed"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
  },
  {
   "id": "beijing-normal-hong-kong-baptist-university____ba",
