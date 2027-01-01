@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2027-01-01T13:00:49.337Z",
+ "generated": "2027-01-01T15:56:20.878Z",
  "dayFields": [
   "visitors",
   "sessions",
@@ -6497,23 +6497,23 @@
    53
   ],
   "2027-01-01": [
-   19,
-   39,
-   39
+   24,
+   45,
+   45
   ]
  },
  "pages": [
   {
    "path": "/jobs.html",
    "title": "",
-   "views": 5656,
+   "views": 5658,
    "avgSec": 610
   },
   {
    "path": "/",
    "title": "",
-   "views": 3956,
-   "avgSec": 216
+   "views": 3958,
+   "avgSec": 217
   },
   {
    "path": "/candidates.html",
@@ -6554,8 +6554,8 @@
   {
    "path": "/profile-analytics.html",
    "title": "",
-   "views": 237,
-   "avgSec": 358
+   "views": 238,
+   "avgSec": 357
   },
   {
    "path": "/recent-faculty.html",
@@ -6566,7 +6566,7 @@
   {
    "path": "/previous-markets.html",
    "title": "",
-   "views": 138,
+   "views": 139,
    "avgSec": 319
   },
   {
@@ -6652,26 +6652,26 @@
   "source": "usage",
   "from": "2026-10-04",
   "to": "2027-01-01",
-  "views": 14558
+  "views": 14564
  },
  "pagesWindows": {
   "30": {
    "days": 30,
    "from": "2026-12-03",
    "to": "2027-01-01",
-   "views": 2139,
+   "views": 2145,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 815,
-     "avgSec": 614
+     "views": 817,
+     "avgSec": 613
     },
     {
      "path": "/",
      "title": "",
-     "views": 749,
-     "avgSec": 192
+     "views": 751,
+     "avgSec": 196
     },
     {
      "path": "/candidates.html",
@@ -6688,14 +6688,14 @@
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 46,
-     "avgSec": 382
+     "views": 47,
+     "avgSec": 383
     },
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 41,
-     "avgSec": 123
+     "views": 42,
+     "avgSec": 120
     },
     {
      "path": "/universities.html",
@@ -6806,19 +6806,19 @@
    "days": 90,
    "from": "2026-10-04",
    "to": "2027-01-01",
-   "views": 14558,
+   "views": 14564,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 5656,
+     "views": 5658,
      "avgSec": 610
     },
     {
      "path": "/",
      "title": "",
-     "views": 3956,
-     "avgSec": 216
+     "views": 3958,
+     "avgSec": 217
     },
     {
      "path": "/candidates.html",
@@ -6859,8 +6859,8 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 237,
-     "avgSec": 358
+     "views": 238,
+     "avgSec": 357
     },
     {
      "path": "/recent-faculty.html",
@@ -6871,7 +6871,7 @@
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 138,
+     "views": 139,
      "avgSec": 319
     },
     {
@@ -6959,18 +6959,18 @@
    "days": 365,
    "from": "2026-01-02",
    "to": "2027-01-01",
-   "views": 36493,
+   "views": 36499,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 13911,
+     "views": 13913,
      "avgSec": 420
     },
     {
      "path": "/",
      "title": "",
-     "views": 10531,
+     "views": 10533,
      "avgSec": 194
     },
     {
@@ -7030,8 +7030,8 @@
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 345,
-     "avgSec": 199
+     "views": 346,
+     "avgSec": 200
     },
     {
      "path": "/resources-for-candidates.html",
@@ -7042,8 +7042,8 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 237,
-     "avgSec": 358
+     "views": 238,
+     "avgSec": 357
     },
     {
      "path": "/analytics.html",
@@ -7676,18 +7676,18 @@
    "days": 0,
    "from": "2023-06-16",
    "to": "2027-01-01",
-   "views": 147378,
+   "views": 147384,
    "pages": [
     {
      "path": "/jobs.html",
      "title": "",
-     "views": 51296,
+     "views": 51298,
      "avgSec": 114
     },
     {
      "path": "/",
      "title": "",
-     "views": 39325,
+     "views": 39327,
      "avgSec": 52
     },
     {
@@ -7735,7 +7735,7 @@
     {
      "path": "/previous-markets.html",
      "title": "",
-     "views": 1236,
+     "views": 1237,
      "avgSec": 56
     },
     {
@@ -7819,8 +7819,8 @@
     {
      "path": "/profile-analytics.html",
      "title": "",
-     "views": 237,
-     "avgSec": 358
+     "views": 238,
+     "avgSec": 357
     },
     {
      "path": "/Yeonjoo Lee Placement.html",
@@ -9393,7 +9393,7 @@
    "to": "2027-01-01",
    "metric": "visits",
    "zone": "UTC",
-   "total": 14558,
+   "total": 14564,
    "items": [
     {
      "name": "00",
@@ -9449,15 +9449,15 @@
     },
     {
      "name": "13",
-     "value": 516
+     "value": 519
     },
     {
      "name": "14",
-     "value": 623
+     "value": 624
     },
     {
      "name": "15",
-     "value": 739
+     "value": 741
     },
     {
      "name": "16",
@@ -10006,7 +10006,7 @@
   "source": "usage",
   "from": "2026-10-04",
   "to": "2027-01-01",
-  "sessions": 14558,
+  "sessions": 14564,
   "avgSessionSec": 416,
   "viewsPerSession": 1
  },
@@ -10415,8 +10415,8 @@
     "days": 30,
     "from": "2026-12-03",
     "to": "2027-01-01",
-    "seen": 1584,
-    "resolved": 508,
+    "seen": 1590,
+    "resolved": 512,
     "academic": 38,
     "placed": 178,
     "all": [
@@ -10582,8 +10582,8 @@
     "days": 90,
     "from": "2026-10-04",
     "to": "2027-01-01",
-    "seen": 8348,
-    "resolved": 2597,
+    "seen": 8354,
+    "resolved": 2601,
     "academic": 179,
     "placed": 1401,
     "all": [
@@ -10933,8 +10933,8 @@
     "days": 365,
     "from": "2026-08-30",
     "to": "2027-01-01",
-    "seen": 12223,
-    "resolved": 3738,
+    "seen": 12229,
+    "resolved": 3742,
     "academic": 219,
     "placed": 1677,
     "all": [
@@ -11312,8 +11312,8 @@
     "days": 0,
     "from": "2026-08-30",
     "to": "2027-01-01",
-    "seen": 12223,
-    "resolved": 3738,
+    "seen": 12229,
+    "resolved": 3742,
     "academic": 219,
     "placed": 1677,
     "all": [
@@ -11689,15 +11689,15 @@
    }
   },
   "recentDays": 7,
-  "seen": 12223,
-  "resolved": 3738,
+  "seen": 12229,
+  "resolved": 3742,
   "academic": 219,
   "placed": 1677
  },
  "totals": {
-  "visitors": 51055,
-  "sessions": 74172,
-  "pageviews": 147436,
+  "visitors": 51060,
+  "sessions": 74178,
+  "pageviews": 147442,
   "days": 1296,
   "universities": 92
  },
