@@ -2470,6 +2470,10 @@
    "n": 0
   },
   {
+   "v": "Southern New Hampshire University",
+   "n": 0
+  },
+  {
    "v": "Southern University of Science and Technology (SUSTech)",
    "n": 0
   },
@@ -11672,6 +11676,11 @@
      "Engineering Management, Information, and Systems"
     ]
    }
+  },
+  "Southern New Hampshire University": {
+   "schools": [],
+   "units": [],
+   "bySchool": {}
   },
   "Southern University of Science and Technology (SUSTech)": {
    "schools": [

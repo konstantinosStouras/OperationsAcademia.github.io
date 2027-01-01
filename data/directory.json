@@ -20415,6 +20415,16 @@
   ]
  },
  {
+  "id": "southern-new-hampshire-university",
+  "institution": "Southern New Hampshire University",
+  "type": "University",
+  "sources": [
+   "members"
+  ],
+  "mapLocationIds": [],
+  "mapLocationKind": "unresolved"
+ },
+ {
   "id": "southern-university-of-science-and-technology-sustech__school-of-business-analytics__information-and-operations-management",
   "institution": "Southern University of Science and Technology (SUSTech)",
   "school": "School of Business, Analytics",
