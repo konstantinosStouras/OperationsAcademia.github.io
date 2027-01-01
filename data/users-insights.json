@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-01T10:27:30.823Z",
- "members": 536,
+ "generated": "2027-01-01T18:28:58.290Z",
+ "members": 537,
  "k": 3,
  "affiliation": {
-  "listed": 453,
-  "other": 54,
+  "listed": 455,
+  "other": 53,
   "none": 29
  },
  "universities": {
-  "count": 189,
+  "count": 190,
   "shown": [
    {
     "name": "National University of Singapore",
@@ -166,6 +166,11 @@
     "members": 4
    },
    {
+    "name": "New York University",
+    "country": "United States",
+    "members": 4
+   },
+   {
     "name": "Pennsylvania State University",
     "country": "United States",
     "members": 4
@@ -204,21 +209,16 @@
     "name": "University of Utah",
     "country": "United States",
     "members": 4
-   },
-   {
-    "name": "University of Washington",
-    "country": "United States",
-    "members": 4
    }
   ],
-  "rest": 231
+  "rest": 233
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 270
+    "members": 271
    },
    {
     "name": "Canada",
