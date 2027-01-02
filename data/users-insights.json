@@ -1,14 +1,14 @@
 {
- "generated": "2027-01-02T00:04:25.161Z",
- "members": 538,
+ "generated": "2027-01-02T11:18:33.410Z",
+ "members": 540,
  "k": 3,
  "affiliation": {
-  "listed": 456,
+  "listed": 458,
   "other": 53,
   "none": 29
  },
  "universities": {
-  "count": 190,
+  "count": 191,
   "shown": [
    {
     "name": "National University of Singapore",
@@ -101,6 +101,11 @@
     "members": 5
    },
    {
+    "name": "Pennsylvania State University",
+    "country": "United States",
+    "members": 5
+   },
+   {
     "name": "University of Alberta",
     "country": "Canada",
     "members": 5
@@ -171,11 +176,6 @@
     "members": 4
    },
    {
-    "name": "Pennsylvania State University",
-    "country": "United States",
-    "members": 4
-   },
-   {
     "name": "Rutgers University",
     "country": "United States",
     "members": 4
@@ -211,14 +211,14 @@
     "members": 4
    }
   ],
-  "rest": 234
+  "rest": 235
  },
  "countries": {
   "count": 19,
   "shown": [
    {
     "name": "United States",
-    "members": 272
+    "members": 274
    },
    {
     "name": "Canada",
